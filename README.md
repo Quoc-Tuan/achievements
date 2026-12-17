@@ -23,7 +23,7 @@ npm run dev         # xem trang
 
 ## Tự động hoá (GitHub Actions)
 
-- `update-bks.yml`: mỗi giờ, vào phút thứ 7 (hoặc chạy tay, có tuỳ chọn `full`): crawl, báo cáo thay đổi, mở PR (hoặc commit thẳng `main` nếu variable `AUTO_MERGE=true`), mở Issue nhãn `bks-lost` khi bị vượt BKS, rồi deploy.
+- `update-bks.yml`: mỗi giờ, vào phút thứ 7 (hoặc chạy tay, có tuỳ chọn `full`): crawl, báo cáo thay đổi, mở PR (hoặc commit thẳng `main` nếu variable `AUTO_MERGE=true`), mở Issue nhãn `bks-lost` khi bị vượt BKS, rồi deploy (chỉ khi dữ liệu thật sự đổi; chạy tay thì luôn deploy).
 - `deploy.yml`: build và deploy lên GitHub Pages. Chạy sau khi crawl, và khi push mã lên `main`.
 
 ### Thiết lập một lần

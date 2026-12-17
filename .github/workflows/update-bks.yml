@@ -25,6 +25,7 @@ jobs:
     timeout-minutes: 150
     outputs:
       crawled_at: ${{ steps.stamp.outputs.at }}
+      dirty: ${{ steps.diff.outputs.dirty }}
     env:
       GH_TOKEN: ${{ github.token }}
       # User-Agent của crawler: URL repo, không dùng email.
@@ -117,7 +118,9 @@ jobs:
 
   deploy:
     needs: update
-    if: needs.update.result == 'success'
+    # Chỉ deploy khi dữ liệu thật sự đổi (crawler chỉ ghi file khi nội dung đổi, bỏ qua fetchedAt).
+    # Chạy tay (workflow_dispatch) vẫn luôn deploy để làm mới trang theo ý người dùng.
+    if: needs.update.result == 'success' && (needs.update.outputs.dirty == 'true' || github.event_name == 'workflow_dispatch')
     permissions:
       contents: read
       pages: write
