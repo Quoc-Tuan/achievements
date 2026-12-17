@@ -58,18 +58,20 @@ const showRecent = config.showRecent && data.recent.length > 0;
                       </button>
                     ))}
                   </div>
-                  <div class="legend" role="group" aria-label="Legend">
-                    <span><i class="mark mark-held"></i>Holding BKS</span>
-                    <span><i class="mark mark-lost"></i>Was BKS</span>
-                    <span><i class="mark mark-none"></i>None yet</span>
+                  <div class="grid-foot">
+                    <div class="legend" role="group" aria-label="Legend">
+                      <span><i class="mark mark-held"></i>Holding BKS</span>
+                      <span><i class="mark mark-lost"></i>Was BKS</span>
+                      <span><i class="mark mark-none"></i>None yet</span>
+                    </div>
+                    {data.updatedAt && (
+                      <p class:list={['updated', { stale }]} data-updated={data.updatedAt}>
+                        <span class="warn-dot" aria-hidden="true"></span>
+                        <span>Updated from CVRPLIB at {formatInstant(data.updatedAt)}</span>
+                        <span class="stale-note">(data may be stale)</span>
+                      </p>
+                    )}
                   </div>
-                  {data.updatedAt && (
-                    <p class:list={['updated', { stale }]} data-updated={data.updatedAt}>
-                      <span class="warn-dot" aria-hidden="true"></span>
-                      <span>Updated from CVRPLIB at {formatInstant(data.updatedAt)}</span>
-                      <span class="stale-note">(data may be stale)</span>
-                    </p>
-                  )}
                 </div>
                 <aside class="panel detail-panel" data-detail aria-live="polite" aria-label={`Instance details, set ${s.id}`} set:html={renderDetailHtml(sel, s, p.valueKind)} />
               </div>
