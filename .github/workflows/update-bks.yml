@@ -2,7 +2,7 @@ name: Cập nhật BKS
 
 on:
   schedule:
-    - cron: '0 6 * * *' # mỗi ngày 06:00 UTC (13:00 giờ Việt Nam)
+    - cron: '7 * * * *' # mỗi giờ, vào phút thứ 7 (tránh đầu giờ là lúc GitHub hay chậm)
   workflow_dispatch:
     inputs:
       full:
