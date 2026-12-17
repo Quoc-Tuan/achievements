@@ -5,7 +5,7 @@ import { modules } from '../src/config/modules';
 import { computeEvents } from '../src/lib/bks-status';
 import { parseBoundsHistory, parseInstanceList } from '../src/lib/cvrplib/parse';
 import type { BoundRow, HistoryFile, InstancesFile } from '../src/lib/cvrplib/types';
-import { buildVrp, defaultIndex, gridCols, orderSets, parseNameParams } from '../src/lib/vrp-data';
+import { buildVrp, defaultIndex, gridCols, gridColsWide, orderSets, parseNameParams } from '../src/lib/vrp-data';
 import { escapeHtml, formatDate, formatInstant, formatValue, renderDetailHtml, shorten } from '../src/lib/vrp-format';
 
 const fx = (n: string) => readFileSync(new URL(`./fixtures/${n}`, import.meta.url), 'utf8');
@@ -83,6 +83,15 @@ describe('helpers', () => {
     expect(gridCols(20)).toBe(5);
     expect(gridCols(12)).toBe(4);
     expect(gridCols(1)).toBe(1);
+  });
+  it('wide-screen columns: fill the box width, balanced rows', () => {
+    expect(gridColsWide(100)).toBe(20); // 20 x 5
+    expect(gridColsWide(300)).toBe(20); // 20 x 15
+    expect(gridColsWide(56)).toBe(19); // 19 x 3 (not 11 x 6: no big empty area on the right)
+    expect(gridColsWide(10)).toBe(10); // 10 x 1
+    expect(gridColsWide(53)).toBe(18); // 18 x 3
+    expect(gridColsWide(1)).toBe(1);
+    for (const n of [1, 10, 20, 21, 53, 56, 99, 100, 101, 300]) expect(gridColsWide(n)).toBeLessThanOrEqual(20);
   });
   it('mặc định: held đầu, rồi lost đầu, rồi ô đầu', () => {
     expect(defaultIndex(['none', 'lost', 'held', 'held'])).toBe(2);

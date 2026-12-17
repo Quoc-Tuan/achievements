@@ -20,8 +20,15 @@ export function parseNameParams(name: string): { n: number | null; k: number | n
 /** specs 3.2 4.5: cột = 10 nếu n >= 100, ngược lại ceil(sqrt(n)). */
 export const gridCols = (n: number) => (n >= 100 ? 10 : Math.max(1, Math.ceil(Math.sqrt(n))));
 
-/** Wide-screen columns (>= 900px): 100+ instances -> 20 columns (e.g. 20 x 5), otherwise about 2:1 landscape. */
-export const gridColsWide = (n: number) => (n >= 100 ? 20 : Math.max(1, Math.ceil(Math.sqrt(2 * n))));
+/**
+ * Wide-screen columns (>= 900px): every set uses about the same width as the 100-instance set (max 20 columns),
+ * so the grid fills its box. Rows are balanced: 100 -> 20 x 5, 300 -> 20 x 15, 56 -> 19 x 3, 10 -> 10 x 1.
+ */
+export function gridColsWide(n: number): number {
+  if (n <= 0) return 1;
+  const rows = Math.ceil(n / 20);
+  return Math.ceil(n / rows);
+}
 
 /** Chọn mặc định: held đầu tiên, rồi lost đầu tiên, rồi instance đầu tiên. */
 export function defaultIndex(statuses: Status[]): number {

@@ -193,7 +193,7 @@ html:not(.js) .pane { margin-bottom: 32px; }
 @media (max-width: 639px) { .grid { width: 100%; } }
 /* Wide screens: flatter grid (e.g. 20 x 5 instead of 10 x 10) */
 @media (min-width: 900px) {
-  .grid { grid-template-columns: repeat(var(--cols-wide, var(--cols)), minmax(0, 1fr)); width: min(calc(var(--cols-wide, var(--cols)) * 30px), 100%); }
+  .grid { grid-template-columns: repeat(var(--cols-wide, var(--cols)), minmax(0, 1fr)); /* cells stretch to fill the box, up to 40px each */ width: min(calc(var(--cols-wide, var(--cols)) * 40px), 100%); }
 }
 /* Legend sits inside the grid panel, right under the grid */
 .grid-panel .legend { gap: 4px 16px; font-size: 12px; margin-top: -2px; }
