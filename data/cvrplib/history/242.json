@@ -1,17 +1,30 @@
 {
   "instance": "X-n716-k35",
   "boundsId": 242,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-17T10:41:46.872Z",
   "rows": [
     {
-      "boundId": 3045,
+      "boundId": 4161,
       "value": [
-        43350
+        43332
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "reporterKind": "user",
+      "reporterName": "Tuan Le (Optima Lab)",
+      "comment": "Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "timestamp": "2026-12-17T10:32:28"
+    },
+    {
+      "boundId": 3045,
+      "value": [
+        43350
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "Reported by Yuchen Shi (Tongji University).",
       "reporterKind": null,
       "reporterName": null,

@@ -1,17 +1,30 @@
 {
   "instance": "X-n599-k92",
   "boundsId": 234,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-17T10:41:46.872Z",
   "rows": [
     {
-      "boundId": 231,
+      "boundId": 4165,
       "value": [
-        108451
+        108444
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "reporterKind": "user",
+      "reporterName": "Tuan Le (Optima Lab)",
+      "comment": "Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "timestamp": "2026-12-17T10:38:16"
+    },
+    {
+      "boundId": 231,
+      "value": [
+        108451
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "From literature until 2025.",
       "reporterKind": null,
       "reporterName": null,

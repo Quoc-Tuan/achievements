@@ -1,17 +1,43 @@
 {
   "instance": "Ghent1",
   "boundsId": 264,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-17T10:41:46.872Z",
   "rows": [
     {
-      "boundId": 4100,
+      "boundId": 4160,
       "value": [
-        469452
+        469434
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Buruto (Independent Researcher) I improved my previous Ghent1 best from 469,435 to 469,434, bringing the total improvement over the published starting solution (469,452) to 18 points. During the search, Astra generated a candidate with a total cost of 469,698, 263 points worse than my previous best. Replacing five routes in the previous best solution with five from that candidate saved one point.",
+      "reporterKind": "user",
+      "reporterName": "Buruto (Independent Researcher)",
+      "comment": "I improved my previous Ghent1 best from 469,435 to 469,434, bringing the total improvement over the published starting solution (469,452) to 18 points. During the search, Astra generated a candidate with a total cost of 469,698, 263 points worse than my previous best. Replacing five routes in the previous best solution with five from that candidate saved one point.",
+      "timestamp": "2026-12-17T10:30:17"
+    },
+    {
+      "boundId": 4156,
+      "value": [
+        469435
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Buruto (Independent Researcher) Starting from the published CVRPLib solution (469452), I used Gemini to reach 469439 and then Astra to reach 469435, a total improvement of 17. The search combined iterative solver refinement with large-scale route recombination.",
+      "reporterKind": "user",
+      "reporterName": "Buruto (Independent Researcher)",
+      "comment": "Starting from the published CVRPLib solution (469452), I used Gemini to reach 469439 and then Astra to reach 469435, a total improvement of 17. The search combined iterative solver refinement with large-scale route recombination.",
+      "timestamp": "2026-12-17T09:25:25"
+    },
+    {
+      "boundId": 4100,
+      "value": [
+        469452
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Mizo pl (Independent) we* (https://github.com/mizopl/we-star)",
       "reporterKind": "user",
       "reporterName": "Mizo pl (Independent)",
