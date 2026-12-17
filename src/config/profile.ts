@@ -1,7 +1,7 @@
 /** Thông tin hiển thị ở Header. Sửa tại đây. Không đưa email vào nếu không muốn công khai. */
 export const profile = {
   name: 'Tuan Le',
-  tagline: 'Các lời giải tốt nhất (BKS) cho bài toán định tuyến phương tiện trên thư viện CVRPLIB.',
+  tagline: 'Best-known solutions (BKS) for vehicle routing problems on CVRPLIB.',
   /** Đặt ảnh vào public/ rồi sửa đường dẫn (ví dụ '/avatar.jpg'). Mặc định là ảnh giữ chỗ. */
   avatar: '/avatar.svg',
   links: [

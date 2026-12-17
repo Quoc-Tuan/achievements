@@ -1,12 +1,12 @@
 ---
 const items = [
-  { t: 'Timeline', d: 'Các mốc thành tích theo thời gian.' },
-  { t: 'Huy hiệu và cuộc thi', d: 'Giải thưởng, thứ hạng, các cuộc thi đã tham gia.' },
-  { t: 'Biểu đồ tiến độ', d: 'Số BKS giữ được theo từng tháng.' },
+  { t: 'Timeline', d: 'Milestones over time.' },
+  { t: 'Badges and competitions', d: 'Awards, rankings and competitions entered.' },
+  { t: 'Progress chart', d: 'BKS held per month.' },
 ];
 ---
-<section aria-label="Module tiếp theo">
-  <p class="mono-label" style="margin-bottom:20px">Module tiếp theo · bố cục riêng</p>
+<section aria-label="Next module">
+  <p class="mono-label" style="margin-bottom:20px">Next module · own layout</p>
   <div class="placeholders">
     {items.map((i) => <div class="ph"><h3>{i.t}</h3><p class="small">{i.d}</p></div>)}
   </div>

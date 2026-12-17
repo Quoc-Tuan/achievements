@@ -2,7 +2,7 @@
 import ModuleShell from './ModuleShell.astro';
 import type { VrpConfig } from '../config/modules';
 import type { VrpModuleData } from '../lib/vrp-types';
-import { cellLabel, formatDate, formatInstant, formatValue, renderDetailHtml, shorten } from '../lib/vrp-format';
+import { cellLabel, formatDateTimeFull, formatInstant, formatValue, renderDetailHtml, shorten } from '../lib/vrp-format';
 
 interface Props { data: VrpModuleData; config: VrpConfig }
 const { data, config } = Astro.props;
@@ -13,18 +13,12 @@ const stale = data.updatedAt ? Date.now() - Date.parse(data.updatedAt) > config.
 const payload = JSON.stringify({ problems }).replace(/</g, '\\u003c');
 const showRecent = config.showRecent && data.recent.length > 0;
 ---
-<ModuleShell id="vrp" label="Module 01 · Lưới instance" title="VRP: định tuyến phương tiện">
-  <div slot="legend" class="legend" aria-label="Chú thích">
-    <span><i class="mark mark-held"></i>Đang giữ BKS</span>
-    <span><i class="mark mark-lost"></i>Từng là BKS</span>
-    <span><i class="mark mark-none"></i>Chưa có</span>
-  </div>
-
+<ModuleShell id="vrp" title="VRP: vehicle routing">
   <div data-vrp data-shape={config.shape} data-stale-days={config.staleAfterDays}>
-    {!data.hasData && <p class="waiting" style="margin-bottom:16px">Đang chờ lần cập nhật đầu tiên từ CVRPLIB.</p>}
+    {!data.hasData && <p class="waiting" style="margin-bottom:16px">Waiting for the first update from CVRPLIB.</p>}
 
     {problems.length > 1 && (
-      <div class="tabs problem-tabs" role="tablist" aria-label="Bài toán" data-tablist="problem">
+      <div class="tabs problem-tabs" role="tablist" aria-label="Problem" data-tablist="problem">
         {problems.map((p, pi) => (
           <button type="button" class="tab" role="tab" id={`ptab-${p.id}`} data-problem-tab={p.id} aria-controls={`pp-${p.id}`} aria-selected={pi === 0} tabindex={pi === 0 ? 0 : -1}>
             {p.label}<span class="count">{data.hasData ? p.held : '—'}</span>
@@ -36,10 +30,10 @@ const showRecent = config.showRecent && data.recent.length > 0;
     {problems.map((p, pi) => (
       <div class:list={['problem-pane', { 'is-active': pi === 0 }]} id={`pp-${p.id}`} data-problem-pane={p.id} role={problems.length > 1 ? 'tabpanel' : undefined} aria-labelledby={problems.length > 1 ? `ptab-${p.id}` : undefined}>
         <h3 class="no-js-title">{p.label}</h3>
-        <div class="tabs set-tabs" role="tablist" aria-label={`Bộ instance ${p.label}`} data-tablist={`set-${p.id}`}>
+        <div class="tabs set-tabs" role="tablist" aria-label={`${p.label} instance sets`} data-tablist={`set-${p.id}`}>
           {p.sets.map((s, si) => (
             <button type="button" class="tab" role="tab" id={`stab-${p.id}-${s.id}`} data-set-tab={s.id} data-problem={p.id} aria-controls={`pane-${p.id}-${s.id}`} aria-selected={si === 0} tabindex={si === 0 ? 0 : -1}>
-              Bộ {s.id}<span class="count">{s.held}/{s.total}</span>
+              Set {s.id}<span class="count">{s.held}/{s.total}</span>
             </button>
           ))}
         </div>
@@ -48,31 +42,36 @@ const showRecent = config.showRecent && data.recent.length > 0;
           const sel = s.instances[s.defaultIndex];
           return (
             <div class:list={['pane', { 'is-active': si === 0 }]} id={`pane-${p.id}-${s.id}`} data-pane={`${p.id}/${s.id}`} role="tabpanel" aria-labelledby={`stab-${p.id}-${s.id}`}>
-              <h4 class="no-js-title">Bộ {s.id}</h4>
+              <h4 class="no-js-title">Set {s.id}</h4>
               <div class="vrp-body">
                 <div class="panel grid-panel">
                   <p class="summary">
-                    <span>Bộ <strong>{s.id}</strong> · {s.total} instance · thứ tự theo CVRPLIB (nhỏ → lớn)</span>
+                    <span>Set <strong>{s.id}</strong> · {s.total} instances · CVRPLIB order (small → large)</span>
                     <span class="right">
-                      {s.ever > 0 ? <Fragment>giữ <strong>{s.held}</strong> · từng là BKS {s.ever} · {s.contributions} lượt</Fragment> : 'chưa có BKS ở bộ này'}
+                      {s.ever > 0 ? <Fragment>holding <strong>{s.held}</strong> · ever BKS {s.ever} · {s.contributions} contributions</Fragment> : 'no BKS in this set yet'}
                     </span>
                   </p>
-                  <div class="grid" role="group" aria-label={`Lưới bộ ${s.id}`} style={`--cols:${s.cols}`}>
+                  <div class="grid" role="group" aria-label={`Set ${s.id} grid`} style={`--cols:${s.cols};--cols-wide:${s.colsWide}`}>
                     {s.instances.map((inst, i) => (
                       <button type="button" class:list={['cell', { 'is-selected': i === s.defaultIndex }]} data-i={i} data-status={inst.status} aria-label={cellLabel(inst, s.total)} aria-pressed={i === s.defaultIndex} tabindex={i === s.defaultIndex ? 0 : -1}>
                         <span class="dot" aria-hidden="true"></span>
                       </button>
                     ))}
                   </div>
+                  <div class="legend" role="group" aria-label="Legend">
+                    <span><i class="mark mark-held"></i>Holding BKS</span>
+                    <span><i class="mark mark-lost"></i>Was BKS</span>
+                    <span><i class="mark mark-none"></i>None yet</span>
+                  </div>
                   {data.updatedAt && (
                     <p class:list={['updated', { stale }]} data-updated={data.updatedAt}>
                       <span class="warn-dot" aria-hidden="true"></span>
-                      <span>Cập nhật từ CVRPLIB lúc {formatInstant(data.updatedAt)}</span>
-                      <span class="stale-note">(dữ liệu có thể đã cũ)</span>
+                      <span>Updated from CVRPLIB at {formatInstant(data.updatedAt)}</span>
+                      <span class="stale-note">(data may be stale)</span>
                     </p>
                   )}
                 </div>
-                <aside class="panel detail-panel" data-detail aria-live="polite" aria-label={`Chi tiết instance, bộ ${s.id}`} set:html={renderDetailHtml(sel, s, p.valueKind)} />
+                <aside class="panel detail-panel" data-detail aria-live="polite" aria-label={`Instance details, set ${s.id}`} set:html={renderDetailHtml(sel, s, p.valueKind)} />
               </div>
             </div>
           );
@@ -82,16 +81,16 @@ const showRecent = config.showRecent && data.recent.length > 0;
 
     {showRecent && (
       <div class="panel recent">
-        <h3>Hoạt động gần đây</h3>
+        <h3>Recent activity</h3>
         <ul>
           {data.recent.map((e) => (
             <li>
               <i class:list={['mark', e.type === 'gained' ? 'mark-held' : 'mark-lost']} aria-hidden="true"></i>
-              <span>{e.type === 'gained' ? 'Đạt BKS' : 'Bị vượt'}</span>
+              <span>{e.type === 'gained' ? 'Gained BKS' : 'Beaten'}</span>
               <a class="inst" href={`#${e.problem}/${e.set}/${e.instance}`}>{e.instance}</a>
               <span>{formatValue(e.value, kindOf(e.problem))}</span>
-              {e.by && <span class="muted" title={e.by}>bởi {shorten(e.by, 40)}</span>}
-              <span class="when">{formatDate(e.timestamp)}</span>
+              {e.by && <span class="muted" title={e.by}>by {shorten(e.by, 40)}</span>}
+              <span class="when">{formatDateTimeFull(e.timestamp)}</span>
             </li>
           ))}
         </ul>
@@ -243,11 +242,13 @@ const showRecent = config.showRecent && data.recent.length > 0;
       const set = getSet(p, s)!;
       const cells = cellsOf(el);
       const i = Number(cell.dataset.i);
+      // Actual column count from the computed layout (differs between narrow and wide screens).
+      const cols = getComputedStyle(cell.parentElement!).gridTemplateColumns.split(' ').length;
       let next = i;
       if (ev.key === 'ArrowRight') next = i + 1;
       else if (ev.key === 'ArrowLeft') next = i - 1;
-      else if (ev.key === 'ArrowDown') next = i + set.cols;
-      else if (ev.key === 'ArrowUp') next = i - set.cols;
+      else if (ev.key === 'ArrowDown') next = i + cols;
+      else if (ev.key === 'ArrowUp') next = i - cols;
       else if (ev.key === 'Home') next = 0;
       else if (ev.key === 'End') next = cells.length - 1;
       else return;

@@ -11,14 +11,14 @@ import { formatInstant } from '../lib/vrp-format';
 
 const { module: vrp, totals } = loadVrp();
 ---
-<Base title={`${profile.name} · Thành tích`} description={`Thành tích của ${profile.name}: ${profile.tagline}`}>
+<Base title={`${profile.name} · Achievements`} description={`Achievements of ${profile.name}: ${profile.tagline}`}>
   <main class="container stack">
     <Header />
     <StatCards totals={totals} hasData={vrp.hasData} />
     {modules.vrp.enabled && <VrpModule data={vrp} config={modules.vrp} />}
     {modules.showPlaceholders && <Placeholders />}
     <footer class="footer">
-      Dữ liệu từ <a href="https://galgos.inf.puc-rio.br/cvrplib/en" rel="noopener">CVRPLIB</a>{vrp.updatedAt ? ` · cập nhật lần cuối ${formatInstant(vrp.updatedAt)}` : ''}
+      Data from <a href="https://galgos.inf.puc-rio.br/cvrplib/en" rel="noopener">CVRPLIB</a>{vrp.updatedAt ? ` · last updated ${formatInstant(vrp.updatedAt)}` : ''}
     </footer>
   </main>
 </Base>

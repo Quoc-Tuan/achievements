@@ -97,15 +97,15 @@ describe('helpers', () => {
 });
 
 describe('định dạng', () => {
-  it('giá trị: CVRP "16.876", VRPTW "29 xe · 38.151"', () => {
-    expect(formatValue([16876], 'single')).toBe('16.876');
-    expect(formatValue([29, 38151], 'vehicles-distance')).toBe('29 xe · 38.151');
-    expect(formatValue([1234.5], 'single')).toBe('1.234,5');
+  it('giá trị: CVRP "16,876", VRPTW "29 veh · 38,151"', () => {
+    expect(formatValue([16876], 'single')).toBe('16,876');
+    expect(formatValue([29, 38151], 'vehicles-distance')).toBe('29 veh · 38,151');
+    expect(formatValue([1234.5], 'single')).toBe('1,234.5');
     expect(formatValue(null, 'single')).toBe('—');
   });
   it('ngày', () => {
-    expect(formatDate('2026-12-17T07:10:02')).toBe('17/12/2026');
-    expect(formatInstant('2026-12-17T07:10:00.000Z')).toBe('17/12/2026 14:10');
+    expect(formatDate('2026-12-17T07:10:02')).toBe('2026-12-17');
+    expect(formatInstant('2026-12-17T07:10:00.000Z')).toBe('2026-12-17 14:10 UTC+7');
   });
   it('rút gọn reportedBy, bỏ nhãn User:', () => {
     expect(shorten('User: ' + 'a'.repeat(60), 40)).toHaveLength(40);
@@ -116,17 +116,17 @@ describe('định dạng', () => {
     const t = module.problems.find((p) => p.id === 'vrptw')!.sets.find((s) => s.id === 'XTW')!;
     const held = t.instances[t.defaultIndex];
     const html = renderDetailHtml(held, t, 'vehicles-distance');
-    expect(html).toContain('29 xe · 38.151');
-    expect(html).toContain('Đang giữ BKS');
-    expect(html).not.toContain('Người giữ BKS');
+    expect(html).toContain('29 veh · 38,151');
+    expect(html).toContain('Holding BKS');
+    expect(html).not.toContain('BKS holder');
     expect(html).toContain('/cvrplib/en/download/bound/4155');
     const lost = { ...held, status: 'lost' as const, bks: { value: [28, 1], holder: 'User: <script>alert(1)</script> Lab', timestamp: 'x' } };
     const h2 = renderDetailHtml(lost, t, 'vehicles-distance');
-    expect(h2).toContain('Người giữ BKS');
+    expect(h2).toContain('BKS holder');
     expect(h2).not.toContain('<script>');
     expect(escapeHtml('<a "b">&')).toBe('&lt;a &quot;b&quot;&gt;&amp;');
     const noHist = renderDetailHtml({ ...held, hasHistory: false, status: 'none' }, t, 'vehicles-distance');
-    expect(noHist).toContain('Chưa tải được lịch sử');
+    expect(noHist).toContain('History could not be loaded');
   });
 });
 

@@ -20,6 +20,9 @@ export function parseNameParams(name: string): { n: number | null; k: number | n
 /** specs 3.2 4.5: cột = 10 nếu n >= 100, ngược lại ceil(sqrt(n)). */
 export const gridCols = (n: number) => (n >= 100 ? 10 : Math.max(1, Math.ceil(Math.sqrt(n))));
 
+/** Wide-screen columns (>= 900px): 100+ instances -> 20 columns (e.g. 20 x 5), otherwise about 2:1 landscape. */
+export const gridColsWide = (n: number) => (n >= 100 ? 20 : Math.max(1, Math.ceil(Math.sqrt(2 * n))));
+
 /** Chọn mặc định: held đầu tiên, rồi lost đầu tiên, rồi instance đầu tiên. */
 export function defaultIndex(statuses: Status[]): number {
   const h = statuses.indexOf('held');
@@ -104,7 +107,7 @@ export function buildVrp(input: BuildInput): { module: VrpModuleData; totals: Ov
       const insts = ss.items.map((it, i) => toInstance(it.name, i + 1, it.boundsId, it.status));
       sets.push({
         id: ss.id, total: insts.length, held: ss.heldCount, ever: ss.everCount, contributions: ss.totalContributions,
-        cols: gridCols(insts.length), defaultIndex: defaultIndex(insts.map((x) => x.status)), instances: insts,
+        cols: gridCols(insts.length), colsWide: gridColsWide(insts.length), defaultIndex: defaultIndex(insts.map((x) => x.status)), instances: insts,
       });
     }
     if (problemHasResults) problemsWithResults.push(LABEL[ps.id]);

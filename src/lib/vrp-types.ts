@@ -26,6 +26,8 @@ export interface VrpSet {
   ever: number;
   contributions: number;
   cols: number;
+  /** Columns on wide screens (>= 900px). */
+  colsWide: number;
   /** Index (0-based) của instance chọn mặc định. */
   defaultIndex: number;
   instances: VrpInstance[];

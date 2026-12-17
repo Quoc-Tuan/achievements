@@ -8,7 +8,7 @@ import { withBase } from '../lib/base';
     <h1>{profile.name}</h1>
     <p class="tagline">{profile.tagline}</p>
     {profile.links.length > 0 && (
-      <nav class="links" aria-label="Liên kết">
+      <nav class="links" aria-label="Links">
         {profile.links.map((l) => <a href={l.href} rel="noopener">{l.label}</a>)}
       </nav>
     )}
