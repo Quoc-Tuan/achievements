@@ -102,10 +102,11 @@ html:not(.js) .pane { margin-bottom: 32px; }
 .cell[data-status='none'] .dot { background: var(--dot-none); }
 .cell[data-status='lost'] .dot { box-shadow: inset 0 0 0 2px var(--acc); }
 .cell[data-status='held'] .dot { background: var(--acc); box-shadow: 0 0 12px color-mix(in srgb, var(--acc) 45%, transparent); }
-.cell:hover, .cell.is-selected, .cell:focus-visible { background: var(--surface-2); }
-.cell:hover .dot, .cell.is-selected .dot, .cell:focus-visible .dot { transform: scale(1.3); }
+.cell:hover, .cell.is-picked, .cell:focus-visible { background: var(--surface-2); }
+/* Only a picked dot is enlarged; the default selection on page load is not. */
+.cell.is-picked .dot { transform: scale(1.3); }
 .cell:focus-visible { outline: 2px solid var(--text); outline-offset: 0; }
-@media (prefers-reduced-motion: reduce) { .dot { transition: none; } .cell:hover .dot, .cell.is-selected .dot, .cell:focus-visible .dot { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dot { transition: none; } .cell.is-picked .dot { transform: none; } }
 
 .updated { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
 .updated .warn-dot { display: none; width: 8px; height: 8px; border-radius: 50%; background: var(--warn); }
@@ -197,3 +198,4 @@ html:not(.js) .pane { margin-bottom: 32px; }
 /* Legend sits inside the grid panel, right under the grid */
 .grid-panel .legend { gap: 4px 16px; font-size: 12px; margin-top: -2px; }
 @media (max-width: 639px) { .grid-panel .legend { flex-basis: auto; } }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

@@ -13,7 +13,7 @@ const stale = data.updatedAt ? Date.now() - Date.parse(data.updatedAt) > config.
 const payload = JSON.stringify({ problems }).replace(/</g, '\\u003c');
 const showRecent = config.showRecent && data.recent.length > 0;
 ---
-<ModuleShell id="vrp" title="VRP: vehicle routing">
+<ModuleShell id="vrp" srTitle="VRP: vehicle routing">
   <div data-vrp data-shape={config.shape} data-stale-days={config.staleAfterDays}>
     {!data.hasData && <p class="waiting" style="margin-bottom:16px">Waiting for the first update from CVRPLIB.</p>}
 
@@ -46,7 +46,7 @@ const showRecent = config.showRecent && data.recent.length > 0;
               <div class="vrp-body">
                 <div class="panel grid-panel">
                   <p class="summary">
-                    <span>Set <strong>{s.id}</strong> · {s.total} instances · CVRPLIB order (small → large)</span>
+                    <span>Set <strong>{s.id}</strong> · {s.total} instances</span>
                     <span class="right">
                       {s.ever > 0 ? <Fragment>holding <strong>{s.held}</strong> · ever BKS {s.ever} · {s.contributions} contributions</Fragment> : 'no BKS in this set yet'}
                     </span>
@@ -154,6 +154,7 @@ const showRecent = config.showRecent && data.recent.length > 0;
         cellsOf(el).forEach((c, idx) => {
           const on = idx === i;
           c.classList.toggle('is-selected', on);
+          c.classList.toggle('is-picked', on); // only a user pick (click, keyboard, link) enlarges the dot
           c.setAttribute('aria-pressed', String(on));
         });
         setRoving(el, i);

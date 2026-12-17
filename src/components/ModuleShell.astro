@@ -1,12 +1,18 @@
 ---
-interface Props { label?: string; title: string; id?: string }
-const { label, title, id } = Astro.props;
+// `title` is optional; `srTitle` is a heading visible to screen readers only (used when the module shows no visible title).
+interface Props { label?: string; title?: string; srTitle?: string; id?: string }
+const { label, title, srTitle, id } = Astro.props;
+const heading = title ?? srTitle;
 ---
-<section class="module" id={id} aria-labelledby={id ? `${id}-title` : undefined}>
+<section class="module" id={id} aria-labelledby={id && heading ? `${id}-title` : undefined}>
   {label && <p class="mono-label">{label}</p>}
-  <div class="module-head">
-    <h2 id={id ? `${id}-title` : undefined}>{title}</h2>
-    <slot name="legend" />
-  </div>
+  {title ? (
+    <div class="module-head">
+      <h2 id={id ? `${id}-title` : undefined}>{title}</h2>
+      <slot name="legend" />
+    </div>
+  ) : srTitle ? (
+    <h2 class="sr-only" id={id ? `${id}-title` : undefined}>{srTitle}</h2>
+  ) : null}
   <slot />
 </section>
