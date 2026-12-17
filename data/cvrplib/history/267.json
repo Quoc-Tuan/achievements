@@ -1,17 +1,30 @@
 {
   "instance": "Leuven2",
   "boundsId": 267,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-17T20:31:52.035Z",
   "rows": [
     {
-      "boundId": 3946,
+      "boundId": 4224,
       "value": [
-        111334
+        111333
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-17T16:18:07"
+    },
+    {
+      "boundId": 3946,
+      "value": [
+        111334
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
       "reporterKind": "user",
       "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",

@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n613",
   "boundsId": 813,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-17T20:31:52.035Z",
   "rows": [
+    {
+      "boundId": 4230,
+      "value": [
+        24,
+        33131
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-12-17T20:16:03"
+    },
     {
       "boundId": 4037,
       "value": [
         24,
         33142
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checke",
       "reporterKind": "user",
       "reporterName": "Meena Ragheb (Akribia Team)",
