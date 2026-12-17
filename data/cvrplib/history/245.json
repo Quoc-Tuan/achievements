@@ -1,0 +1,87 @@
+{
+  "instance": "X-n766-k71",
+  "boundsId": 245,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4027,
+      "value": [
+        114410
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Tuan Le (Optima Lab) Reported by Tuan Le (Optima Lab)",
+      "reporterKind": "user",
+      "reporterName": "Tuan Le (Optima Lab)",
+      "comment": "Reported by Tuan Le (Optima Lab)",
+      "timestamp": "2026-12-10T03:45:03"
+    },
+    {
+      "boundId": 3982,
+      "value": [
+        114411
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Yuchen Shi (Tongji University) Reported by Yuchen Shi (Tongji University).",
+      "reporterKind": "user",
+      "reporterName": "Yuchen Shi (Tongji University)",
+      "comment": "Reported by Yuchen Shi (Tongji University).",
+      "timestamp": "2026-12-06T08:42:30"
+    },
+    {
+      "boundId": 3962,
+      "value": [
+        114412
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Zhang Yu (Beihang University) Reported by Yu Zhang, Yi Chu, Yiwen Sun, Shaowei Cai, Chunming Hu and Chuan Luo. Yu Zhang, Chunming Hu and Chuan Luo are with the School of Software, Beihang University. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. The solution was obtained using a metaheuristic method.",
+      "reporterKind": "user",
+      "reporterName": "Zhang Yu (Beihang University)",
+      "comment": "Reported by Yu Zhang, Yi Chu, Yiwen Sun, Shaowei Cai, Chunming Hu and Chuan Luo. Yu Zhang, Chunming Hu and Chuan Luo are with the School of Software, Beihang University. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. The solution was obtained using a metaheuristic method.",
+      "timestamp": "2026-11-26T09:42:13"
+    },
+    {
+      "boundId": 3863,
+      "value": [
+        114413
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Yuchen Shi (Tongji University) Reported by Yuchen Shi (Tongji University)",
+      "reporterKind": "user",
+      "reporterName": "Yuchen Shi (Tongji University)",
+      "comment": "Reported by Yuchen Shi (Tongji University)",
+      "timestamp": "2026-11-22T22:54:24"
+    },
+    {
+      "boundId": 3851,
+      "value": [
+        114414
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Yuchen Shi (Tongji University) Reported by Yuchen Shi (Tongji University).",
+      "reporterKind": "user",
+      "reporterName": "Yuchen Shi (Tongji University)",
+      "comment": "Reported by Yuchen Shi (Tongji University).",
+      "timestamp": "2026-11-22T01:27:26"
+    },
+    {
+      "boundId": 242,
+      "value": [
+        114417
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

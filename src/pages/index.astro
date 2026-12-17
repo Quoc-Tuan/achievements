@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import StatCards from '../components/StatCards.astro';
+import VrpModule from '../components/VrpModule.astro';
+import Placeholders from '../components/Placeholders.astro';
+import { modules } from '../config/modules';
+import { profile } from '../config/profile';
+import { loadVrp } from '../lib/vrp-data';
+import { formatInstant } from '../lib/vrp-format';
+
+const { module: vrp, totals } = loadVrp();
+---
+<Base title={`${profile.name} · Thành tích`} description={`Thành tích của ${profile.name}: ${profile.tagline}`}>
+  <main class="container stack">
+    <Header />
+    <StatCards totals={totals} hasData={vrp.hasData} />
+    {modules.vrp.enabled && <VrpModule data={vrp} config={modules.vrp} />}
+    {modules.showPlaceholders && <Placeholders />}
+    <footer class="footer">
+      Dữ liệu từ <a href="https://galgos.inf.puc-rio.br/cvrplib/en" rel="noopener">CVRPLIB</a>{vrp.updatedAt ? ` · cập nhật lần cuối ${formatInstant(vrp.updatedAt)}` : ''}
+    </footer>
+  </main>
+</Base>

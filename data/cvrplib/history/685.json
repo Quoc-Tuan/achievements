@@ -1,0 +1,48 @@
+{
+  "instance": "C1_10_10",
+  "boundsId": 685,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3952,
+      "value": [
+        39815.4
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "reporterKind": "user",
+      "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+      "comment": "Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "timestamp": "2026-11-26T07:26:52"
+    },
+    {
+      "boundId": 3067,
+      "value": [
+        39815.6
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "timestamp": "2026-09-28T00:00:00"
+    },
+    {
+      "boundId": 682,
+      "value": [
+        39816.8
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "instance": "R1_10_6",
+  "boundsId": 701,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3216,
+      "value": [
+        46860.3
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Jean-Michel Landry (Université du Québec à Montréal) Reported by Jean-Michel Landry (UQAM) using hgs-advance (Vidal 2026) for extended run with no early stop",
+      "reporterKind": "user",
+      "reporterName": "Jean-Michel Landry (Université du Québec à Montréal)",
+      "comment": "Reported by Jean-Michel Landry (UQAM) using hgs-advance (Vidal 2026) for extended run with no early stop",
+      "timestamp": "2026-11-02T04:10:52"
+    },
+    {
+      "boundId": 3154,
+      "value": [
+        46883.6
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Seiya Takahashi, Tsubasa Kumamoto, Ryotaro Shin, Masahiro Nomura, Isao Ono (Institute of Science Tokyo), using an evolutionary search.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Seiya Takahashi, Tsubasa Kumamoto, Ryotaro Shin, Masahiro Nomura, Isao Ono (Institute of Science Tokyo), using an evolutionary search.",
+      "timestamp": "2026-10-23T00:00:00"
+    },
+    {
+      "boundId": 3061,
+      "value": [
+        46916.5
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "timestamp": "2026-09-27T00:00:00"
+    },
+    {
+      "boundId": 698,
+      "value": [
+        46928.2
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+name: Cập nhật BKS
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # mỗi ngày 06:00 UTC (13:00 giờ Việt Nam)
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 'Tải lại tất cả instance (mất khoảng 30 phút)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: update-bks
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    outputs:
+      crawled_at: ${{ steps.stamp.outputs.at }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      # User-Agent của crawler: URL repo, không dùng email.
+      CRAWLER_CONTACT: ${{ github.server_url }}/${{ github.repository }}
+      # Tuỳ chọn: đặt trong Settings > Variables để ghi đè src/config/identity.params.json
+      # Tuỳ chọn: ghi đè bộ cần crawl, ví dụ cvrp=X,AGS,XL;vrptw=all
+      CRAWL_SETS: ${{ vars.CRAWL_SETS }}
+      IDENTITY_PATTERNS: ${{ vars.IDENTITY_PATTERNS }}
+      IDENTITY_MATCH_ON: ${{ vars.IDENTITY_MATCH_ON }}
+      IDENTITY_FORCE_MINE: ${{ vars.IDENTITY_FORCE_MINE }}
+      IDENTITY_FORCE_NOT_MINE: ${{ vars.IDENTITY_FORCE_NOT_MINE }}
+      IDENTITY_COUNT_TIES: ${{ vars.IDENTITY_COUNT_TIES }}
+      AUTO_MERGE: ${{ vars.AUTO_MERGE }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Test
+        run: npm test
+
+      - name: Lưu snapshot dữ liệu trước khi crawl
+        run: cp -r data/cvrplib "$RUNNER_TEMP/before"
+
+      - name: Crawl CVRPLIB
+        run: npm run crawl -- ${{ inputs.full && '--full' || '' }}
+
+      - name: Ghi mốc thời gian crawl
+        id: stamp
+        run: echo "at=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+
+      - name: Lưu dữ liệu để deploy (kể cả khi PR chưa merge)
+        uses: actions/upload-artifact@v4
+        with:
+          name: cvrplib-data
+          path: data/cvrplib
+          retention-days: 1
+
+      - name: Báo cáo thay đổi
+        id: report
+        run: npm run report -- --before "$RUNNER_TEMP/before" --out "$RUNNER_TEMP/report.md" --json "$RUNNER_TEMP/report.json"
+
+      - name: Có thay đổi dữ liệu không
+        id: diff
+        run: |
+          if [ -n "$(git status --porcelain data)" ]; then echo "dirty=true" >> "$GITHUB_OUTPUT"; else echo "dirty=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Commit
+        if: steps.diff.outputs.dirty == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$AUTO_MERGE" = "true" ]; then
+            git add data
+            git commit -m "Cập nhật dữ liệu CVRPLIB $(date -u +%F)"
+            git push origin HEAD:main
+          else
+            git checkout -B bot/bks-update
+            git add data
+            git commit -m "Cập nhật dữ liệu CVRPLIB $(date -u +%F)"
+            git push --force origin bot/bks-update
+            N=$(gh pr list --head bot/bks-update --state open --json number --jq '.[0].number')
+            if [ -z "$N" ]; then
+              gh pr create --base main --head bot/bks-update \
+                --title "Cập nhật dữ liệu CVRPLIB $(date -u +%F)" --body-file "$RUNNER_TEMP/report.md"
+            else
+              gh pr edit "$N" --body-file "$RUNNER_TEMP/report.md"
+            fi
+          fi
+
+      - name: Mở Issue khi bị vượt BKS
+        if: steps.report.outputs.has_lost == 'true'
+        run: |
+          gh label create bks-lost --color B60205 --description "BKS của mình bị vượt" --force
+          jq -c '.changes[] | select(.kind=="lost")' "$RUNNER_TEMP/report.json" | while read -r c; do
+            inst=$(jq -r '.instance' <<<"$c")
+            title="BKS bị vượt: $inst"
+            # Không mở trùng nếu đã có issue đang mở cho instance này (PR chưa merge thì ngày sau vẫn thấy thay đổi).
+            if gh issue list --label bks-lost --state open --json title --jq '.[].title' | grep -Fxq "$title"; then
+              echo "Đã có issue mở: $title"; continue
+            fi
+            jq -r '"- Instance: \(.instance) (\(.problem)/\(.set))\n- Giá trị của bạn: \(.myBest | tostring)\n- BKS mới: \(.bks.value | tostring)\n- Người báo: \(.bks.by)\n- Lịch sử: https://galgos.inf.puc-rio.br/cvrplib/en/bounds/\(.boundsId)"' <<<"$c" > "$RUNNER_TEMP/issue.md"
+            gh issue create --title "$title" --label bks-lost --body-file "$RUNNER_TEMP/issue.md"
+          done
+
+  deploy:
+    needs: update
+    if: needs.update.result == 'success'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      artifact: true
+      updated_at: ${{ needs.update.outputs.crawled_at }}

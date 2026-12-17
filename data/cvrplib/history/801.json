@@ -1,0 +1,163 @@
+{
+  "instance": "XTW-n469",
+  "boundsId": 801,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4109,
+      "value": [
+        13,
+        39707
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Julien Darlay (Hexaly) Reported by Hexaly 16.0",
+      "reporterKind": "user",
+      "reporterName": "Julien Darlay (Hexaly)",
+      "comment": "Reported by Hexaly 16.0",
+      "timestamp": "2026-12-16T07:33:32"
+    },
+    {
+      "boundId": 3676,
+      "value": [
+        13,
+        39814
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-11T18:24:22"
+    },
+    {
+      "boundId": 3664,
+      "value": [
+        13,
+        39868
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-11T15:21:39"
+    },
+    {
+      "boundId": 3588,
+      "value": [
+        13,
+        39897
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-11T01:18:05"
+    },
+    {
+      "boundId": 3538,
+      "value": [
+        13,
+        39920
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Laio Oriel Seman (IFSC) using a modified version of HGS: the incumbent is seeded with the current BKS and improved by repeatedly re-solving small neighborhoods of routes with independent, parallel HGS populations under threshold acceptance and diverse elite restarts.",
+      "reporterKind": "user",
+      "reporterName": "Laio Oriel Seman (IFSC)",
+      "comment": "using a modified version of HGS: the incumbent is seeded with the current BKS and improved by repeatedly re-solving small neighborhoods of routes with independent, parallel HGS populations under threshold acceptance and diverse elite restarts.",
+      "timestamp": "2026-11-10T13:10:35"
+    },
+    {
+      "boundId": 3518,
+      "value": [
+        13,
+        39934
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-09T16:11:41"
+    },
+    {
+      "boundId": 3477,
+      "value": [
+        13,
+        40017
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization:",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization:",
+      "timestamp": "2026-11-08T07:53:00"
+    },
+    {
+      "boundId": 3422,
+      "value": [
+        13,
+        40096
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Laio Oriel Seman (IFSC) using a modified version of HGS: the incumbent is seeded with the current BKS and improved by repeatedly re-solving small neighborhoods of routes with independent, parallel HGS populations under threshold acceptance and diverse elite restarts.",
+      "reporterKind": "user",
+      "reporterName": "Laio Oriel Seman (IFSC)",
+      "comment": "using a modified version of HGS: the incumbent is seeded with the current BKS and improved by repeatedly re-solving small neighborhoods of routes with independent, parallel HGS populations under threshold acceptance and diverse elite restarts.",
+      "timestamp": "2026-11-05T11:01:05"
+    },
+    {
+      "boundId": 3384,
+      "value": [
+        13,
+        40111
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-04T16:19:26"
+    },
+    {
+      "boundId": 3335,
+      "value": [
+        13,
+        40142
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-03T21:23:38"
+    },
+    {
+      "boundId": 3282,
+      "value": [
+        13,
+        40211
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "instance": "XTW-n280",
+  "boundsId": 774,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3984,
+      "value": [
+        17,
+        42839
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Thibault Gagnaire--Peguet (Independent) Reported by Thibault Gagnaire--Peguet, using AI-assisted PyVRP.",
+      "reporterKind": "user",
+      "reporterName": "Thibault Gagnaire--Peguet (Independent)",
+      "comment": "Reported by Thibault Gagnaire--Peguet, using AI-assisted PyVRP.",
+      "timestamp": "2026-12-06T13:37:56"
+    },
+    {
+      "boundId": 3983,
+      "value": [
+        17,
+        42901
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Thibault Gagnaire--Peguet (Independent) Reported by Thibault Gagnaire--Peguet (independent). Obtained with AI-assisted hybrid genetic search using PyVRP. Independently checked: 17 vehicles, 279 customers, total cost 42,901.",
+      "reporterKind": "user",
+      "reporterName": "Thibault Gagnaire--Peguet (Independent)",
+      "comment": "Reported by Thibault Gagnaire--Peguet (independent). Obtained with AI-assisted hybrid genetic search using PyVRP. Independently checked: 17 vehicles, 279 customers, total cost 42,901.",
+      "timestamp": "2026-12-06T13:23:02"
+    },
+    {
+      "boundId": 3981,
+      "value": [
+        17,
+        42967
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checker.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, verified with an independent feasibility checker.",
+      "timestamp": "2026-11-27T13:47:41"
+    },
+    {
+      "boundId": 3487,
+      "value": [
+        17,
+        42993
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-09T16:06:46"
+    },
+    {
+      "boundId": 3467,
+      "value": [
+        17,
+        43161
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization:",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization:",
+      "timestamp": "2026-11-08T07:53:00"
+    },
+    {
+      "boundId": 3323,
+      "value": [
+        17,
+        43314
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-03T21:23:38"
+    },
+    {
+      "boundId": 3255,
+      "value": [
+        17,
+        43315
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

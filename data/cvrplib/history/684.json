@@ -1,0 +1,61 @@
+{
+  "instance": "C1_10_9",
+  "boundsId": 684,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3953,
+      "value": [
+        40253.3
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "reporterKind": "user",
+      "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+      "comment": "Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "timestamp": "2026-11-26T07:27:12"
+    },
+    {
+      "boundId": 3204,
+      "value": [
+        40278.7
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Arhan Canli (quantavane) Reported by Arhan Canli (Quantavane), using PyVRP (Wouda, Lan and Kool) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Arhan Canli (quantavane)",
+      "comment": "Reported by Arhan Canli (Quantavane), using PyVRP (Wouda, Lan and Kool) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "timestamp": "2026-11-01T07:28:22"
+    },
+    {
+      "boundId": 3149,
+      "value": [
+        40282.2
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Seiya Takahashi, Tsubasa Kumamoto, Ryotaro Shin, Masahiro Nomura, Isao Ono (Institute of Science Tokyo), using an evolutionary search.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Seiya Takahashi, Tsubasa Kumamoto, Ryotaro Shin, Masahiro Nomura, Isao Ono (Institute of Science Tokyo), using an evolutionary search.",
+      "timestamp": "2026-10-23T00:00:00"
+    },
+    {
+      "boundId": 681,
+      "value": [
+        40288.4
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

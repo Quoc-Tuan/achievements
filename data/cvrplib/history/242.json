@@ -1,0 +1,35 @@
+{
+  "instance": "X-n716-k35",
+  "boundsId": 242,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3045,
+      "value": [
+        43350
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "Reported by Yuchen Shi (Tongji University).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Yuchen Shi (Tongji University).",
+      "timestamp": "2026-09-20T00:00:00"
+    },
+    {
+      "boundId": 239,
+      "value": [
+        43373
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

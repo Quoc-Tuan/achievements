@@ -1,0 +1,247 @@
+{
+  "instance": "XTW-n766",
+  "boundsId": 823,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3846,
+      "value": [
+        54,
+        124254
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Aleksandr Chernikov (Alrevion) Reported by Aleksandr Chernikov (Alrevion - A Generator, Uzbekistan)",
+      "reporterKind": "user",
+      "reporterName": "Aleksandr Chernikov (Alrevion)",
+      "comment": "Reported by Aleksandr Chernikov (Alrevion - A Generator, Uzbekistan)",
+      "timestamp": "2026-11-21T04:53:50"
+    },
+    {
+      "boundId": 3726,
+      "value": [
+        54,
+        124267
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-12T11:51:39"
+    },
+    {
+      "boundId": 3716,
+      "value": [
+        54,
+        124269
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "timestamp": "2026-11-12T06:41:50"
+    },
+    {
+      "boundId": 3703,
+      "value": [
+        54,
+        124274
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-12T02:04:50"
+    },
+    {
+      "boundId": 3683,
+      "value": [
+        54,
+        124429
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-11T18:24:22"
+    },
+    {
+      "boundId": 3655,
+      "value": [
+        54,
+        124642
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-11T12:32:00"
+    },
+    {
+      "boundId": 3627,
+      "value": [
+        54,
+        124660
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, custom solver: many searches in parallel, best routes combined by set partitioning",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, custom solver: many searches in parallel, best routes combined by set partitioning",
+      "timestamp": "2026-11-11T07:19:00"
+    },
+    {
+      "boundId": 3600,
+      "value": [
+        55,
+        124319
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-11T01:18:05"
+    },
+    {
+      "boundId": 3569,
+      "value": [
+        56,
+        123399
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "timestamp": "2026-11-10T22:19:32"
+    },
+    {
+      "boundId": 3554,
+      "value": [
+        56,
+        123485
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Laio Oriel Seman (IFSC) using a modified version of HGS: the incumbent is seeded with the current BKS and improved by repeatedly re-solving small neighborhoods of routes with independent, parallel HGS populations under threshold acceptance and diverse elite restarts.",
+      "reporterKind": "user",
+      "reporterName": "Laio Oriel Seman (IFSC)",
+      "comment": "using a modified version of HGS: the incumbent is seeded with the current BKS and improved by repeatedly re-solving small neighborhoods of routes with independent, parallel HGS populations under threshold acceptance and diverse elite restarts.",
+      "timestamp": "2026-11-10T18:30:57"
+    },
+    {
+      "boundId": 3543,
+      "value": [
+        56,
+        123488
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Laio Oriel Seman (IFSC) using a modified version of HGS: the incumbent is seeded with the current BKS and improved by repeatedly re-solving small neighborhoods of routes with independent, parallel HGS populations under threshold acceptance and diverse elite restarts.",
+      "reporterKind": "user",
+      "reporterName": "Laio Oriel Seman (IFSC)",
+      "comment": "using a modified version of HGS: the incumbent is seeded with the current BKS and improved by repeatedly re-solving small neighborhoods of routes with independent, parallel HGS populations under threshold acceptance and diverse elite restarts.",
+      "timestamp": "2026-11-10T15:55:18"
+    },
+    {
+      "boundId": 3534,
+      "value": [
+        56,
+        123526
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-09T16:11:42"
+    },
+    {
+      "boundId": 3496,
+      "value": [
+        56,
+        124345
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-09T16:07:23"
+    },
+    {
+      "boundId": 3462,
+      "value": [
+        57,
+        123477
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-07T23:27:08"
+    },
+    {
+      "boundId": 3404,
+      "value": [
+        58,
+        123647
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-04T16:19:26"
+    },
+    {
+      "boundId": 3355,
+      "value": [
+        58,
+        123694
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-03T21:23:38"
+    },
+    {
+      "boundId": 3304,
+      "value": [
+        58,
+        123877
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

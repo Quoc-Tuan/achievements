@@ -1,0 +1,51 @@
+{
+  "instance": "XTW-n322",
+  "boundsId": 783,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3608,
+      "value": [
+        14,
+        21329
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "timestamp": "2026-11-11T06:30:42"
+    },
+    {
+      "boundId": 3488,
+      "value": [
+        14,
+        21339
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-09T16:06:46"
+    },
+    {
+      "boundId": 3264,
+      "value": [
+        14,
+        21347
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

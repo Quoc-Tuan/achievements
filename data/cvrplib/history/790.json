@@ -1,0 +1,65 @@
+{
+  "instance": "XTW-n367",
+  "boundsId": 790,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3898,
+      "value": [
+        27,
+        36447
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "reporterKind": "user",
+      "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+      "comment": "Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "timestamp": "2026-11-26T06:44:09"
+    },
+    {
+      "boundId": 3471,
+      "value": [
+        27,
+        36500
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization:",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization:",
+      "timestamp": "2026-11-08T07:53:00"
+    },
+    {
+      "boundId": 3435,
+      "value": [
+        27,
+        36535
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-07T11:51:15"
+    },
+    {
+      "boundId": 3271,
+      "value": [
+        27,
+        36537
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

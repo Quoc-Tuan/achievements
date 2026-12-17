@@ -1,0 +1,149 @@
+{
+  "instance": "XTW-n491",
+  "boundsId": 803,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4079,
+      "value": [
+        22,
+        33068
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker",
+      "timestamp": "2026-12-14T14:08:13"
+    },
+    {
+      "boundId": 4038,
+      "value": [
+        22,
+        33073
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker",
+      "timestamp": "2026-12-10T17:16:15"
+    },
+    {
+      "boundId": 4036,
+      "value": [
+        22,
+        33077
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checke",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, verified with an independent feasibility checke",
+      "timestamp": "2026-12-10T15:06:31"
+    },
+    {
+      "boundId": 4031,
+      "value": [
+        22,
+        33079
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "timestamp": "2026-12-10T11:17:11"
+    },
+    {
+      "boundId": 4004,
+      "value": [
+        22,
+        33084
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checker",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, verified with an independent feasibility checker",
+      "timestamp": "2026-12-09T11:55:18"
+    },
+    {
+      "boundId": 3520,
+      "value": [
+        22,
+        33094
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-09T16:11:41"
+    },
+    {
+      "boundId": 3479,
+      "value": [
+        22,
+        33125
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization:",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization:",
+      "timestamp": "2026-11-08T07:53:00"
+    },
+    {
+      "boundId": 3386,
+      "value": [
+        22,
+        33133
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-04T16:19:26"
+    },
+    {
+      "boundId": 3337,
+      "value": [
+        22,
+        33134
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-03T21:23:38"
+    },
+    {
+      "boundId": 3284,
+      "value": [
+        22,
+        33135
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

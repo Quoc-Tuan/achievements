@@ -1,0 +1,38 @@
+# achievements
+
+Trang thành tích cá nhân: các lời giải tốt nhất (BKS) trên [CVRPLIB](https://galgos.inf.puc-rio.br/cvrplib/en). Dữ liệu tự động từ lịch sử bound của từng instance, không nhập tay. Site tĩnh Astro, deploy lên GitHub Pages (repo public).
+
+## Chạy cục bộ
+
+```bash
+npm ci
+npm test            # test parser, trạng thái BKS, báo cáo, dữ liệu giao diện
+npm run crawl       # tải dữ liệu CVRPLIB vào data/cvrplib (tăng dần; --full để tải lại tất cả)
+npm run whoami-check  # liệt kê các reportedBy khớp pattern nhận diện, để kiểm tra không khớp nhầm
+npm run dev         # xem trang
+```
+
+## Cấu hình
+
+| Việc | Ở đâu |
+|---|---|
+| Tên, giới thiệu, link, ảnh đại diện | `src/config/profile.ts`, `public/avatar.svg` |
+| Bộ instance được crawl (mặc định CVRP: X, AGS, XL; VRPTW: Solomon, Homberger, XTW) | `src/config/crawl.params.json`, hoặc Actions variable `CRAWL_SETS` |
+| Bộ hiển thị, màu nhấn, hình ô | `src/config/modules.ts` |
+| Nhận diện account của bạn trên CVRPLIB | `src/config/identity.params.json`, hoặc Actions variables `IDENTITY_*` |
+
+## Tự động hoá (GitHub Actions)
+
+- `update-bks.yml`: mỗi ngày 06:00 UTC, tức 13:00 giờ Việt Nam (hoặc chạy tay, có tuỳ chọn `full`): crawl, báo cáo thay đổi, mở PR (hoặc commit thẳng `main` nếu variable `AUTO_MERGE=true`), mở Issue nhãn `bks-lost` khi bị vượt BKS, rồi deploy.
+- `deploy.yml`: build và deploy lên GitHub Pages. Chạy sau khi crawl, và khi push mã lên `main`.
+
+### Thiết lập một lần
+
+1. Settings > Actions > General: bật "Allow GitHub Actions to create and approve pull requests".
+2. Settings > Pages: ở mục **Build and deployment > Source** chọn **GitHub Actions**.
+3. Settings > Secrets and variables > Actions > **Variables** (tuỳ chọn): `AUTO_MERGE`, `CRAWL_SETS`, `IDENTITY_PATTERNS`, `IDENTITY_MATCH_ON`, `IDENTITY_FORCE_MINE`, `IDENTITY_FORCE_NOT_MINE`, `IDENTITY_COUNT_TIES`.
+4. Actions > "Cập nhật BKS" > Run workflow, tick `full` (crawl lần đầu khoảng 30 phút).
+
+Trang ở `https://<tài-khoản>.github.io/<tên-repo>/`. Chưa bật Pages thì bước deploy chỉ cảnh báo và bỏ qua, phần crawl và báo cáo vẫn chạy.
+
+Không bao giờ đưa token vào mã, URL remote hay log.

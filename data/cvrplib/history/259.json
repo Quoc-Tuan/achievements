@@ -1,0 +1,87 @@
+{
+  "instance": "Antwerp2",
+  "boundsId": 259,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4095,
+      "value": [
+        291206
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Mizo pl (Independent) we* (https://github.com/mizopl/we-star)",
+      "reporterKind": "user",
+      "reporterName": "Mizo pl (Independent)",
+      "comment": "we* (https://github.com/mizopl/we-star)",
+      "timestamp": "2026-12-15T11:44:00"
+    },
+    {
+      "boundId": 3958,
+      "value": [
+        291213
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "reporterKind": "user",
+      "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+      "comment": "Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "timestamp": "2026-11-26T07:29:40"
+    },
+    {
+      "boundId": 3206,
+      "value": [
+        291252
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Arhan Canli (quantavane) Reported by Arhan Canli (Quantavane), using HGS-CVRP (Vidal) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Arhan Canli (quantavane)",
+      "comment": "Reported by Arhan Canli (Quantavane), using HGS-CVRP (Vidal) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "timestamp": "2026-11-01T08:44:29"
+    },
+    {
+      "boundId": 3197,
+      "value": [
+        291256
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Arhan Canli (quantavane) Reported by Arhan Canli (Quantavane), using HGS-CVRP (Vidal) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Arhan Canli (quantavane)",
+      "comment": "Reported by Arhan Canli (Quantavane), using HGS-CVRP (Vidal) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "timestamp": "2026-11-01T05:42:38"
+    },
+    {
+      "boundId": 2927,
+      "value": [
+        291265
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "timestamp": "2026-07-04T21:36:36"
+    },
+    {
+      "boundId": 256,
+      "value": [
+        291350
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

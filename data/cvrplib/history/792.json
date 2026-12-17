@@ -1,0 +1,135 @@
+{
+  "instance": "XTW-n384",
+  "boundsId": 792,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3971,
+      "value": [
+        16,
+        34619
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checker.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, verified with an independent feasibility checker.",
+      "timestamp": "2026-11-26T20:50:30"
+    },
+    {
+      "boundId": 3964,
+      "value": [
+        16,
+        34621
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Zhang Yu (Beihang University) Reported by Yu Zhang, Yi Chu, Yiwen Sun, Shaowei Cai, Chunming Hu and Chuan Luo. Yu Zhang, Chunming Hu and Chuan Luo are with the School of Software, Beihang University. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. The solution was obtained using a metaheuristic method.",
+      "reporterKind": "user",
+      "reporterName": "Zhang Yu (Beihang University)",
+      "comment": "Reported by Yu Zhang, Yi Chu, Yiwen Sun, Shaowei Cai, Chunming Hu and Chuan Luo. Yu Zhang, Chunming Hu and Chuan Luo are with the School of Software, Beihang University. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. The solution was obtained using a metaheuristic method.",
+      "timestamp": "2026-11-26T09:44:01"
+    },
+    {
+      "boundId": 3798,
+      "value": [
+        16,
+        34649
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-16T19:27:59"
+    },
+    {
+      "boundId": 3745,
+      "value": [
+        16,
+        34765
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-12T19:59:57"
+    },
+    {
+      "boundId": 3515,
+      "value": [
+        16,
+        34770
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-09T16:11:41"
+    },
+    {
+      "boundId": 3472,
+      "value": [
+        16,
+        34865
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization:",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization:",
+      "timestamp": "2026-11-08T07:53:00"
+    },
+    {
+      "boundId": 3376,
+      "value": [
+        16,
+        34969
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-04T16:19:25"
+    },
+    {
+      "boundId": 3330,
+      "value": [
+        16,
+        34990
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-03T21:23:38"
+    },
+    {
+      "boundId": 3273,
+      "value": [
+        17,
+        33519
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

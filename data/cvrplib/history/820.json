@@ -1,0 +1,191 @@
+{
+  "instance": "XTW-n716",
+  "boundsId": 820,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4111,
+      "value": [
+        58,
+        86069
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Julien Darlay (Hexaly) Reported by Hexaly 16.0",
+      "reporterKind": "user",
+      "reporterName": "Julien Darlay (Hexaly)",
+      "comment": "Reported by Hexaly 16.0",
+      "timestamp": "2026-12-16T07:33:32"
+    },
+    {
+      "boundId": 4105,
+      "value": [
+        58,
+        86070
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker",
+      "timestamp": "2026-12-15T16:37:55"
+    },
+    {
+      "boundId": 4090,
+      "value": [
+        58,
+        86071
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
+      "timestamp": "2026-12-15T11:29:59"
+    },
+    {
+      "boundId": 3875,
+      "value": [
+        58,
+        86076
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mao Li (Individual) The search slack induction by string removals (SISR) and route recombination by set partitioning with HiGHS",
+      "reporterKind": "user",
+      "reporterName": "Mao Li (Individual)",
+      "comment": "The search slack induction by string removals (SISR) and route recombination by set partitioning with HiGHS",
+      "timestamp": "2026-11-23T21:18:35"
+    },
+    {
+      "boundId": 3682,
+      "value": [
+        58,
+        86084
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-11T18:24:22"
+    },
+    {
+      "boundId": 3626,
+      "value": [
+        58,
+        86086
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, custom solver: many searches in parallel, best routes combined by set partitioning",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, custom solver: many searches in parallel, best routes combined by set partitioning",
+      "timestamp": "2026-11-11T07:19:00"
+    },
+    {
+      "boundId": 3598,
+      "value": [
+        58,
+        86091
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-11T01:18:05"
+    },
+    {
+      "boundId": 3566,
+      "value": [
+        58,
+        86193
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "timestamp": "2026-11-10T22:19:32"
+    },
+    {
+      "boundId": 3531,
+      "value": [
+        58,
+        86196
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-09T16:11:42"
+    },
+    {
+      "boundId": 3459,
+      "value": [
+        58,
+        86207
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-11-07T23:27:08"
+    },
+    {
+      "boundId": 3401,
+      "value": [
+        59,
+        85895
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-04T16:19:26"
+    },
+    {
+      "boundId": 3352,
+      "value": [
+        59,
+        85912
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-03T21:23:38"
+    },
+    {
+      "boundId": 3301,
+      "value": [
+        59,
+        85970
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

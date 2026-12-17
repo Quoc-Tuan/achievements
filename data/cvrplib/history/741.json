@@ -1,0 +1,24 @@
+{
+  "instance": "XTW-n125",
+  "boundsId": 741,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3222,
+      "value": [
+        41,
+        81129
+      ],
+      "statuses": [
+        "BKS",
+        "Optimal"
+      ],
+      "isBks": true,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

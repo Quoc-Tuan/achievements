@@ -1,0 +1,87 @@
+{
+  "instance": "X-n979-k58",
+  "boundsId": 256,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3905,
+      "value": [
+        118918
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "reporterKind": "user",
+      "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+      "comment": "Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "timestamp": "2026-11-26T06:50:22"
+    },
+    {
+      "boundId": 3168,
+      "value": [
+        118923
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Christoph Breunig (LYKOPHOS), using as start the published BKS, subsets of routes are repeatedly re-solved with HGS-CVRP, using threshold acceptance and an elite pool.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Christoph Breunig (LYKOPHOS), using as start the published BKS, subsets of routes are repeatedly re-solved with HGS-CVRP, using threshold acceptance and an elite pool.",
+      "timestamp": "2026-10-25T00:00:00"
+    },
+    {
+      "boundId": 3095,
+      "value": [
+        118924
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Martín Vizzolini (Independent Researcher), by starting with the published BKS and improved on top of it.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Martín Vizzolini (Independent Researcher), by starting with the published BKS and improved on top of it.",
+      "timestamp": "2026-10-12T00:00:00"
+    },
+    {
+      "boundId": 3046,
+      "value": [
+        118940
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Yuchen Shi (Tongji University).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Yuchen Shi (Tongji University).",
+      "timestamp": "2026-09-20T00:00:00"
+    },
+    {
+      "boundId": 2935,
+      "value": [
+        118973
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "timestamp": "2026-07-04T21:39:15"
+    },
+    {
+      "boundId": 253,
+      "value": [
+        118976
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

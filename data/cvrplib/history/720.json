@@ -1,0 +1,48 @@
+{
+  "instance": "RC1_10_5",
+  "boundsId": 720,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3065,
+      "value": [
+        45024.6
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "timestamp": "2026-09-27T00:00:00"
+    },
+    {
+      "boundId": 3049,
+      "value": [
+        45026.5
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "timestamp": "2026-09-26T00:00:00"
+    },
+    {
+      "boundId": 717,
+      "value": [
+        45028.1
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "instance": "XTW-n294",
+  "boundsId": 777,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3970,
+      "value": [
+        22,
+        36728
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checker.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, verified with an independent feasibility checker.",
+      "timestamp": "2026-11-26T20:08:10"
+    },
+    {
+      "boundId": 3759,
+      "value": [
+        22,
+        36741
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Nilesh Patil & Prof. Rupesh Nasre (PACE Lab, Indian Institute of technology Madras) Reported by Nilesh Patil and Prof. Rupesh Nasre (IIT Madras), using ejection-pool route minimisation and k-d route-group decomposition with PyVRP, started from the previous BKS.",
+      "reporterKind": "user",
+      "reporterName": "Nilesh Patil & Prof. Rupesh Nasre (PACE Lab, Indian Institute of technology Madras)",
+      "comment": "Reported by Nilesh Patil and Prof. Rupesh Nasre (IIT Madras), using ejection-pool route minimisation and k-d route-group decomposition with PyVRP, started from the previous BKS.",
+      "timestamp": "2026-11-13T10:07:31"
+    },
+    {
+      "boundId": 3629,
+      "value": [
+        22,
+        36762
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "timestamp": "2026-11-11T10:05:32"
+    },
+    {
+      "boundId": 3581,
+      "value": [
+        22,
+        36964
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-11T01:18:05"
+    },
+    {
+      "boundId": 3258,
+      "value": [
+        23,
+        35259
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

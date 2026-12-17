@@ -1,0 +1,294 @@
+---
+import ModuleShell from './ModuleShell.astro';
+import type { VrpConfig } from '../config/modules';
+import type { VrpModuleData } from '../lib/vrp-types';
+import { cellLabel, formatDate, formatInstant, formatValue, renderDetailHtml, shorten } from '../lib/vrp-format';
+
+interface Props { data: VrpModuleData; config: VrpConfig }
+const { data, config } = Astro.props;
+const problems = data.problems.filter((p) => p.sets.length > 0);
+const kindOf = (id: string) => problems.find((p) => p.id === id)?.valueKind ?? 'single';
+const stale = data.updatedAt ? Date.now() - Date.parse(data.updatedAt) > config.staleAfterDays * 86_400_000 : false;
+// Dữ liệu nhúng cho island: escape "<" để không thoát khỏi thẻ script.
+const payload = JSON.stringify({ problems }).replace(/</g, '\\u003c');
+const showRecent = config.showRecent && data.recent.length > 0;
+---
+<ModuleShell id="vrp" label="Module 01 · Lưới instance" title="VRP: định tuyến phương tiện">
+  <div slot="legend" class="legend" aria-label="Chú thích">
+    <span><i class="mark mark-held"></i>Đang giữ BKS</span>
+    <span><i class="mark mark-lost"></i>Từng là BKS</span>
+    <span><i class="mark mark-none"></i>Chưa có</span>
+  </div>
+
+  <div data-vrp data-shape={config.shape} data-stale-days={config.staleAfterDays}>
+    {!data.hasData && <p class="waiting" style="margin-bottom:16px">Đang chờ lần cập nhật đầu tiên từ CVRPLIB.</p>}
+
+    {problems.length > 1 && (
+      <div class="tabs problem-tabs" role="tablist" aria-label="Bài toán" data-tablist="problem">
+        {problems.map((p, pi) => (
+          <button type="button" class="tab" role="tab" id={`ptab-${p.id}`} data-problem-tab={p.id} aria-controls={`pp-${p.id}`} aria-selected={pi === 0} tabindex={pi === 0 ? 0 : -1}>
+            {p.label}<span class="count">{data.hasData ? p.held : '—'}</span>
+          </button>
+        ))}
+      </div>
+    )}
+
+    {problems.map((p, pi) => (
+      <div class:list={['problem-pane', { 'is-active': pi === 0 }]} id={`pp-${p.id}`} data-problem-pane={p.id} role={problems.length > 1 ? 'tabpanel' : undefined} aria-labelledby={problems.length > 1 ? `ptab-${p.id}` : undefined}>
+        <h3 class="no-js-title">{p.label}</h3>
+        <div class="tabs set-tabs" role="tablist" aria-label={`Bộ instance ${p.label}`} data-tablist={`set-${p.id}`}>
+          {p.sets.map((s, si) => (
+            <button type="button" class="tab" role="tab" id={`stab-${p.id}-${s.id}`} data-set-tab={s.id} data-problem={p.id} aria-controls={`pane-${p.id}-${s.id}`} aria-selected={si === 0} tabindex={si === 0 ? 0 : -1}>
+              Bộ {s.id}<span class="count">{s.held}/{s.total}</span>
+            </button>
+          ))}
+        </div>
+
+        {p.sets.map((s, si) => {
+          const sel = s.instances[s.defaultIndex];
+          return (
+            <div class:list={['pane', { 'is-active': si === 0 }]} id={`pane-${p.id}-${s.id}`} data-pane={`${p.id}/${s.id}`} role="tabpanel" aria-labelledby={`stab-${p.id}-${s.id}`}>
+              <h4 class="no-js-title">Bộ {s.id}</h4>
+              <div class="vrp-body">
+                <div class="panel grid-panel">
+                  <p class="summary">
+                    <span>Bộ <strong>{s.id}</strong> · {s.total} instance · thứ tự theo CVRPLIB (nhỏ → lớn)</span>
+                    <span class="right">
+                      {s.ever > 0 ? <Fragment>giữ <strong>{s.held}</strong> · từng là BKS {s.ever} · {s.contributions} lượt</Fragment> : 'chưa có BKS ở bộ này'}
+                    </span>
+                  </p>
+                  <div class="grid" role="group" aria-label={`Lưới bộ ${s.id}`} style={`--cols:${s.cols}`}>
+                    {s.instances.map((inst, i) => (
+                      <button type="button" class:list={['cell', { 'is-selected': i === s.defaultIndex }]} data-i={i} data-status={inst.status} aria-label={cellLabel(inst, s.total)} aria-pressed={i === s.defaultIndex} tabindex={i === s.defaultIndex ? 0 : -1}>
+                        <span class="dot" aria-hidden="true"></span>
+                      </button>
+                    ))}
+                  </div>
+                  {data.updatedAt && (
+                    <p class:list={['updated', { stale }]} data-updated={data.updatedAt}>
+                      <span class="warn-dot" aria-hidden="true"></span>
+                      <span>Cập nhật từ CVRPLIB lúc {formatInstant(data.updatedAt)}</span>
+                      <span class="stale-note">(dữ liệu có thể đã cũ)</span>
+                    </p>
+                  )}
+                </div>
+                <aside class="panel detail-panel" data-detail aria-live="polite" aria-label={`Chi tiết instance, bộ ${s.id}`} set:html={renderDetailHtml(sel, s, p.valueKind)} />
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    ))}
+
+    {showRecent && (
+      <div class="panel recent">
+        <h3>Hoạt động gần đây</h3>
+        <ul>
+          {data.recent.map((e) => (
+            <li>
+              <i class:list={['mark', e.type === 'gained' ? 'mark-held' : 'mark-lost']} aria-hidden="true"></i>
+              <span>{e.type === 'gained' ? 'Đạt BKS' : 'Bị vượt'}</span>
+              <a class="inst" href={`#${e.problem}/${e.set}/${e.instance}`}>{e.instance}</a>
+              <span>{formatValue(e.value, kindOf(e.problem))}</span>
+              {e.by && <span class="muted" title={e.by}>bởi {shorten(e.by, 40)}</span>}
+              <span class="when">{formatDate(e.timestamp)}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+    <script type="application/json" id="vrp-data" set:html={payload} />
+  </div>
+</ModuleShell>
+
+<script>
+  import { renderDetailHtml } from '../lib/vrp-format';
+  import type { VrpProblem, VrpSet } from '../lib/vrp-types';
+
+  function init() {
+    const root = document.querySelector<HTMLElement>('[data-vrp]');
+    const raw = document.getElementById('vrp-data');
+    if (!root || !raw) return;
+    const problems = (JSON.parse(raw.textContent || '{}').problems ?? []) as VrpProblem[];
+    if (problems.length === 0) return;
+
+    const key = (p: string, s: string) => `${p}/${s}`;
+    const getProblem = (p: string) => problems.find((x) => x.id === p);
+    const getSet = (p: string, s: string): VrpSet | undefined => getProblem(p)?.sets.find((x) => x.id === s);
+    const pane = (p: string, s: string) => root.querySelector<HTMLElement>(`[data-pane="${key(p, s)}"]`);
+
+    const selected = new Map<string, number>();
+    const activeSet = new Map<string, string>();
+    for (const p of problems) {
+      activeSet.set(p.id, p.sets[0].id);
+      for (const s of p.sets) selected.set(key(p.id, s.id), s.defaultIndex);
+    }
+    let activeProblem: string = problems[0].id;
+    let interacted = false;
+
+    const cellsOf = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLButtonElement>('.cell'));
+
+    function renderDetail(p: string, s: string, i: number) {
+      const el = pane(p, s)?.querySelector<HTMLElement>('[data-detail]');
+      const set = getSet(p, s);
+      const prob = getProblem(p);
+      if (!el || !set || !prob || !set.instances[i]) return;
+      const tag = `${p}/${s}/${i}`;
+      if (el.dataset.shown === tag) return;
+      el.dataset.shown = tag;
+      el.innerHTML = renderDetailHtml(set.instances[i], set, prob.valueKind);
+    }
+
+    function writeHash() {
+      if (!interacted) return;
+      const s = activeSet.get(activeProblem)!;
+      const set = getSet(activeProblem, s);
+      const i = selected.get(key(activeProblem, s)) ?? 0;
+      const name = set?.instances[i]?.name;
+      history.replaceState(null, '', `#${activeProblem}/${s}${name ? `/${name}` : ''}`);
+    }
+
+    function select(p: string, s: string, i: number) {
+      selected.set(key(p, s), i);
+      const el = pane(p, s);
+      if (el) {
+        cellsOf(el).forEach((c, idx) => {
+          const on = idx === i;
+          c.classList.toggle('is-selected', on);
+          c.setAttribute('aria-pressed', String(on));
+        });
+        setRoving(el, i);
+      }
+      renderDetail(p, s, i);
+      writeHash();
+    }
+
+    function setRoving(el: HTMLElement, i: number) {
+      cellsOf(el).forEach((c, idx) => c.setAttribute('tabindex', idx === i ? '0' : '-1'));
+    }
+
+    function showSet(p: string, s: string) {
+      activeSet.set(p, s);
+      const problemEl = root!.querySelector<HTMLElement>(`[data-problem-pane="${p}"]`);
+      problemEl?.querySelectorAll<HTMLElement>('[data-pane]').forEach((el) => el.classList.toggle('is-active', el.dataset.pane === key(p, s)));
+      problemEl?.querySelectorAll<HTMLElement>('[data-set-tab]').forEach((t) => {
+        const on = t.dataset.setTab === s;
+        t.setAttribute('aria-selected', String(on));
+        t.setAttribute('tabindex', on ? '0' : '-1');
+      });
+      renderDetail(p, s, selected.get(key(p, s)) ?? 0);
+      writeHash();
+    }
+
+    function showProblem(p: string) {
+      activeProblem = p;
+      root!.querySelectorAll<HTMLElement>('[data-problem-pane]').forEach((el) => el.classList.toggle('is-active', el.dataset.problemPane === p));
+      root!.querySelectorAll<HTMLElement>('[data-problem-tab]').forEach((t) => {
+        const on = t.dataset.problemTab === p;
+        t.setAttribute('aria-selected', String(on));
+        t.setAttribute('tabindex', on ? '0' : '-1');
+      });
+      showSet(p, activeSet.get(p)!);
+    }
+
+    /** Hash dạng #problem/set/instance. Trả về true nếu áp dụng được. */
+    function applyHash(): boolean {
+      const m = decodeURIComponent(location.hash.slice(1)).match(/^([^/]+)(?:\/([^/]+))?(?:\/(.+))?$/);
+      if (!m || !getProblem(m[1])) return false;
+      const [, p, s, inst] = m;
+      const was = interacted;
+      interacted = false; // không ghi lại hash khi đang áp dụng hash
+      showProblem(p);
+      if (s && getSet(p, s)) {
+        showSet(p, s);
+        const idx = inst ? getSet(p, s)!.instances.findIndex((x) => x.name === inst) : -1;
+        if (idx >= 0) select(p, s, idx);
+      }
+      interacted = was;
+      return true;
+    }
+
+    // Tab (bài toán và bộ): click + mũi tên trái/phải
+    root.addEventListener('click', (ev) => {
+      const t = (ev.target as HTMLElement).closest<HTMLElement>('[data-problem-tab], [data-set-tab], .cell');
+      if (!t) return;
+      interacted = true;
+      if (t.dataset.problemTab) return showProblem(t.dataset.problemTab);
+      if (t.dataset.setTab) return showSet(t.dataset.problem!, t.dataset.setTab);
+      const el = t.closest<HTMLElement>('[data-pane]')!;
+      const [p, s] = el.dataset.pane!.split('/');
+      select(p, s, Number(t.dataset.i));
+    });
+
+    root.addEventListener('keydown', (ev) => {
+      const target = ev.target as HTMLElement;
+      const tab = target.closest<HTMLElement>('[role="tab"]');
+      if (tab) {
+        const list = Array.from(tab.parentElement!.querySelectorAll<HTMLElement>('[role="tab"]'));
+        let i = list.indexOf(tab);
+        if (ev.key === 'ArrowRight') i = (i + 1) % list.length;
+        else if (ev.key === 'ArrowLeft') i = (i - 1 + list.length) % list.length;
+        else if (ev.key === 'Home') i = 0;
+        else if (ev.key === 'End') i = list.length - 1;
+        else return;
+        ev.preventDefault();
+        list[i].focus();
+        list[i].click();
+        return;
+      }
+      const cell = target.closest<HTMLButtonElement>('.cell');
+      if (!cell) return;
+      const el = cell.closest<HTMLElement>('[data-pane]')!;
+      const [p, s] = el.dataset.pane!.split('/');
+      const set = getSet(p, s)!;
+      const cells = cellsOf(el);
+      const i = Number(cell.dataset.i);
+      let next = i;
+      if (ev.key === 'ArrowRight') next = i + 1;
+      else if (ev.key === 'ArrowLeft') next = i - 1;
+      else if (ev.key === 'ArrowDown') next = i + set.cols;
+      else if (ev.key === 'ArrowUp') next = i - set.cols;
+      else if (ev.key === 'Home') next = 0;
+      else if (ev.key === 'End') next = cells.length - 1;
+      else return;
+      ev.preventDefault();
+      if (next < 0 || next >= cells.length) return;
+      setRoving(el, next);
+      cells[next].focus();
+    });
+
+    // Xem trước khi hover (chuột) hoặc focus bàn phím; rời lưới thì trở lại ô đã chọn.
+    root.querySelectorAll<HTMLElement>('[data-pane]').forEach((el) => {
+      const [p, s] = el.dataset.pane!.split('/');
+      const restore = () => renderDetail(p, s, selected.get(key(p, s)) ?? 0);
+      el.addEventListener('pointerover', (ev) => {
+        const c = (ev.target as HTMLElement).closest<HTMLElement>('.cell');
+        if (c && (ev as PointerEvent).pointerType === 'mouse') renderDetail(p, s, Number(c.dataset.i));
+      });
+      el.querySelector('.grid')?.addEventListener('pointerleave', restore);
+      el.addEventListener('focusin', (ev) => {
+        const c = (ev.target as HTMLElement).closest<HTMLElement>('.cell');
+        if (c) renderDetail(p, s, Number(c.dataset.i));
+      });
+      el.addEventListener('focusout', (ev) => {
+        const to = (ev as FocusEvent).relatedTarget as Node | null;
+        if (!to || !el.querySelector('.grid')?.contains(to)) restore();
+      });
+    });
+
+    // Dữ liệu cũ: kiểm tra ở trình duyệt để cảnh báo đúng cả khi trang không được build lại.
+    const staleDays = Number(root.dataset.staleDays || 7);
+    root.querySelectorAll<HTMLElement>('[data-updated]').forEach((u) => {
+      const age = Date.now() - Date.parse(u.dataset.updated!);
+      u.classList.toggle('stale', Number.isFinite(age) && age > staleDays * 86_400_000);
+    });
+
+    const onHash = () => {
+      if (applyHash()) pane(activeProblem, activeSet.get(activeProblem)!)?.scrollIntoView({ block: 'nearest' });
+    };
+    window.addEventListener('hashchange', onHash);
+    applyHash();
+  }
+
+  init();
+</script>

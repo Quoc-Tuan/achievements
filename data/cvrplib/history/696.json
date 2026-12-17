@@ -1,0 +1,35 @@
+{
+  "instance": "R1_10_1",
+  "boundsId": 696,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3211,
+      "value": [
+        52982
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Jean-Michel Landry (Université du Québec à Montréal) Reported by Jean-Michel Landry (Université du Québec à Montréal) using HGS (Vidal) variant",
+      "reporterKind": "user",
+      "reporterName": "Jean-Michel Landry (Université du Québec à Montréal)",
+      "comment": "Reported by Jean-Michel Landry (Université du Québec à Montréal) using HGS (Vidal) variant",
+      "timestamp": "2026-11-01T13:52:55"
+    },
+    {
+      "boundId": 693,
+      "value": [
+        53026.1
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

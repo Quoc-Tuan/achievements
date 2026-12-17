@@ -1,0 +1,35 @@
+{
+  "instance": "RC2_10_4",
+  "boundsId": 729,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3960,
+      "value": [
+        15654.5
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Zhang Yu (Beihang University) Reported by Yu Zhang, Yi Chu, Yiwen Sun, Shaowei Cai, Chunming Hu and Chuan Luo. Yu Zhang, Chunming Hu and Chuan Luo are with the School of Software, Beihang University. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. The solution was obtained using a metaheuristic method.",
+      "reporterKind": "user",
+      "reporterName": "Zhang Yu (Beihang University)",
+      "comment": "Reported by Yu Zhang, Yi Chu, Yiwen Sun, Shaowei Cai, Chunming Hu and Chuan Luo. Yu Zhang, Chunming Hu and Chuan Luo are with the School of Software, Beihang University. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. The solution was obtained using a metaheuristic method.",
+      "timestamp": "2026-11-26T09:41:08"
+    },
+    {
+      "boundId": 726,
+      "value": [
+        15654.7
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

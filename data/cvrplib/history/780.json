@@ -1,0 +1,121 @@
+{
+  "instance": "XTW-n308",
+  "boundsId": 780,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4019,
+      "value": [
+        9,
+        26953
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checker",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, verified with an independent feasibility checker",
+      "timestamp": "2026-12-09T22:21:08"
+    },
+    {
+      "boundId": 3900,
+      "value": [
+        9,
+        27168
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "reporterKind": "user",
+      "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+      "comment": "Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "timestamp": "2026-11-26T06:45:23"
+    },
+    {
+      "boundId": 3865,
+      "value": [
+        9,
+        27174
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Aleksandr Chernikov (Alrevion) Reported by Aleksandr Chernikov (Alrevion - A Generator, Uzbekistan)",
+      "reporterKind": "user",
+      "reporterName": "Aleksandr Chernikov (Alrevion)",
+      "comment": "Reported by Aleksandr Chernikov (Alrevion - A Generator, Uzbekistan)",
+      "timestamp": "2026-11-23T06:01:52"
+    },
+    {
+      "boundId": 3854,
+      "value": [
+        9,
+        27180
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Aleksandr Chernikov (Alrevion) Reported by Aleksandr Chernikov (Alrevion - A Generator, Uzbekistan)",
+      "reporterKind": "user",
+      "reporterName": "Aleksandr Chernikov (Alrevion)",
+      "comment": "Reported by Aleksandr Chernikov (Alrevion - A Generator, Uzbekistan)",
+      "timestamp": "2026-11-22T04:48:28"
+    },
+    {
+      "boundId": 3417,
+      "value": [
+        9,
+        27185
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Laio Oriel Seman (IFSC) using a modified version of HGS: the incumbent is seeded with the current BKS and improved by repeatedly re-solving small neighborhoods of routes with independent, parallel HGS populations under threshold acceptance and diverse elite restarts.",
+      "reporterKind": "user",
+      "reporterName": "Laio Oriel Seman (IFSC)",
+      "comment": "using a modified version of HGS: the incumbent is seeded with the current BKS and improved by repeatedly re-solving small neighborhoods of routes with independent, parallel HGS populations under threshold acceptance and diverse elite restarts.",
+      "timestamp": "2026-11-05T10:05:32"
+    },
+    {
+      "boundId": 3372,
+      "value": [
+        9,
+        27190
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-04T16:19:25"
+    },
+    {
+      "boundId": 3325,
+      "value": [
+        9,
+        27191
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mario (DataFirst Logistics) DataFirst Logistics, own solver",
+      "reporterKind": "user",
+      "reporterName": "Mario (DataFirst Logistics)",
+      "comment": "DataFirst Logistics, own solver",
+      "timestamp": "2026-11-03T21:23:38"
+    },
+    {
+      "boundId": 3261,
+      "value": [
+        9,
+        27207
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

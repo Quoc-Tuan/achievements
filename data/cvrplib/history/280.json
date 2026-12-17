@@ -1,0 +1,126 @@
+{
+  "instance": "XL-n1048-k237",
+  "boundsId": 280,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3171,
+      "value": [
+        380090
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "Reported by Arhan Canli.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Arhan Canli.",
+      "timestamp": "2026-10-27T00:00:00"
+    },
+    {
+      "boundId": 3104,
+      "value": [
+        380091
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Shiyao Bian (Independent Researcher), using an intelligent decompose-and-intensify matheuristic built around HGS-CVRP.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Shiyao Bian (Independent Researcher), using an intelligent decompose-and-intensify matheuristic built around HGS-CVRP.",
+      "timestamp": "2026-10-22T00:00:00"
+    },
+    {
+      "boundId": 2969,
+      "value": [
+        380092
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From Yue Huang (University of Notre Dame). Briefly, the method starts from the published solution and combines randomized near-optimal exact-cover restarts, short HGS descents in PyVRP, and exact CP-SAT recombination over a pool of 3,456 distinct routes. The search was orchestrated by Poolish, an internally developed autonomous optimization agent; every candidate was scored by a frozen, solver-independent verifier.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From Yue Huang (University of Notre Dame). Briefly, the method starts from the published solution and combines randomized near-optimal exact-cover restarts, short HGS descents in PyVRP, and exact CP-SAT recombination over a pool of 3,456 distinct routes. The search was orchestrated by Poolish, an internally developed autonomous optimization agent; every candidate was scored by a frozen, solver-independent verifier.",
+      "timestamp": "2026-09-04T00:34:27"
+    },
+    {
+      "boundId": 1028,
+      "value": [
+        380107
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: AILSII+ From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "AILSII+",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-02-02T00:22:50"
+    },
+    {
+      "boundId": 1027,
+      "value": [
+        380149
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Sorry I'm Late From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Sorry I'm Late",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-02-01T18:19:03"
+    },
+    {
+      "boundId": 1026,
+      "value": [
+        380158
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: AILSII+ From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "AILSII+",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T12:29:57"
+    },
+    {
+      "boundId": 1025,
+      "value": [
+        380204
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: AILSII+ From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "AILSII+",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T12:05:51"
+    },
+    {
+      "boundId": 1024,
+      "value": [
+        380207
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: AILSII+ From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "AILSII+",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T01:10:14"
+    },
+    {
+      "boundId": 277,
+      "value": [
+        380211
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

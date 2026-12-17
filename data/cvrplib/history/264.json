@@ -1,0 +1,74 @@
+{
+  "instance": "Ghent1",
+  "boundsId": 264,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4100,
+      "value": [
+        469452
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Mizo pl (Independent) we* (https://github.com/mizopl/we-star)",
+      "reporterKind": "user",
+      "reporterName": "Mizo pl (Independent)",
+      "comment": "we* (https://github.com/mizopl/we-star)",
+      "timestamp": "2026-12-15T11:44:01"
+    },
+    {
+      "boundId": 3948,
+      "value": [
+        469453
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "reporterKind": "user",
+      "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+      "comment": "Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "timestamp": "2026-11-26T07:23:58"
+    },
+    {
+      "boundId": 3200,
+      "value": [
+        469481
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Arhan Canli (quantavane) Reported by Arhan Canli (Quantavane), using HGS-CVRP (Vidal) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Arhan Canli (quantavane)",
+      "comment": "Reported by Arhan Canli (Quantavane), using HGS-CVRP (Vidal) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "timestamp": "2026-11-01T05:43:02"
+    },
+    {
+      "boundId": 2932,
+      "value": [
+        469482
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "timestamp": "2026-07-04T21:38:28"
+    },
+    {
+      "boundId": 261,
+      "value": [
+        469531
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

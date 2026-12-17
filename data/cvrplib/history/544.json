@@ -1,0 +1,35 @@
+{
+  "instance": "RC1_4_9",
+  "boundsId": 544,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3052,
+      "value": [
+        7713.5
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "timestamp": "2026-09-26T00:00:00"
+    },
+    {
+      "boundId": 541,
+      "value": [
+        7717.7
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

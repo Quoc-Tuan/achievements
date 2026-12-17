@@ -1,0 +1,87 @@
+{
+  "instance": "X-n1001-k43",
+  "boundsId": 257,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3162,
+      "value": [
+        72332
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "Reported by Martín Vizzolini (Independent Researcher), starting with the published BKSs and improved on top of them.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Martín Vizzolini (Independent Researcher), starting with the published BKSs and improved on top of them.",
+      "timestamp": "2026-10-24T00:00:00"
+    },
+    {
+      "boundId": 3087,
+      "value": [
+        72334
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Luca Accorsi (Google) using a variation of filo2x.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Luca Accorsi (Google) using a variation of filo2x.",
+      "timestamp": "2026-10-08T00:00:00"
+    },
+    {
+      "boundId": 3082,
+      "value": [
+        72338
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Luca Accorsi (Google) using a variation of filo2x.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Luca Accorsi (Google) using a variation of filo2x.",
+      "timestamp": "2026-10-03T00:00:00"
+    },
+    {
+      "boundId": 2937,
+      "value": [
+        72346
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From Thibaut Vidal (École Polytechnique de Montréal), using HGS Advance for the VRPTW from The Innovation Game.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From Thibaut Vidal (École Polytechnique de Montréal), using HGS Advance for the VRPTW from The Innovation Game.",
+      "timestamp": "2026-07-04T21:44:34"
+    },
+    {
+      "boundId": 2936,
+      "value": [
+        72353
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "timestamp": "2026-07-04T21:39:35"
+    },
+    {
+      "boundId": 254,
+      "value": [
+        72355
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

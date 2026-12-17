@@ -1,0 +1,48 @@
+{
+  "instance": "RC2_10_2",
+  "boundsId": 727,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3975,
+      "value": [
+        24245.7
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Zhang Yu (Beihang University) Reported by Yu Zhang, Yi Chu, Yiwen Sun, Shaowei Cai, Chunming Hu and Chuan Luo. Yu Zhang, Chunming Hu and Chuan Luo are with the School of Software, Beihang University. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. The solution was obtained using a metaheuristic method.",
+      "reporterKind": "user",
+      "reporterName": "Zhang Yu (Beihang University)",
+      "comment": "Reported by Yu Zhang, Yi Chu, Yiwen Sun, Shaowei Cai, Chunming Hu and Chuan Luo. Yu Zhang, Chunming Hu and Chuan Luo are with the School of Software, Beihang University. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. The solution was obtained using a metaheuristic method.",
+      "timestamp": "2026-11-27T03:12:18"
+    },
+    {
+      "boundId": 3907,
+      "value": [
+        24248.1
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "reporterKind": "user",
+      "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+      "comment": "Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "timestamp": "2026-11-26T06:51:34"
+    },
+    {
+      "boundId": 724,
+      "value": [
+        24248.6
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

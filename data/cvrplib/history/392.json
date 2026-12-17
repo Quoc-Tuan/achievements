@@ -1,0 +1,23 @@
+{
+  "instance": "C204",
+  "boundsId": 392,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 389,
+      "value": [
+        588.1
+      ],
+      "statuses": [
+        "BKS",
+        "Optimal"
+      ],
+      "isBks": true,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

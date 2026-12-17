@@ -1,0 +1,22 @@
+---
+import type { OverviewTotals } from '../lib/vrp-types';
+import { formatNumber } from '../lib/vrp-format';
+interface Props { totals: OverviewTotals; hasData: boolean }
+const { totals, hasData } = Astro.props;
+const v = (n: number) => (hasData ? formatNumber(n) : '—');
+const cards = [
+  { label: 'Đang giữ BKS', value: v(totals.heldCount), note: 'instance', acc: true },
+  { label: 'Lượt đóng góp BKS', value: v(totals.totalContributions), note: 'đã từng + hiện tại', acc: false },
+  { label: 'Instance từng là BKS', value: v(totals.everCount), note: 'gồm cả đã bị vượt', acc: false },
+  { label: 'Bộ instance tham gia', value: v(totals.setsWithResults), note: totals.problemsWithResults || '—', acc: false },
+];
+---
+<section class="cards" aria-label="Tổng quan">
+  {cards.map((c) => (
+    <div class="card">
+      <span class="small">{c.label}</span>
+      <span class:list={['num', { acc: c.acc }]}>{c.value}</span>
+      <span class="small">{c.note}</span>
+    </div>
+  ))}
+</section>

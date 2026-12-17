@@ -1,0 +1,8 @@
+{
+  "_doc": "patterns: văn bản thường (không phân biệt hoa thường/dấu), hoặc 're:<regex>' áp lên văn bản đã chuẩn hoá (không dấu, lowercase). matchOn: 'user' = chỉ tên người nộp (User:/Team:), 'all' = cả ô Reported By gồm comment. Env ghi đè: IDENTITY_PATTERNS (ngăn cách ;), IDENTITY_MATCH_ON, IDENTITY_FORCE_MINE, IDENTITY_FORCE_NOT_MINE, IDENTITY_COUNT_TIES.",
+  "patterns": ["Tuan Le (Optima Lab)"],
+  "matchOn": "user",
+  "forceMine": [],
+  "forceNotMine": [],
+  "countTies": false
+}

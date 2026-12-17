@@ -1,0 +1,35 @@
+{
+  "instance": "X-n701-k44",
+  "boundsId": 241,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3083,
+      "value": [
+        81899
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "Reported by Luca Accorsi (Google) using a variation of filo2x.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Luca Accorsi (Google) using a variation of filo2x.",
+      "timestamp": "2026-10-08T00:00:00"
+    },
+    {
+      "boundId": 238,
+      "value": [
+        81923
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

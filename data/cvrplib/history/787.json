@@ -1,0 +1,79 @@
+{
+  "instance": "XTW-n344",
+  "boundsId": 787,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3879,
+      "value": [
+        15,
+        24836
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "timestamp": "2026-11-24T08:00:57"
+    },
+    {
+      "boundId": 3870,
+      "value": [
+        15,
+        24866
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Mao Li (Individual) Reported by Mao Li using hybrid genetic search reoptimized five routes of a solution assembled by set partitioning.",
+      "reporterKind": "user",
+      "reporterName": "Mao Li (Individual)",
+      "comment": "Reported by Mao Li using hybrid genetic search reoptimized five routes of a solution assembled by set partitioning.",
+      "timestamp": "2026-11-23T17:21:22"
+    },
+    {
+      "boundId": 3806,
+      "value": [
+        15,
+        25000
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
+      "timestamp": "2026-11-17T10:07:06"
+    },
+    {
+      "boundId": 3785,
+      "value": [
+        15,
+        25070
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS.",
+      "timestamp": "2026-11-14T08:47:26"
+    },
+    {
+      "boundId": 3268,
+      "value": [
+        16,
+        24376
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

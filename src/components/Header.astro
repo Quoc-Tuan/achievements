@@ -1,0 +1,16 @@
+---
+import { profile } from '../config/profile';
+import { withBase } from '../lib/base';
+---
+<header class="header">
+  <img class="avatar" src={withBase(profile.avatar)} alt={profile.name} width="96" height="96" />
+  <div>
+    <h1>{profile.name}</h1>
+    <p class="tagline">{profile.tagline}</p>
+    {profile.links.length > 0 && (
+      <nav class="links" aria-label="Liên kết">
+        {profile.links.map((l) => <a href={l.href} rel="noopener">{l.label}</a>)}
+      </nav>
+    )}
+  </div>
+</header>

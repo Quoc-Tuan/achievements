@@ -1,0 +1,490 @@
+{
+  "instance": "XL-n6034-k61",
+  "boundsId": 356,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3019,
+      "value": [
+        64249
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "Improved solution reported by Qianlong Wang, Wenhui Bai, Zengle Ge, Huaiming Li and Annan Li (Famou Agent Team, Baidu AI Cloud), using a decomposition-based improvement heuristic.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Improved solution reported by Qianlong Wang, Wenhui Bai, Zengle Ge, Huaiming Li and Annan Li (Famou Agent Team, Baidu AI Cloud), using a decomposition-based improvement heuristic.",
+      "timestamp": "2026-09-11T00:00:00"
+    },
+    {
+      "boundId": 2163,
+      "value": [
+        64251
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "OptVerse-CityU",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-02-11T15:52:08"
+    },
+    {
+      "boundId": 2162,
+      "value": [
+        64254
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "OptVerse-CityU",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-02-10T01:39:38"
+    },
+    {
+      "boundId": 2161,
+      "value": [
+        64255
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "OptVerse-CityU",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-02-09T02:08:10"
+    },
+    {
+      "boundId": 2160,
+      "value": [
+        64260
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "OptVerse-CityU",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-02-02T19:27:09"
+    },
+    {
+      "boundId": 2159,
+      "value": [
+        64286
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: TQrouting From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "TQrouting",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-28T21:16:23"
+    },
+    {
+      "boundId": 2158,
+      "value": [
+        64288
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: TQrouting From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "TQrouting",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-22T01:52:20"
+    },
+    {
+      "boundId": 2157,
+      "value": [
+        64290
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: TQrouting From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "TQrouting",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-22T00:39:40"
+    },
+    {
+      "boundId": 2156,
+      "value": [
+        64291
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: TQrouting From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "TQrouting",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-21T23:38:34"
+    },
+    {
+      "boundId": 2155,
+      "value": [
+        64293
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: TQrouting From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "TQrouting",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-21T22:41:56"
+    },
+    {
+      "boundId": 2154,
+      "value": [
+        64294
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: TQrouting From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "TQrouting",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-21T21:39:57"
+    },
+    {
+      "boundId": 2153,
+      "value": [
+        64295
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: TQrouting From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "TQrouting",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-21T19:40:40"
+    },
+    {
+      "boundId": 2152,
+      "value": [
+        64296
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: TQrouting From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "TQrouting",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-21T18:38:42"
+    },
+    {
+      "boundId": 2151,
+      "value": [
+        64298
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: TQrouting From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "TQrouting",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-21T17:37:17"
+    },
+    {
+      "boundId": 2150,
+      "value": [
+        64305
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "OptVerse-CityU",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-21T17:06:43"
+    },
+    {
+      "boundId": 2149,
+      "value": [
+        64306
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: TQrouting From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "TQrouting",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-21T16:39:46"
+    },
+    {
+      "boundId": 2148,
+      "value": [
+        64308
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "OptVerse-CityU",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-19T21:04:33"
+    },
+    {
+      "boundId": 2147,
+      "value": [
+        64317
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "OptVerse-CityU",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-18T01:28:31"
+    },
+    {
+      "boundId": 2146,
+      "value": [
+        64346
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "OptVerse-CityU",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-17T20:54:24"
+    },
+    {
+      "boundId": 2145,
+      "value": [
+        64367
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "OptVerse-CityU",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-16T23:39:13"
+    },
+    {
+      "boundId": 2144,
+      "value": [
+        64388
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-16T12:30:06"
+    },
+    {
+      "boundId": 2143,
+      "value": [
+        64389
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "OptVerse-CityU",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-16T10:19:51"
+    },
+    {
+      "boundId": 2142,
+      "value": [
+        64398
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T19:00:06"
+    },
+    {
+      "boundId": 2141,
+      "value": [
+        64401
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T18:55:06"
+    },
+    {
+      "boundId": 2140,
+      "value": [
+        64405
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T18:50:07"
+    },
+    {
+      "boundId": 2139,
+      "value": [
+        64408
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T18:36:47"
+    },
+    {
+      "boundId": 2138,
+      "value": [
+        64409
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T18:35:07"
+    },
+    {
+      "boundId": 2137,
+      "value": [
+        64410
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T18:15:06"
+    },
+    {
+      "boundId": 2136,
+      "value": [
+        64413
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T18:10:07"
+    },
+    {
+      "boundId": 2135,
+      "value": [
+        64417
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T18:05:06"
+    },
+    {
+      "boundId": 2134,
+      "value": [
+        64420
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T18:00:07"
+    },
+    {
+      "boundId": 2133,
+      "value": [
+        64421
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T17:30:06"
+    },
+    {
+      "boundId": 2132,
+      "value": [
+        64423
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T17:20:07"
+    },
+    {
+      "boundId": 2131,
+      "value": [
+        64427
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T17:10:02"
+    },
+    {
+      "boundId": 2130,
+      "value": [
+        64429
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T17:00:06"
+    },
+    {
+      "boundId": 2129,
+      "value": [
+        64436
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Team: Galileo From CVRP BKS Challenge.",
+      "reporterKind": "team",
+      "reporterName": "Galileo",
+      "comment": "From CVRP BKS Challenge.",
+      "timestamp": "2026-01-15T15:25:07"
+    },
+    {
+      "boundId": 353,
+      "value": [
+        64448
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

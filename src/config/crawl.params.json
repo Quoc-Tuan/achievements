@@ -1,0 +1,7 @@
+{
+  "_doc": "Các bộ instance sẽ được crawl theo từng bài toán. Dùng 'all' để lấy mọi bộ trên trang danh sách. Ghi đè bằng env CRAWL_SETS, ví dụ: 'cvrp=X,AGS,XL;vrptw=Solomon,Homberger,XTW' (bài toán không nhắc tới giữ nguyên cấu hình file).",
+  "sets": {
+    "cvrp": ["X", "AGS", "XL"],
+    "vrptw": ["Solomon", "Homberger", "XTW"]
+  }
+}

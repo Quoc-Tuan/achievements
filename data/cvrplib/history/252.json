@@ -1,0 +1,100 @@
+{
+  "instance": "X-n895-k37",
+  "boundsId": 252,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4077,
+      "value": [
+        53829
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: tabatakenichi (shibaura institute of technology) Reported by tabata (SIT), using an AILS-II based.",
+      "reporterKind": "user",
+      "reporterName": "tabatakenichi (shibaura institute of technology)",
+      "comment": "Reported by tabata (SIT), using an AILS-II based.",
+      "timestamp": "2026-12-13T18:47:29"
+    },
+    {
+      "boundId": 4073,
+      "value": [
+        53838
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: tabatakenichi (shibaura institute of technology) Reported by tabata (SIT), using an AILS-II based.",
+      "reporterKind": "user",
+      "reporterName": "tabatakenichi (shibaura institute of technology)",
+      "comment": "Reported by tabata (SIT), using an AILS-II based.",
+      "timestamp": "2026-12-13T04:36:08"
+    },
+    {
+      "boundId": 4059,
+      "value": [
+        53842
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: tabatakenichi (shibaura institute of technology) Reported by tabata (SIT), using an AILS-II based.",
+      "reporterKind": "user",
+      "reporterName": "tabatakenichi (shibaura institute of technology)",
+      "comment": "Reported by tabata (SIT), using an AILS-II based.",
+      "timestamp": "2026-12-12T16:07:33"
+    },
+    {
+      "boundId": 4058,
+      "value": [
+        53844
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: tabatakenichi (shibaura institute of technology) Reported by tabata (SIT), using an AILS-II based.",
+      "reporterKind": "user",
+      "reporterName": "tabatakenichi (shibaura institute of technology)",
+      "comment": "Reported by tabata (SIT), using an AILS-II based.",
+      "timestamp": "2026-12-12T15:03:18"
+    },
+    {
+      "boundId": 3164,
+      "value": [
+        53845
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Christoph Breunig (LYKOPHOS), using as start the published BKS, subsets of routes are repeatedly re-solved with HGS-CVRP, using threshold acceptance and an elite pool.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Christoph Breunig (LYKOPHOS), using as start the published BKS, subsets of routes are repeatedly re-solved with HGS-CVRP, using threshold acceptance and an elite pool.",
+      "timestamp": "2026-10-25T00:00:00"
+    },
+    {
+      "boundId": 3086,
+      "value": [
+        53849
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Luca Accorsi (Google) using a variation of filo2x.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Luca Accorsi (Google) using a variation of filo2x.",
+      "timestamp": "2026-10-08T00:00:00"
+    },
+    {
+      "boundId": 249,
+      "value": [
+        53860
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

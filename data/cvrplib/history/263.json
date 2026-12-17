@@ -1,0 +1,113 @@
+{
+  "instance": "Flanders2",
+  "boundsId": 263,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4099,
+      "value": [
+        4363112
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Mizo pl (Independent) we* (https://github.com/mizopl/we-star)",
+      "reporterKind": "user",
+      "reporterName": "Mizo pl (Independent)",
+      "comment": "we* (https://github.com/mizopl/we-star)",
+      "timestamp": "2026-12-15T11:44:01"
+    },
+    {
+      "boundId": 3949,
+      "value": [
+        4363372
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "reporterKind": "user",
+      "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+      "comment": "Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "timestamp": "2026-11-26T07:24:40"
+    },
+    {
+      "boundId": 3794,
+      "value": [
+        4364275
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Irfan Mahmutogullari (Independent Researcher) Reported by Irfan Mahmutogullari (Independent Researcher) using AI-assisted local re-optimization (exact window solving / warm-started HGS-CVRP) starting from the previous BKS.",
+      "reporterKind": "user",
+      "reporterName": "Irfan Mahmutogullari (Independent Researcher)",
+      "comment": "Reported by Irfan Mahmutogullari (Independent Researcher) using AI-assisted local re-optimization (exact window solving / warm-started HGS-CVRP) starting from the previous BKS.",
+      "timestamp": "2026-11-16T14:50:32"
+    },
+    {
+      "boundId": 3205,
+      "value": [
+        4364450
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Arhan Canli (quantavane) Reported by Arhan Canli (Quantavane), using HGS-CVRP (Vidal) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Arhan Canli (quantavane)",
+      "comment": "Reported by Arhan Canli (Quantavane), using HGS-CVRP (Vidal) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "timestamp": "2026-11-01T08:44:00"
+    },
+    {
+      "boundId": 3090,
+      "value": [
+        4364492
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Martín Vizzolini (Independent Researcher), by starting with the published BKS and improved on top of it.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Martín Vizzolini (Independent Researcher), by starting with the published BKS and improved on top of it.",
+      "timestamp": "2026-10-12T00:00:00"
+    },
+    {
+      "boundId": 3043,
+      "value": [
+        4365725
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Obtained by Tobias Linke (Enpal Fulfillment B.V.), using a warm refinement of the published solutions (credit for those starting solutions remains with their original authors).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Obtained by Tobias Linke (Enpal Fulfillment B.V.), using a warm refinement of the published solutions (credit for those starting solutions remains with their original authors).",
+      "timestamp": "2026-09-12T00:00:00"
+    },
+    {
+      "boundId": 2931,
+      "value": [
+        4365762
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "timestamp": "2026-07-04T21:37:45"
+    },
+    {
+      "boundId": 260,
+      "value": [
+        4373244
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

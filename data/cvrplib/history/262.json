@@ -1,0 +1,100 @@
+{
+  "instance": "Flanders1",
+  "boundsId": 262,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4098,
+      "value": [
+        7237631
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Mizo pl (Independent) we* (https://github.com/mizopl/we-star)",
+      "reporterKind": "user",
+      "reporterName": "Mizo pl (Independent)",
+      "comment": "we* (https://github.com/mizopl/we-star)",
+      "timestamp": "2026-12-15T11:44:00"
+    },
+    {
+      "boundId": 3950,
+      "value": [
+        7238108
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "reporterKind": "user",
+      "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
+      "comment": "Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
+      "timestamp": "2026-11-26T07:25:27"
+    },
+    {
+      "boundId": 3793,
+      "value": [
+        7238592
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Irfan Mahmutogullari (Independent Researcher) Reported by Irfan Mahmutogullari (Independent Researcher) using AI-assisted local re-optimization (exact window solving / warm-started HGS-CVRP) starting from the previous BKS.",
+      "reporterKind": "user",
+      "reporterName": "Irfan Mahmutogullari (Independent Researcher)",
+      "comment": "Reported by Irfan Mahmutogullari (Independent Researcher) using AI-assisted local re-optimization (exact window solving / warm-started HGS-CVRP) starting from the previous BKS.",
+      "timestamp": "2026-11-16T14:50:32"
+    },
+    {
+      "boundId": 3203,
+      "value": [
+        7238613
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Arhan Canli (quantavane) Reported by Arhan Canli (Quantavane), using HGS-CVRP (Vidal) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "reporterKind": "user",
+      "reporterName": "Arhan Canli (quantavane)",
+      "comment": "Reported by Arhan Canli (Quantavane), using HGS-CVRP (Vidal) to re-optimise groups of nearby routes, starting from the published BKS.",
+      "timestamp": "2026-11-01T06:51:21"
+    },
+    {
+      "boundId": 3042,
+      "value": [
+        7238677
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Obtained by Tobias Linke (Enpal Fulfillment B.V.), using a warm refinement of the published solutions (credit for those starting solutions remains with their original authors).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Obtained by Tobias Linke (Enpal Fulfillment B.V.), using a warm refinement of the published solutions (credit for those starting solutions remains with their original authors).",
+      "timestamp": "2026-09-12T00:00:00"
+    },
+    {
+      "boundId": 2930,
+      "value": [
+        7238697
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From Xie et al., 2026 (10.48550/arXiv.2602.23092).",
+      "timestamp": "2026-07-04T21:37:31"
+    },
+    {
+      "boundId": 259,
+      "value": [
+        7240118
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

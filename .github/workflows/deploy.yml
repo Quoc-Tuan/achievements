@@ -1,0 +1,92 @@
+name: Deploy (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+    # Dữ liệu do workflow "Cập nhật BKS" tự deploy; tài liệu không cần deploy.
+    paths-ignore: ['data/**', '*.md', 'specs_design.md', '.claude/**']
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      artifact:
+        description: 'Dùng dữ liệu crawl mới nhất từ artifact cvrplib-data thay vì dữ liệu đã commit'
+        type: boolean
+        default: false
+      updated_at:
+        description: 'Thời điểm crawl (ISO UTC), hiển thị ở "cập nhật lần cuối"'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      IDENTITY_PATTERNS: ${{ vars.IDENTITY_PATTERNS }}
+      IDENTITY_MATCH_ON: ${{ vars.IDENTITY_MATCH_ON }}
+      IDENTITY_FORCE_MINE: ${{ vars.IDENTITY_FORCE_MINE }}
+      IDENTITY_FORCE_NOT_MINE: ${{ vars.IDENTITY_FORCE_NOT_MINE }}
+      IDENTITY_COUNT_TIES: ${{ vars.IDENTITY_COUNT_TIES }}
+    steps:
+      # Thất bại ở đây nghĩa là Pages chưa bật (Settings > Pages > Source: GitHub Actions).
+      - name: Lấy cấu hình Pages
+        id: pages
+        uses: actions/configure-pages@v5
+        continue-on-error: true
+
+      - name: Cảnh báo nếu chưa bật Pages
+        if: steps.pages.outcome != 'success'
+        run: echo "::warning::Chưa bật GitHub Pages cho repo này (Settings > Pages > Source = GitHub Actions). Bỏ qua deploy."
+
+      - uses: actions/checkout@v4
+        if: steps.pages.outcome == 'success'
+
+      - uses: actions/setup-node@v4
+        if: steps.pages.outcome == 'success'
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+        if: steps.pages.outcome == 'success'
+
+      - name: Lấy dữ liệu crawl mới nhất
+        if: steps.pages.outcome == 'success' && inputs.artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: cvrplib-data
+          path: data/cvrplib
+
+      - name: Test
+        if: steps.pages.outcome == 'success'
+        run: npm test
+
+      - name: Build
+        if: steps.pages.outcome == 'success'
+        env:
+          CVRPLIB_UPDATED_AT: ${{ inputs.updated_at }}
+          SITE_BASE: ${{ steps.pages.outputs.base_path }}
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+        run: npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outcome == 'success'
+        with:
+          path: dist
+
+      - name: Deploy
+        id: deployment
+        if: steps.pages.outcome == 'success'
+        uses: actions/deploy-pages@v4

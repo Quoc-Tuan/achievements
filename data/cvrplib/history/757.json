@@ -1,0 +1,37 @@
+{
+  "instance": "XTW-n200",
+  "boundsId": 757,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3869,
+      "value": [
+        18,
+        33012
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Mao Li (Individual) Reported by Mao Li using fixed-fleet slack induction by string removals (SISR)",
+      "reporterKind": "user",
+      "reporterName": "Mao Li (Individual)",
+      "comment": "Reported by Mao Li using fixed-fleet slack induction by string removals (SISR)",
+      "timestamp": "2026-11-23T17:19:42"
+    },
+    {
+      "boundId": 3238,
+      "value": [
+        18,
+        33014
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Initial solution from the XTW instance-generation document (Uchoa, Malheiros, Queiroga, Martinelli, and Subramanian, 2026).",
+      "timestamp": "2026-11-02T17:40:48"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "instance": "X-n536-k96",
+  "boundsId": 229,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 4107,
+      "value": [
+        94809
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "reporterKind": "user",
+      "reporterName": "Tuan Le (Optima Lab)",
+      "comment": "Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "timestamp": "2026-12-16T03:52:26"
+    },
+    {
+      "boundId": 3103,
+      "value": [
+        94832
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Shiyao Bian (Independent Researcher), using an intelligent decompose-and-intensify matheuristic built around HGS-CVRP.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Shiyao Bian (Independent Researcher), using an intelligent decompose-and-intensify matheuristic built around HGS-CVRP.",
+      "timestamp": "2026-10-22T00:00:00"
+    },
+    {
+      "boundId": 3100,
+      "value": [
+        94834
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Yuchen Shi (Tongji University).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Yuchen Shi (Tongji University).",
+      "timestamp": "2026-10-13T00:00:00"
+    },
+    {
+      "boundId": 3044,
+      "value": [
+        94840
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Reported by Yuchen Shi (Tongji University).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by Yuchen Shi (Tongji University).",
+      "timestamp": "2026-09-20T00:00:00"
+    },
+    {
+      "boundId": 226,
+      "value": [
+        94846
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}

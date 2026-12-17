@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+
+# File riêng, chỉ để ở máy (không đưa lên repo public)
+NOTE.md
+specs_design.md
+CLAUDE.md
+.claude/

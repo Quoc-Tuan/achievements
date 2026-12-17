@@ -1,0 +1,36 @@
+---
+import '@fontsource/space-grotesk/latin-700.css';
+import '@fontsource/space-grotesk/vietnamese-700.css';
+import '@fontsource/inter/latin-400.css';
+import '@fontsource/inter/vietnamese-400.css';
+import '@fontsource/inter/latin-600.css';
+import '@fontsource/inter/vietnamese-600.css';
+import '@fontsource/jetbrains-mono/latin-400.css';
+import '@fontsource/jetbrains-mono/vietnamese-400.css';
+import '@fontsource/jetbrains-mono/latin-500.css';
+import '@fontsource/jetbrains-mono/vietnamese-500.css';
+import '../styles/global.css';
+import { modules } from '../config/modules';
+import { withBase } from '../lib/base';
+
+interface Props { title: string; description: string }
+const { title, description } = Astro.props;
+const DEFAULT_ACC = '#C77D00';
+const acc = modules.vrp.accent;
+const style = acc.toLowerCase() === DEFAULT_ACC.toLowerCase() ? undefined : `--acc:${acc}`;
+---
+<!doctype html>
+<html lang="vi" style={style}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#FFFFFF" />
+    <link rel="icon" href={withBase('/avatar.svg')} type="image/svg+xml" />
+    <title>{title}</title>
+    <script is:inline>document.documentElement.classList.add('js');</script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

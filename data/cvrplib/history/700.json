@@ -1,0 +1,48 @@
+{
+  "instance": "R1_10_5",
+  "boundsId": 700,
+  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "rows": [
+    {
+      "boundId": 3213,
+      "value": [
+        50365.5
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Jean-Michel Landry (Université du Québec à Montréal) Reported by Jean-Michel Landry (Université du Québec à Montréal) using HGS (Vidal) variant",
+      "reporterKind": "user",
+      "reporterName": "Jean-Michel Landry (Université du Québec à Montréal)",
+      "comment": "Reported by Jean-Michel Landry (Université du Québec à Montréal) using HGS (Vidal) variant",
+      "timestamp": "2026-11-01T14:14:42"
+    },
+    {
+      "boundId": 3060,
+      "value": [
+        50388.5
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
+      "timestamp": "2026-09-27T00:00:00"
+    },
+    {
+      "boundId": 697,
+      "value": [
+        50406.7
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "From literature until 2025.",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "From literature until 2025.",
+      "timestamp": "2025-12-31T00:00:00"
+    }
+  ]
+}
