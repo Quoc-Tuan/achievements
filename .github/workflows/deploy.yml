@@ -27,12 +27,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      pages_ok: ${{ steps.pages.outcome == 'success' }}
     env:
       IDENTITY_PATTERNS: ${{ vars.IDENTITY_PATTERNS }}
       IDENTITY_MATCH_ON: ${{ vars.IDENTITY_MATCH_ON }}
@@ -86,7 +85,16 @@ jobs:
         with:
           path: dist
 
+  # deploy-pages phải chạy ở job riêng, sau khi artifact "github-pages" đã được hoàn tất.
+  deploy:
+    needs: build
+    if: needs.build.outputs.pages_ok == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy
         id: deployment
-        if: steps.pages.outcome == 'success'
         uses: actions/deploy-pages@v4
