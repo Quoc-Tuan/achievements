@@ -7,3 +7,7 @@ NOTE.md
 specs_design.md
 CLAUDE.md
 .claude/
+
+# Output of "npm run report" when run locally
+report.md
+report.json
