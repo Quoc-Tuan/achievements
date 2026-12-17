@@ -1,17 +1,30 @@
 {
   "instance": "X-n837-k142",
   "boundsId": 249,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-17T10:51:46.171Z",
   "rows": [
     {
-      "boundId": 3085,
+      "boundId": 4167,
       "value": [
-        193721
+        193718
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "reporterKind": "user",
+      "reporterName": "Tuan Le (Optima Lab)",
+      "comment": "Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "timestamp": "2026-12-17T10:40:38"
+    },
+    {
+      "boundId": 3085,
+      "value": [
+        193721
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "Reported by Luca Accorsi (Google) using a variation of filo2x.",
       "reporterKind": null,
       "reporterName": null,
