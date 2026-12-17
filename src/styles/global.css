@@ -204,3 +204,11 @@ html:not(.js) .pane { margin-bottom: 32px; }
 .grid-panel .legend { margin-top: 0; }
 /* Space between the "Set X ..." summary line and the grid */
 .grid-panel .summary { margin-bottom: 14px; }
+
+/* Detail box keeps one fixed height for every instance */
+.detail-grid dd { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.detail-last { height: 3.6em; overflow: hidden; }
+.detail-name { word-break: normal; overflow-wrap: anywhere; }
+.detail-panel { flex-basis: 290px; }
+.detail-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.detail-grid dt { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

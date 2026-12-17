@@ -63,28 +63,31 @@ export function cellLabel(inst: VrpInstance, total: number): string {
 export function renderDetailHtml(inst: VrpInstance, set: VrpSet, kind: ValueKind): string {
   const e = escapeHtml;
   const rows: [string, string, string?][] = [];
-  if (inst.n !== null) rows.push(['Customers (n)', String(inst.n)]);
-  if (inst.k !== null) rows.push(['Min. vehicles (k)', String(inst.k)]);
+  // Every row is always rendered ("—" when empty) so the panel keeps the same height for any instance.
+  rows.push(['Customers (n)', inst.n !== null ? String(inst.n) : '—']);
+  rows.push(['Min. vehicles (k)', inst.k !== null ? String(inst.k) : '—']);
   rows.push(['Current BKS', inst.bks ? formatValue(inst.bks.value, kind) : '—']);
   rows.push(['My best', formatValue(inst.myBest?.value, kind)]);
   rows.push(['BKS contributions', String(inst.contributions)]);
   if (inst.status === 'lost' && inst.bks) rows.push(['BKS holder', e(shorten(inst.bks.holder)), inst.bks.holder]);
+  else rows.push(['BKS holder', '—']);
 
   const dl = rows
     .map(([k, v, title]) => `<div><dt>${e(k)}</dt><dd${title ? ` title="${e(title)}"` : ''}>${k === 'BKS holder' ? v : e(v)}</dd></div>`)
     .join('');
 
-  const last = inst.lastContribution
+  // One slot at the bottom (fixed height in CSS): contribution info, or the "no history" note, never both.
+  const last = !inst.hasHistory
+    ? '<p class="detail-last detail-note">History could not be loaded.</p>'
+    : inst.lastContribution
     ? `<p class="detail-last">Last contribution: ${formatDate(inst.lastContribution.timestamp)} · <a href="${DOWNLOAD_URL}${inst.lastContribution.boundId}" rel="noopener">Download solution</a></p>`
-    : '';
+    : '<p class="detail-last">Last contribution: —</p>';
   const post = inst.post ? `<p class="detail-post">Post: <a href="${e(inst.post.url)}">${e(inst.post.title)}</a></p>` : '';
-  const nohist = !inst.hasHistory ? '<p class="detail-note">History could not be loaded.</p>' : '';
 
   return (
     `<p class="mono-label">#${inst.index} / ${set.total}</p>` +
     `<h3 class="detail-name"><a href="${e(inst.boundsUrl)}" target="_blank" rel="noopener">${e(inst.name)}</a></h3>` +
     `<p><span class="badge badge-${inst.status}">${STATUS_LABEL[inst.status]}</span></p>` +
-    nohist +
     `<dl class="detail-grid">${dl}</dl>` +
     last +
     post

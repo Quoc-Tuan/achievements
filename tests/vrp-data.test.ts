@@ -118,11 +118,12 @@ describe('định dạng', () => {
     const html = renderDetailHtml(held, t, 'vehicles-distance');
     expect(html).toContain('29 veh · 38,151');
     expect(html).toContain('Holding BKS');
-    expect(html).not.toContain('BKS holder');
+    expect(html).toContain('<dt>BKS holder</dt><dd>—</dd>'); // row always present, empty unless lost
     expect(html).toContain('/cvrplib/en/download/bound/4155');
     const lost = { ...held, status: 'lost' as const, bks: { value: [28, 1], holder: 'User: <script>alert(1)</script> Lab', timestamp: 'x' } };
     const h2 = renderDetailHtml(lost, t, 'vehicles-distance');
     expect(h2).toContain('BKS holder');
+    expect(h2).toContain('title="User: &lt;script&gt;');
     expect(h2).not.toContain('<script>');
     expect(escapeHtml('<a "b">&')).toBe('&lt;a &quot;b&quot;&gt;&amp;');
     const noHist = renderDetailHtml({ ...held, hasHistory: false, status: 'none' }, t, 'vehicles-distance');

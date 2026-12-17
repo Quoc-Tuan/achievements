@@ -149,14 +149,15 @@ const showRecent = config.showRecent && data.recent.length > 0;
       history.replaceState(null, '', `#${activeProblem}/${s}${name ? `/${name}` : ''}`);
     }
 
-    function select(p: string, s: string, i: number) {
+    /** `pick` = a real user click; selecting from the URL hash (refresh, shared link) shows the details but does not enlarge the dot. */
+    function select(p: string, s: string, i: number, pick = true) {
       selected.set(key(p, s), i);
       const el = pane(p, s);
       if (el) {
         cellsOf(el).forEach((c, idx) => {
           const on = idx === i;
           c.classList.toggle('is-selected', on);
-          c.classList.toggle('is-picked', on); // only a user pick (click, keyboard, link) enlarges the dot
+          c.classList.toggle('is-picked', on && pick); // only a user pick (click, keyboard, link) enlarges the dot
           c.setAttribute('aria-pressed', String(on));
         });
         setRoving(el, i);
@@ -204,7 +205,7 @@ const showRecent = config.showRecent && data.recent.length > 0;
       if (s && getSet(p, s)) {
         showSet(p, s);
         const idx = inst ? getSet(p, s)!.instances.findIndex((x) => x.name === inst) : -1;
-        if (idx >= 0) select(p, s, idx);
+        if (idx >= 0) select(p, s, idx, false);
       }
       interacted = was;
       return true;
