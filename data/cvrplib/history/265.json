@@ -1,17 +1,56 @@
 {
   "instance": "Ghent2",
   "boundsId": 265,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-17T14:30:29.083Z",
   "rows": [
     {
-      "boundId": 4101,
+      "boundId": 4212,
       "value": [
-        257562
+        257532
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-17T12:44:55"
+    },
+    {
+      "boundId": 4204,
+      "value": [
+        257545
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-17T11:51:32"
+    },
+    {
+      "boundId": 4198,
+      "value": [
+        257551
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-17T11:35:36"
+    },
+    {
+      "boundId": 4101,
+      "value": [
+        257562
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Mizo pl (Independent) we* (https://github.com/mizopl/we-star)",
       "reporterKind": "user",
       "reporterName": "Mizo pl (Independent)",

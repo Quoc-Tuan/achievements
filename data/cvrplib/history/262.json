@@ -1,17 +1,56 @@
 {
   "instance": "Flanders1",
   "boundsId": 262,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-17T14:30:29.083Z",
   "rows": [
     {
-      "boundId": 4098,
+      "boundId": 4209,
       "value": [
-        7237631
+        7237299
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-17T12:44:06"
+    },
+    {
+      "boundId": 4201,
+      "value": [
+        7237506
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-17T11:50:41"
+    },
+    {
+      "boundId": 4196,
+      "value": [
+        7237607
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-17T11:35:01"
+    },
+    {
+      "boundId": 4098,
+      "value": [
+        7237631
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Mizo pl (Independent) we* (https://github.com/mizopl/we-star)",
       "reporterKind": "user",
       "reporterName": "Mizo pl (Independent)",

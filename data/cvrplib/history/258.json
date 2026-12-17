@@ -1,17 +1,43 @@
 {
   "instance": "Antwerp1",
   "boundsId": 258,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-17T14:30:29.083Z",
   "rows": [
     {
-      "boundId": 4094,
+      "boundId": 4205,
       "value": [
-        477253
+        477211
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-17T12:42:41"
+    },
+    {
+      "boundId": 4199,
+      "value": [
+        477238
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-17T11:50:03"
+    },
+    {
+      "boundId": 4094,
+      "value": [
+        477253
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Mizo pl (Independent) we* (https://github.com/mizopl/we-star)",
       "reporterKind": "user",
       "reporterName": "Mizo pl (Independent)",
