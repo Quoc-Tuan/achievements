@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n586",
   "boundsId": 811,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-18T22:43:06.250Z",
   "rows": [
+    {
+      "boundId": 4268,
+      "value": [
+        29,
+        59106
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "Reported by the CVRPLib team using hgs_advance (https://github.com/Galgos-PUC-Rio/hgs_advance).",
+      "reporterKind": null,
+      "reporterName": null,
+      "comment": "Reported by the CVRPLib team using hgs_advance (https://github.com/Galgos-PUC-Rio/hgs_advance).",
+      "timestamp": "2026-12-18T19:39:00"
+    },
     {
       "boundId": 3809,
       "value": [
         30,
         55846
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
       "reporterKind": "user",
       "reporterName": "Francesco Saccomanno (UNICAL)",
