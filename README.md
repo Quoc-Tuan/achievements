@@ -17,7 +17,7 @@ npm run dev         # xem trang
 | Việc | Ở đâu |
 |---|---|
 | Tên, giới thiệu, link, ảnh đại diện | `src/config/profile.ts`, `public/avatar.svg` |
-| Bộ instance được crawl (mặc định CVRP: X, AGS, XL; VRPTW: Solomon, Homberger, XTW) | `src/config/crawl.params.json`, hoặc Actions variable `CRAWL_SETS` |
+| Bộ instance được crawl (mặc định CVRP: X, AGS, XL; VRPTW: Homberger, XTW; đã bỏ Solomon vì toàn bộ 56 instance đã chứng minh tối ưu) | `src/config/crawl.params.json`, hoặc Actions variable `CRAWL_SETS` |
 | Bộ hiển thị, màu nhấn, hình ô | `src/config/modules.ts` |
 | Nhận diện account của bạn trên CVRPLIB | `src/config/identity.params.json`, hoặc Actions variables `IDENTITY_*` |
 
