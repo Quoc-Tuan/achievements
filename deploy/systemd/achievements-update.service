@@ -1,0 +1,11 @@
+[Unit]
+Description=Update CVRPLIB data for the achievements site (crawl, commit and push when data changed)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=@REPO@
+ExecStart=@REPO@/scripts/local-update.sh
+TimeoutStartSec=45min
+Nice=10

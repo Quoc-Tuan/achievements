@@ -36,3 +36,12 @@ npm run dev         # xem trang
 Trang ở `https://<tài-khoản>.github.io/<tên-repo>/`. Chưa bật Pages thì bước deploy chỉ cảnh báo và bỏ qua, phần crawl và báo cáo vẫn chạy.
 
 Không bao giờ đưa token vào mã, URL remote hay log.
+
+## Cập nhật theo lịch trên máy cá nhân (tuỳ chọn)
+
+Lịch `schedule` của GitHub hay bị trễ hoặc bỏ lỡ nhiều mốc giờ. Có thể chạy crawl ngay trên máy bằng `systemd` timer:
+
+- `scripts/local-update.sh`: kéo `main` mới nhất, crawl, và chỉ khi dữ liệu thật sự đổi thì commit + push lên `main`. Push này kích hoạt `deploy.yml` để dựng lại trang. Script không đọc hay in token; `git push` dùng credential helper đã cấu hình cho repo. Chạy thử không đụng vào repo: `DRY_RUN=1 scripts/local-update.sh`.
+- `scripts/install-local-timer.sh`: cài timer ở mức người dùng (`~/.config/systemd/user/`, không cần sudo), chạy mỗi 30 phút, `Persistent=true` nên máy bật lại sẽ chạy bù ngay. Gỡ: `scripts/install-local-timer.sh uninstall`.
+- Xem log: `journalctl --user -u achievements-update -n 50 --no-pager`. Chạy ngay: `systemctl --user start achievements-update.service`.
+- Giữ lịch của GitHub làm dự phòng khi máy tắt. Hai bên cùng chạy không hại vì crawl chỉ ghi file khi nội dung đổi.

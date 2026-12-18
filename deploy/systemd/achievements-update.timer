@@ -1,0 +1,12 @@
+[Unit]
+Description=Run the achievements data update every 30 minutes
+
+[Timer]
+# Every 30 minutes (at :00 and :30), with a small random delay so runs are not exactly on the minute.
+OnCalendar=*:0/30
+RandomizedDelaySec=120
+# If the machine was off or asleep at a scheduled time, run once as soon as it is back.
+Persistent=true
+
+[Install]
+WantedBy=timers.target

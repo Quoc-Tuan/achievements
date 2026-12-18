@@ -3,8 +3,9 @@ name: Deploy (GitHub Pages)
 on:
   push:
     branches: [main]
-    # Dữ liệu do workflow "Cập nhật BKS" tự deploy; tài liệu không cần deploy.
-    paths-ignore: ['data/**', '*.md', 'specs_design.md', '.claude/**']
+    # Push dữ liệu (từ máy local, scripts/local-update.sh) cũng cần deploy, nên không bỏ qua data/**.
+    # Commit của bot trong workflow "Cập nhật BKS" dùng GITHUB_TOKEN nên không kích hoạt push; workflow đó tự gọi deploy.
+    paths-ignore: ['*.md', 'specs_design.md', '.claude/**', 'deploy/**']
   workflow_dispatch:
   workflow_call:
     inputs:
