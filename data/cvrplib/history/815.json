@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n641",
   "boundsId": 815,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-18T14:30:42.314Z",
   "rows": [
+    {
+      "boundId": 4253,
+      "value": [
+        10,
+        36456
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checker",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, verified with an independent feasibility checker",
+      "timestamp": "2026-12-18T14:28:33"
+    },
     {
       "boundId": 3454,
       "value": [
         10,
         36459
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
       "reporterKind": "user",
       "reporterName": "Francesco Saccomanno (UNICAL)",
