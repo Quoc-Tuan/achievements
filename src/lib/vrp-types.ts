@@ -9,6 +9,8 @@ export interface VrpInstance {
   n: number | null;
   k: number | null;
   status: Status;
+  /** CVRPLIB marks a proven-optimal solution ("Optimal" badge): no better BKS can exist. */
+  optimal: boolean;
   /** false nếu chưa tải được lịch sử của instance. */
   hasHistory: boolean;
   bks: { value: number[]; holder: string; timestamp: string } | null;
@@ -22,6 +24,8 @@ export interface VrpInstance {
 export interface VrpSet {
   id: string;
   total: number;
+  /** Instances with a proven-optimal solution (cannot be improved). */
+  optimal: number;
   held: number;
   ever: number;
   contributions: number;

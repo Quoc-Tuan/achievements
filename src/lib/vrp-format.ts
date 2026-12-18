@@ -56,7 +56,7 @@ export function escapeHtml(s: string): string {
 export const DOWNLOAD_URL = 'https://galgos.inf.puc-rio.br/cvrplib/en/download/bound/';
 
 export function cellLabel(inst: VrpInstance, total: number): string {
-  return `${inst.name}, #${inst.index} of ${total}, ${STATUS_LABEL[inst.status]}`;
+  return `${inst.name}, #${inst.index} of ${total}, ${STATUS_LABEL[inst.status]}${inst.optimal ? ', proven optimal' : ''}`;
 }
 
 /** HTML panel chi tiết (specs 4.6). Mọi chuỗi động đều được escape. */
@@ -87,7 +87,7 @@ export function renderDetailHtml(inst: VrpInstance, set: VrpSet, kind: ValueKind
   return (
     `<p class="mono-label">#${inst.index} / ${set.total}</p>` +
     `<h3 class="detail-name"><a href="${e(inst.boundsUrl)}" target="_blank" rel="noopener">${e(inst.name)}</a></h3>` +
-    `<p><span class="badge badge-${inst.status}">${STATUS_LABEL[inst.status]}</span></p>` +
+    `<p><span class="badge badge-${inst.status}">${STATUS_LABEL[inst.status]}</span>${inst.optimal ? ' <span class="badge badge-optimal">Proven optimal</span>' : ''}</p>` +
     `<dl class="detail-grid">${dl}</dl>` +
     last +
     post

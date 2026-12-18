@@ -8,6 +8,7 @@
   --text: #14181d;
   --muted: #5b6572;
   --dot-none: #c3cad2;
+  --dot-opt: #dfe3e8;
   --acc: #c77d00;
   --acc-text: color-mix(in srgb, var(--acc) 65%, #000);
   --acc-hover: color-mix(in srgb, var(--acc) 45%, #000);
@@ -62,6 +63,7 @@ button { font: inherit; color: inherit; }
 .mark-held { background: var(--acc); box-shadow: 0 0 8px color-mix(in srgb, var(--acc) 45%, transparent); }
 .mark-lost { box-shadow: inset 0 0 0 2px var(--acc); }
 .mark-none { background: var(--dot-none); }
+.mark-opt { background: var(--dot-opt); transform: scale(0.6); }
 [data-shape='star'] .mark, [data-shape='star'] .dot { border-radius: 0; clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); }
 [data-shape='star'] .mark-lost, [data-shape='star'] .cell[data-status='lost'] .dot { background: var(--acc); box-shadow: none; opacity: 0.38; }
 [data-shape='star'] .mark-held, [data-shape='star'] .cell[data-status='held'] .dot { box-shadow: none; }
@@ -212,3 +214,9 @@ html:not(.js) .pane { margin-bottom: 32px; }
 .detail-panel { flex-basis: 290px; }
 .detail-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .detail-grid dt { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Proven optimal: still a circle (grid stays uniform) but small and pale, so the instances that can still be improved stand out. */
+.cell[data-optimal='true'][data-status='none'] .dot { width: 34%; background: var(--dot-opt); }
+.cell[data-optimal='true'][data-status='held'] .dot { background: radial-gradient(circle, #fff 0 20%, var(--acc) 24%); }
+.badge-optimal { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1px var(--border-dashed); margin-left: 4px; }
+.opt-note { color: var(--muted); }

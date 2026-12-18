@@ -50,13 +50,19 @@ export function orderSets<T extends { id: string; held: number; ever: number; co
   return [...withResults, ...rest];
 }
 
+/** An instance is proven optimal when any row of its bound history carries CVRPLIB's "Optimal" badge. */
+function isOptimal(h: HistoryFile | null | undefined): boolean {
+  return !!h?.rows.some((r) => (r.statuses ?? []).includes('Optimal'));
+}
+
 function toInstance(
-  name: string, index: number, boundsId: number, st: InstanceStatus | null,
+  name: string, index: number, boundsId: number, st: InstanceStatus | null, optimal: boolean,
 ): VrpInstance {
   const { n, k } = parseNameParams(name);
   return {
     name, index, n, k,
     status: st?.state ?? 'none',
+    optimal,
     hasHistory: st !== null,
     bks: st?.bks ? { value: st.bks.value, holder: st.bks.reportedBy, timestamp: st.bks.timestamp } : null,
     myBest: st?.bestMine ? { value: st.bestMine.value } : null,
@@ -111,9 +117,9 @@ export function buildVrp(input: BuildInput): { module: VrpModuleData; totals: Ov
         }
       }
       if (wanted !== 'auto' && !wanted.includes(ss.id)) continue;
-      const insts = ss.items.map((it, i) => toInstance(it.name, i + 1, it.boundsId, it.status));
+      const insts = ss.items.map((it, i) => toInstance(it.name, i + 1, it.boundsId, it.status, isOptimal(history.get(it.boundsId))));
       sets.push({
-        id: ss.id, total: insts.length, held: ss.heldCount, ever: ss.everCount, contributions: ss.totalContributions,
+        id: ss.id, total: insts.length, optimal: insts.filter((x) => x.optimal).length, held: ss.heldCount, ever: ss.everCount, contributions: ss.totalContributions,
         cols: gridCols(insts.length), colsWide: gridColsWide(insts.length), defaultIndex: defaultIndex(insts.map((x) => x.status)), instances: insts,
       });
     }

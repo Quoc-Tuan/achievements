@@ -33,7 +33,7 @@ const showRecent = config.showRecent && data.recent.length > 0;
         <div class="tabs set-tabs" role="tablist" aria-label={`${p.label} instance sets`} data-tablist={`set-${p.id}`}>
           {p.sets.map((s, si) => (
             <button type="button" class="tab" role="tab" id={`stab-${p.id}-${s.id}`} data-set-tab={s.id} data-problem={p.id} aria-controls={`pane-${p.id}-${s.id}`} aria-selected={si === 0} tabindex={si === 0 ? 0 : -1}>
-              Set {s.id}<span class="count">{s.held}/{s.total}</span>
+              Set {s.id}<span class="count">{s.total - s.optimal > 0 ? `${s.held}/${s.total - s.optimal}` : 'optimal'}</span>
             </button>
           ))}
         </div>
@@ -46,14 +46,14 @@ const showRecent = config.showRecent && data.recent.length > 0;
               <div class="vrp-body">
                 <div class="panel grid-panel">
                   <p class="summary">
-                    <span>Set <strong>{s.id}</strong> · {s.total} instances</span>
+                    <span>Set <strong>{s.id}</strong> · {s.total} instances{s.optimal > 0 ? <Fragment> · <span class="opt-note">{s.optimal} proven optimal</span></Fragment> : ''}</span>
                     <span class="right">
                       {s.ever > 0 ? <Fragment>holding <strong>{s.held}</strong> · ever BKS {s.ever} · {s.contributions} contributions</Fragment> : 'no BKS in this set yet'}
                     </span>
                   </p>
                   <div class="grid" role="group" aria-label={`Set ${s.id} grid`} style={`--cols:${s.cols};--cols-wide:${s.colsWide}`}>
                     {s.instances.map((inst, i) => (
-                      <button type="button" class:list={['cell', { 'is-selected': i === s.defaultIndex }]} data-i={i} data-status={inst.status} aria-label={cellLabel(inst, s.total)} aria-pressed={i === s.defaultIndex} tabindex={i === s.defaultIndex ? 0 : -1}>
+                      <button type="button" class:list={['cell', { 'is-selected': i === s.defaultIndex }]} data-i={i} data-status={inst.status} data-optimal={inst.optimal ? 'true' : undefined} aria-label={cellLabel(inst, s.total)} aria-pressed={i === s.defaultIndex} tabindex={i === s.defaultIndex ? 0 : -1}>
                         <span class="dot" aria-hidden="true"></span>
                       </button>
                     ))}
@@ -63,6 +63,7 @@ const showRecent = config.showRecent && data.recent.length > 0;
                       <span><i class="mark mark-held"></i>Holding BKS</span>
                       <span><i class="mark mark-lost"></i>Was BKS</span>
                       <span><i class="mark mark-none"></i>None yet</span>
+                    <span><i class="mark mark-opt"></i>Proven optimal</span>
                     </div>
                     {data.updatedAt && (
                       <p class:list={['updated', { stale }]} data-updated={data.updatedAt}>
