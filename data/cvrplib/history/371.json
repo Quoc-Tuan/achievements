@@ -1,17 +1,30 @@
 {
   "instance": "XL-n8389-k2028",
   "boundsId": 371,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-19T14:02:42.266Z",
   "rows": [
     {
-      "boundId": 3902,
+      "boundId": 4333,
       "value": [
-        3352568
+        3352565
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-19T13:42:43"
+    },
+    {
+      "boundId": 3902,
+      "value": [
+        3352568
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
       "reporterKind": "user",
       "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",

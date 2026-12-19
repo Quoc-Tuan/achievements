@@ -1,17 +1,30 @@
 {
   "instance": "X-n876-k59",
   "boundsId": 251,
-  "fetchedAt": "2026-12-17T10:51:46.171Z",
+  "fetchedAt": "2026-12-19T14:02:42.266Z",
   "rows": [
     {
-      "boundId": 4166,
+      "boundId": 4331,
       "value": [
-        99292
+        99291
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-19T13:40:14"
+    },
+    {
+      "boundId": 4166,
+      "value": [
+        99292
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
       "reporterKind": "user",
       "reporterName": "Tuan Le (Optima Lab)",
