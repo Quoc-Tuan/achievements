@@ -1,17 +1,30 @@
 {
   "instance": "XL-n4635-k790",
   "boundsId": 344,
-  "fetchedAt": "2026-12-19T00:30:42.312Z",
+  "fetchedAt": "2026-12-19T12:31:42.259Z",
   "rows": [
     {
-      "boundId": 4270,
+      "boundId": 4323,
       "value": [
-        609656
+        609655
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-19T12:06:47"
+    },
+    {
+      "boundId": 4270,
+      "value": [
+        609656
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Theo Coleman (BespokeWorks AI) Reported by Theo Coleman (BespokeWorks AI), using BW-PRISM-VRP v2.",
       "reporterKind": "user",
       "reporterName": "Theo Coleman (BespokeWorks AI)",
