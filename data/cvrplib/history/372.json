@@ -1,17 +1,30 @@
 {
   "instance": "XL-n8575-k1297",
   "boundsId": 372,
-  "fetchedAt": "2026-12-19T00:30:42.312Z",
+  "fetchedAt": "2026-12-19T19:31:42.360Z",
   "rows": [
     {
-      "boundId": 4272,
+      "boundId": 4361,
       "value": [
-        1088293
+        1088290
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-19T19:02:28"
+    },
+    {
+      "boundId": 4272,
+      "value": [
+        1088293
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Theo Coleman (BespokeWorks AI) Reported by Theo Coleman (BespokeWorks AI), using BW-PRISM-VRP v2.",
       "reporterKind": "user",
       "reporterName": "Theo Coleman (BespokeWorks AI)",
