@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n327",
   "boundsId": 784,
-  "fetchedAt": "2026-12-18T22:43:06.250Z",
+  "fetchedAt": "2026-12-19T18:31:42.370Z",
   "rows": [
+    {
+      "boundId": 4350,
+      "value": [
+        17,
+        29362
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
+      "timestamp": "2026-12-19T18:24:37"
+    },
     {
       "boundId": 4264,
       "value": [
         17,
         29398
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "Reported by the CVRPLib team using hgs_advance (https://github.com/Galgos-PUC-Rio/hgs_advance).",
       "reporterKind": null,
       "reporterName": null,
