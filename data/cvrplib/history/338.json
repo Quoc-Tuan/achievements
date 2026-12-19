@@ -1,17 +1,30 @@
 {
   "instance": "XL-n4063-k347",
   "boundsId": 338,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-19T03:02:42.286Z",
   "rows": [
     {
-      "boundId": 3367,
+      "boundId": 4289,
       "value": [
-        548287
+        548285
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Chengxi She (Nanjing University) Reported by EvolveOR (Nanjing University × Ant Group Joint Laboratory), using a Ling-based optimization agent with an evolving search harness. Contributors (in alphabetical order by surname): Caihua Chen, Qian Hu, Xingyu Lu, Jinfeng Miao, and Chengxi She. Project website: https://evolveor.github.io/",
+      "reporterKind": "user",
+      "reporterName": "Chengxi She (Nanjing University)",
+      "comment": "Reported by EvolveOR (Nanjing University × Ant Group Joint Laboratory), using a Ling-based optimization agent with an evolving search harness. Contributors (in alphabetical order by surname): Caihua Chen, Qian Hu, Xingyu Lu, Jinfeng Miao, and Chengxi She. Project website: https://evolveor.github.io/",
+      "timestamp": "2026-12-19T02:44:49"
+    },
+    {
+      "boundId": 3367,
+      "value": [
+        548287
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Chris Pawlowski (Dayjob) Reported by Chris Pawlowski (dayjob.ai) using SISR and AILS system",
       "reporterKind": "user",
       "reporterName": "Chris Pawlowski (Dayjob)",

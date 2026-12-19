@@ -1,17 +1,30 @@
 {
   "instance": "XL-n3888-k1010",
   "boundsId": 336,
-  "fetchedAt": "2026-12-19T00:30:42.312Z",
+  "fetchedAt": "2026-12-19T03:02:42.286Z",
   "rows": [
     {
-      "boundId": 4269,
+      "boundId": 4287,
       "value": [
-        1877093
+        1877069
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Chengxi She (Nanjing University) Reported by EvolveOR (Nanjing University × Ant Group Joint Laboratory), using a Ling-based optimization agent with an evolving search harness. Contributors (in alphabetical order by surname): Caihua Chen, Qian Hu, Xingyu Lu, Jinfeng Miao, and Chengxi She. Project website: https://evolveor.github.io/",
+      "reporterKind": "user",
+      "reporterName": "Chengxi She (Nanjing University)",
+      "comment": "Reported by EvolveOR (Nanjing University × Ant Group Joint Laboratory), using a Ling-based optimization agent with an evolving search harness. Contributors (in alphabetical order by surname): Caihua Chen, Qian Hu, Xingyu Lu, Jinfeng Miao, and Chengxi She. Project website: https://evolveor.github.io/",
+      "timestamp": "2026-12-19T02:44:49"
+    },
+    {
+      "boundId": 4269,
+      "value": [
+        1877093
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Theo Coleman (BespokeWorks AI) Reported by Theo Coleman (BespokeWorks AI), using BW-PRISM-VRP v2",
       "reporterKind": "user",
       "reporterName": "Theo Coleman (BespokeWorks AI)",

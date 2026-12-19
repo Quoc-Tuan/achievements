@@ -1,17 +1,30 @@
 {
   "instance": "XL-n2634-k17",
   "boundsId": 314,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-19T03:02:42.286Z",
   "rows": [
     {
-      "boundId": 1371,
+      "boundId": 4283,
       "value": [
-        31619
+        31618
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Chengxi She (Nanjing University) Reported by EvolveOR (Nanjing University × Ant Group Joint Laboratory), using a Ling-based optimization agent with an evolving search harness. Contributors (in alphabetical order by surname): Caihua Chen, Qian Hu, Xingyu Lu, Jinfeng Miao, and Chengxi She. Project website: https://evolveor.github.io/",
+      "reporterKind": "user",
+      "reporterName": "Chengxi She (Nanjing University)",
+      "comment": "Reported by EvolveOR (Nanjing University × Ant Group Joint Laboratory), using a Ling-based optimization agent with an evolving search harness. Contributors (in alphabetical order by surname): Caihua Chen, Qian Hu, Xingyu Lu, Jinfeng Miao, and Chengxi She. Project website: https://evolveor.github.io/",
+      "timestamp": "2026-12-19T02:44:48"
+    },
+    {
+      "boundId": 1371,
+      "value": [
+        31619
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "Team: Sub-Appro From CVRP BKS Challenge.",
       "reporterKind": "team",
       "reporterName": "Sub-Appro",
