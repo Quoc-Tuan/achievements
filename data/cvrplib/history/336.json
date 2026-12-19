@@ -1,17 +1,30 @@
 {
   "instance": "XL-n3888-k1010",
   "boundsId": 336,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-19T00:30:42.312Z",
   "rows": [
     {
-      "boundId": 3904,
+      "boundId": 4269,
       "value": [
-        1877095
+        1877093
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Theo Coleman (BespokeWorks AI) Reported by Theo Coleman (BespokeWorks AI), using BW-PRISM-VRP v2",
+      "reporterKind": "user",
+      "reporterName": "Theo Coleman (BespokeWorks AI)",
+      "comment": "Reported by Theo Coleman (BespokeWorks AI), using BW-PRISM-VRP v2",
+      "timestamp": "2026-12-19T00:02:28"
+    },
+    {
+      "boundId": 3904,
+      "value": [
+        1877095
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
       "reporterKind": "user",
       "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
