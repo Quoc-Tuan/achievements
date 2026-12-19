@@ -1,17 +1,30 @@
 {
   "instance": "XL-n7516-k859",
   "boundsId": 366,
-  "fetchedAt": "2026-12-19T17:30:42.404Z",
+  "fetchedAt": "2026-12-19T21:32:42.365Z",
   "rows": [
     {
-      "boundId": 4344,
+      "boundId": 4367,
       "value": [
-        572916
+        572912
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-19T21:28:33"
+    },
+    {
+      "boundId": 4344,
+      "value": [
+        572916
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
       "reporterKind": "user",
       "reporterName": "Wen Wang (HoHai University)",
