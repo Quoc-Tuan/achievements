@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n1001",
   "boundsId": 835,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-19T10:31:42.291Z",
   "rows": [
+    {
+      "boundId": 4313,
+      "value": [
+        36,
+        78810
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "reporterKind": "user",
+      "reporterName": "Francesco Saccomanno (UNICAL)",
+      "comment": "Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
+      "timestamp": "2026-12-19T10:05:36"
+    },
     {
       "boundId": 4108,
       "value": [
         36,
         78830
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Julien Darlay (Hexaly) Reported by Hexaly 16.0",
       "reporterKind": "user",
       "reporterName": "Julien Darlay (Hexaly)",
