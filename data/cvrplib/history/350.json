@@ -1,17 +1,30 @@
 {
   "instance": "XL-n5288-k1246",
   "boundsId": 350,
-  "fetchedAt": "2026-12-19T03:02:42.286Z",
+  "fetchedAt": "2026-12-19T19:00:42.278Z",
   "rows": [
     {
-      "boundId": 4292,
+      "boundId": 4355,
       "value": [
-        1957750
+        1957715
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-19T18:55:31"
+    },
+    {
+      "boundId": 4292,
+      "value": [
+        1957750
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Chengxi She (Nanjing University) Reported by EvolveOR (Nanjing University × Ant Group Joint Laboratory), using a Ling-based optimization agent with an evolving search harness. Contributors (in alphabetical order by surname): Caihua Chen, Qian Hu, Xingyu Lu, Jinfeng Miao, and Chengxi She. Project website: https://evolveor.github.io/",
       "reporterKind": "user",
       "reporterName": "Chengxi She (Nanjing University)",
