@@ -1,17 +1,30 @@
 {
   "instance": "XL-n4063-k347",
   "boundsId": 338,
-  "fetchedAt": "2026-12-20T12:00:42.286Z",
+  "fetchedAt": "2026-12-20T18:30:42.366Z",
   "rows": [
     {
-      "boundId": 4393,
+      "boundId": 4409,
       "value": [
-        548280
+        548279
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Theo Coleman (BespokeWorks AI) Reported by Theo Coleman (BespokeWorks AI)",
+      "reporterKind": "user",
+      "reporterName": "Theo Coleman (BespokeWorks AI)",
+      "comment": "Reported by Theo Coleman (BespokeWorks AI)",
+      "timestamp": "2026-12-20T18:29:10"
+    },
+    {
+      "boundId": 4393,
+      "value": [
+        548280
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Theo Coleman (BespokeWorks AI) Reported By Theo Coleman (BespokeWorks AI)",
       "reporterKind": "user",
       "reporterName": "Theo Coleman (BespokeWorks AI)",

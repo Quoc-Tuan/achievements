@@ -1,17 +1,30 @@
 {
   "instance": "X-n979-k58",
   "boundsId": 256,
-  "fetchedAt": "2026-12-20T01:31:42.279Z",
+  "fetchedAt": "2026-12-20T18:30:42.366Z",
   "rows": [
     {
-      "boundId": 4371,
+      "boundId": 4408,
       "value": [
-        118909
+        118904
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: tabatakenichi (shibaura institute of technology) Reported by tabata (SIT), using an AILS-II based.",
+      "reporterKind": "user",
+      "reporterName": "tabatakenichi (shibaura institute of technology)",
+      "comment": "Reported by tabata (SIT), using an AILS-II based.",
+      "timestamp": "2026-12-20T18:22:37"
+    },
+    {
+      "boundId": 4371,
+      "value": [
+        118909
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
       "reporterKind": "user",
       "reporterName": "Wen Wang (HoHai University)",

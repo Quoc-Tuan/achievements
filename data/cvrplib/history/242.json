@@ -1,17 +1,30 @@
 {
   "instance": "X-n716-k35",
   "boundsId": 242,
-  "fetchedAt": "2026-12-19T16:01:42.410Z",
+  "fetchedAt": "2026-12-20T18:30:42.366Z",
   "rows": [
     {
-      "boundId": 4334,
+      "boundId": 4407,
       "value": [
-        43330
+        43327
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: tabatakenichi (shibaura institute of technology) Reported by tabata (SIT), using an AILS-II based.",
+      "reporterKind": "user",
+      "reporterName": "tabatakenichi (shibaura institute of technology)",
+      "comment": "Reported by tabata (SIT), using an AILS-II based.",
+      "timestamp": "2026-12-20T18:22:37"
+    },
+    {
+      "boundId": 4334,
+      "value": [
+        43330
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: tabatakenichi (shibaura institute of technology) Reported by tabata (SIT), using an AILS-II-based method, matching the objective value previously reported for AILS-II by Máximo et al. (2024, Section 6.1).",
       "reporterKind": "user",
       "reporterName": "tabatakenichi (shibaura institute of technology)",
