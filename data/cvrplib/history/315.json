@@ -1,17 +1,30 @@
 {
   "instance": "XL-n2681-k540",
   "boundsId": 315,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-20T09:31:42.310Z",
   "rows": [
     {
-      "boundId": 3094,
+      "boundId": 4387,
       "value": [
-        797844
+        797842
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-20T09:10:35"
+    },
+    {
+      "boundId": 3094,
+      "value": [
+        797844
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "Reported by Martín Vizzolini (Independent Researcher), by starting with the published BKS and improved on top of it.",
       "reporterKind": null,
       "reporterName": null,
