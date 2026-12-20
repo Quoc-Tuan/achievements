@@ -1,17 +1,30 @@
 {
   "instance": "XL-n3334-k934",
   "boundsId": 329,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-20T02:31:42.285Z",
   "rows": [
     {
-      "boundId": 4102,
+      "boundId": 4382,
       "value": [
-        1452314
+        1452312
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-20T02:04:55"
+    },
+    {
+      "boundId": 4102,
+      "value": [
+        1452314
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Mizo pl (Independent) we* (https://github.com/mizopl/we-star)",
       "reporterKind": "user",
       "reporterName": "Mizo pl (Independent)",
