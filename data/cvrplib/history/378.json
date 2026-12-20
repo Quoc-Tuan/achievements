@@ -1,17 +1,30 @@
 {
   "instance": "XL-n9784-k2774",
   "boundsId": 378,
-  "fetchedAt": "2026-12-19T11:01:42.314Z",
+  "fetchedAt": "2026-12-20T16:02:42.276Z",
   "rows": [
     {
-      "boundId": 4320,
+      "boundId": 4406,
       "value": [
-        4076824
+        4076820
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Theo Coleman (BespokeWorks AI) Reported by Theo Coleman (BespokeWorks AI)",
+      "reporterKind": "user",
+      "reporterName": "Theo Coleman (BespokeWorks AI)",
+      "comment": "Reported by Theo Coleman (BespokeWorks AI)",
+      "timestamp": "2026-12-20T15:52:27"
+    },
+    {
+      "boundId": 4320,
+      "value": [
+        4076824
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Theo Coleman (BespokeWorks AI) Reported by Theo Coleman (BespokeWorks AI), using BW-PRISM-VRP v3.",
       "reporterKind": "user",
       "reporterName": "Theo Coleman (BespokeWorks AI)",
