@@ -1,17 +1,30 @@
 {
   "instance": "X-n979-k58",
   "boundsId": 256,
-  "fetchedAt": "2026-12-19T16:01:42.410Z",
+  "fetchedAt": "2026-12-20T01:31:42.279Z",
   "rows": [
     {
-      "boundId": 4335,
+      "boundId": 4371,
       "value": [
-        118913
+        118909
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-20T01:08:30"
+    },
+    {
+      "boundId": 4335,
+      "value": [
+        118913
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: tabatakenichi (shibaura institute of technology) Reported by tabata (SIT), using an AILS-II-based method, matching the objective value previously reported for AILS-II by Máximo et al. (2024, Section 6.1).",
       "reporterKind": "user",
       "reporterName": "tabatakenichi (shibaura institute of technology)",
