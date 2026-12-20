@@ -1,17 +1,30 @@
 {
   "instance": "XL-n7037-k38",
   "boundsId": 363,
-  "fetchedAt": "2026-12-19T03:02:42.286Z",
+  "fetchedAt": "2026-12-20T00:01:42.437Z",
   "rows": [
     {
-      "boundId": 4295,
+      "boundId": 4370,
       "value": [
-        70753
+        70752
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Theo Coleman (BespokeWorks AI) Reported by Theo Coleman (BespokeWorks AI), using BW-PRISM-VRP",
+      "reporterKind": "user",
+      "reporterName": "Theo Coleman (BespokeWorks AI)",
+      "comment": "Reported by Theo Coleman (BespokeWorks AI), using BW-PRISM-VRP",
+      "timestamp": "2026-12-19T23:41:18"
+    },
+    {
+      "boundId": 4295,
+      "value": [
+        70753
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Chengxi She (Nanjing University) Reported by EvolveOR (Nanjing University × Ant Group Joint Laboratory), using a Ling-based optimization agent with an evolving search harness. Contributors (in alphabetical order by surname): Caihua Chen, Qian Hu, Xingyu Lu, Jinfeng Miao, and Chengxi She. Project website: https://evolveor.github.io/",
       "reporterKind": "user",
       "reporterName": "Chengxi She (Nanjing University)",
