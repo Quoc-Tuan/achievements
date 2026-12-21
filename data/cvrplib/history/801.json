@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n469",
   "boundsId": 801,
-  "fetchedAt": "2026-12-21T08:00:42.606Z",
+  "fetchedAt": "2026-12-21T09:01:42.384Z",
   "rows": [
+    {
+      "boundId": 4480,
+      "value": [
+        13,
+        39038
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "reporterKind": "user",
+      "reporterName": "Tuan Le (Optima Lab)",
+      "comment": "Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "timestamp": "2026-12-21T08:56:12"
+    },
     {
       "boundId": 4424,
       "value": [
         13,
         39041
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
       "reporterKind": "user",
       "reporterName": "Tuan Le (Optima Lab)",
