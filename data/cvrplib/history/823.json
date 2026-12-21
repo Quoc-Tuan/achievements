@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n766",
   "boundsId": 823,
-  "fetchedAt": "2026-12-21T05:30:42.303Z",
+  "fetchedAt": "2026-12-21T06:01:42.373Z",
   "rows": [
+    {
+      "boundId": 4422,
+      "value": [
+        54,
+        123864
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "reporterKind": "user",
+      "reporterName": "Tuan Le (Optima Lab)",
+      "comment": "Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "timestamp": "2026-12-21T05:47:14"
+    },
     {
       "boundId": 4420,
       "value": [
         54,
         123868
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker",
       "reporterKind": "user",
       "reporterName": "Meena Ragheb (Akribia Team)",
