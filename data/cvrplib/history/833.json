@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n957",
   "boundsId": 833,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-21T08:31:42.382Z",
   "rows": [
+    {
+      "boundId": 4478,
+      "value": [
+        74,
+        88412
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Leon Lan (Applied Routing) Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
+      "reporterKind": "user",
+      "reporterName": "Leon Lan (Applied Routing)",
+      "comment": "Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
+      "timestamp": "2026-12-21T08:27:29"
+    },
     {
       "boundId": 4116,
       "value": [
         74,
         88431
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Julien Darlay (Hexaly) Reported by Hexaly 16.0",
       "reporterKind": "user",
       "reporterName": "Julien Darlay (Hexaly)",

@@ -1,17 +1,30 @@
 {
   "instance": "RC1_8_9",
   "boundsId": 664,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-21T08:31:42.382Z",
   "rows": [
     {
-      "boundId": 3914,
+      "boundId": 4452,
       "value": [
-        28326.1
+        28322.3
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Leon Lan (Applied Routing) Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
+      "reporterKind": "user",
+      "reporterName": "Leon Lan (Applied Routing)",
+      "comment": "Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
+      "timestamp": "2026-12-21T08:27:28"
+    },
+    {
+      "boundId": 3914,
+      "value": [
+        28326.1
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
       "reporterKind": "user",
       "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",

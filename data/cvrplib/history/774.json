@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n280",
   "boundsId": 774,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-21T08:31:42.382Z",
   "rows": [
+    {
+      "boundId": 4454,
+      "value": [
+        16,
+        46880
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Leon Lan (Applied Routing) Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
+      "reporterKind": "user",
+      "reporterName": "Leon Lan (Applied Routing)",
+      "comment": "Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
+      "timestamp": "2026-12-21T08:27:28"
+    },
     {
       "boundId": 3984,
       "value": [
         17,
         42839
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Thibault Gagnaire--Peguet (Independent) Reported by Thibault Gagnaire--Peguet, using AI-assisted PyVRP.",
       "reporterKind": "user",
       "reporterName": "Thibault Gagnaire--Peguet (Independent)",

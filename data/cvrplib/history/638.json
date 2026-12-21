@@ -1,17 +1,30 @@
 {
   "instance": "R1_8_3",
   "boundsId": 638,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-21T08:31:42.382Z",
   "rows": [
     {
-      "boundId": 635,
+      "boundId": 4441,
       "value": [
-        29301.2
+        29289.9
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Leon Lan (Applied Routing) Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
+      "reporterKind": "user",
+      "reporterName": "Leon Lan (Applied Routing)",
+      "comment": "Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
+      "timestamp": "2026-12-21T08:27:28"
+    },
+    {
+      "boundId": 635,
+      "value": [
+        29301.2
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "From literature until 2025.",
       "reporterKind": null,
       "reporterName": null,

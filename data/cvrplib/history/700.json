@@ -1,17 +1,30 @@
 {
   "instance": "R1_10_5",
   "boundsId": 700,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-21T08:31:42.382Z",
   "rows": [
     {
-      "boundId": 3213,
+      "boundId": 4434,
       "value": [
-        50365.5
+        50331.8
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Leon Lan (Applied Routing) Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
+      "reporterKind": "user",
+      "reporterName": "Leon Lan (Applied Routing)",
+      "comment": "Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
+      "timestamp": "2026-12-21T08:27:28"
+    },
+    {
+      "boundId": 3213,
+      "value": [
+        50365.5
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Jean-Michel Landry (Université du Québec à Montréal) Reported by Jean-Michel Landry (Université du Québec à Montréal) using HGS (Vidal) variant",
       "reporterKind": "user",
       "reporterName": "Jean-Michel Landry (Université du Québec à Montréal)",
