@@ -8,7 +8,6 @@ export interface VrpConfig {
   accent: string;
   shape: Shape;
   showRecent: boolean;
-  staleAfterDays: number;
 }
 
 export const modules: { vrp: VrpConfig; showPlaceholders: boolean } = {
@@ -20,7 +19,6 @@ export const modules: { vrp: VrpConfig; showPlaceholders: boolean } = {
     accent: '#C77D00', // chấm/vòng; màu chữ link được làm đậm tự động từ màu này
     shape: 'circle',
     showRecent: true,
-    staleAfterDays: 7,
   },
   showPlaceholders: false,
 };

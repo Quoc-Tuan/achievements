@@ -2,19 +2,18 @@
 import ModuleShell from './ModuleShell.astro';
 import type { VrpConfig } from '../config/modules';
 import type { VrpModuleData } from '../lib/vrp-types';
-import { cellLabel, formatEventTime, formatInstant, formatValue, renderDetailHtml, shorten } from '../lib/vrp-format';
+import { cellLabel, formatEventTime, formatValue, renderDetailHtml, shorten } from '../lib/vrp-format';
 
 interface Props { data: VrpModuleData; config: VrpConfig }
 const { data, config } = Astro.props;
 const problems = data.problems.filter((p) => p.sets.length > 0);
 const kindOf = (id: string) => problems.find((p) => p.id === id)?.valueKind ?? 'single';
-const stale = data.updatedAt ? Date.now() - Date.parse(data.updatedAt) > config.staleAfterDays * 86_400_000 : false;
 // Dữ liệu nhúng cho island: escape "<" để không thoát khỏi thẻ script.
 const payload = JSON.stringify({ problems }).replace(/</g, '\\u003c');
 const showRecent = config.showRecent && data.recent.length > 0;
 ---
 <ModuleShell id="vrp" srTitle="VRP: vehicle routing">
-  <div data-vrp data-shape={config.shape} data-stale-days={config.staleAfterDays}>
+  <div data-vrp data-shape={config.shape}>
     {!data.hasData && <p class="waiting" style="margin-bottom:16px">Waiting for the first update from CVRPLIB.</p>}
 
     {problems.length > 1 && (
@@ -65,13 +64,6 @@ const showRecent = config.showRecent && data.recent.length > 0;
                       <span><i class="mark mark-none"></i>None yet</span>
                     <span><i class="mark mark-opt"></i>Proven optimal</span>
                     </div>
-                    {data.updatedAt && (
-                      <p class:list={['updated', { stale }]} data-updated={data.updatedAt}>
-                        <span class="warn-dot" aria-hidden="true"></span>
-                        <span>Updated from CVRPLIB at {formatInstant(data.updatedAt)}</span>
-                        <span class="stale-note">(data may be stale)</span>
-                      </p>
-                    )}
                   </div>
                 </div>
                 <aside class="panel detail-panel" data-detail aria-live="polite" aria-label={`Instance details, set ${s.id}`} set:html={renderDetailHtml(sel, s, p.valueKind)} />
@@ -280,13 +272,6 @@ const showRecent = config.showRecent && data.recent.length > 0;
         const to = (ev as FocusEvent).relatedTarget as Node | null;
         if (!to || !el.querySelector('.grid')?.contains(to)) restore();
       });
-    });
-
-    // Dữ liệu cũ: kiểm tra ở trình duyệt để cảnh báo đúng cả khi trang không được build lại.
-    const staleDays = Number(root.dataset.staleDays || 7);
-    root.querySelectorAll<HTMLElement>('[data-updated]').forEach((u) => {
-      const age = Date.now() - Date.parse(u.dataset.updated!);
-      u.classList.toggle('stale', Number.isFinite(age) && age > staleDays * 86_400_000);
     });
 
     const onHash = () => {
