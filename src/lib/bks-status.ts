@@ -124,7 +124,7 @@ export function summarize(
 }
 
 export interface HolderEvent {
-  type: 'gained' | 'lost';
+  type: 'gained' | 'improved' | 'lost';
   boundId: number;
   value: BoundValue;
   timestamp: string;
@@ -133,8 +133,9 @@ export interface HolderEvent {
 }
 
 /**
- * Các lần đổi người giữ BKS liên quan tới mình, theo thời gian tăng dần.
+ * Các lần đổi BKS liên quan tới mình, theo thời gian tăng dần.
  * - gained: dòng của mình cải thiện hẳn best-so-far khi người giữ trước đó không phải mình.
+ * - improved: dòng của mình cải thiện hẳn khi mình đang giữ.
  * - lost: dòng của người khác cải thiện hẳn khi người giữ trước đó là mình.
  */
 export function computeEvents(rows: BoundRow[], isMine: IsMine): HolderEvent[] {
@@ -144,7 +145,7 @@ export function computeEvents(rows: BoundRow[], isMine: IsMine): HolderEvent[] {
   for (const row of chronological(rows)) {
     if (best !== null && compareValues(row.value, best) >= 0) continue;
     const mine = isMine(row);
-    if (mine && !holderMine) events.push({ type: 'gained', boundId: row.boundId, value: row.value, timestamp: row.timestamp, by: row.reportedBy });
+    if (mine) events.push({ type: holderMine ? 'improved' : 'gained', boundId: row.boundId, value: row.value, timestamp: row.timestamp, by: row.reportedBy });
     if (!mine && holderMine) events.push({ type: 'lost', boundId: row.boundId, value: row.value, timestamp: row.timestamp, by: row.reportedBy });
     best = row.value;
     holderMine = mine;

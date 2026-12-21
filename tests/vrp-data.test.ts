@@ -6,7 +6,7 @@ import { computeEvents } from '../src/lib/bks-status';
 import { parseBoundsHistory, parseInstanceList } from '../src/lib/cvrplib/parse';
 import type { BoundRow, HistoryFile, InstancesFile } from '../src/lib/cvrplib/types';
 import { buildVrp, defaultIndex, gridCols, gridColsWide, orderSets, parseNameParams } from '../src/lib/vrp-data';
-import { escapeHtml, formatDate, formatInstant, formatValue, renderDetailHtml, shorten } from '../src/lib/vrp-format';
+import { escapeHtml, formatDate, formatEventTime, formatInstant, formatValue, renderDetailHtml, shorten } from '../src/lib/vrp-format';
 
 const fx = (n: string) => readFileSync(new URL(`./fixtures/${n}`, import.meta.url), 'utf8');
 const isMine = makeIsMine({ patterns: [toPattern('Tuan Le (Optima Lab)')], matchOn: 'user', forceMine: [], forceNotMine: [] });
@@ -140,19 +140,26 @@ describe('định dạng', () => {
   });
 });
 
+describe('formatEventTime', () => {
+  it('đổi giờ CVRPLIB (UTC) sang giờ Việt Nam, qua cả ngày', () => {
+    expect(formatEventTime('2026-12-21T04:05:14')).toBe('2026-12-21 11:05:14 UTC+7');
+    expect(formatEventTime('2026-12-20T17:00:00')).toBe('2026-12-21 00:00:00 UTC+7');
+  });
+});
+
 describe('computeEvents', () => {
   let id = 0;
   const row = (day: number, v: number, who: string): BoundRow => ({
     boundId: ++id, value: [v], statuses: [], isBks: false, reportedBy: `User: ${who}`, reporterKind: 'user', reporterName: who,
     comment: '', timestamp: `2026-01-${String(day).padStart(2, '0')}T00:00:00`,
   });
-  it('gained khi mình thành người giữ; lost khi bị vượt; cải thiện liên tiếp của mình không lặp', () => {
+  it('gained khi mình thành người giữ; lost khi bị vượt; improved khi mình tự cải thiện', () => {
     const rows = [
       row(1, 100, 'A'), row(2, 90, 'Tuan Le (Optima Lab)'), row(3, 85, 'Tuan Le (Optima Lab)'), row(4, 80, 'B'), row(5, 80, 'Tuan Le (Optima Lab)'), row(6, 70, 'Tuan Le (Optima Lab)'),
     ];
     const ev = computeEvents(rows, isMine);
-    expect(ev.map((e) => [e.type, e.value[0]])).toEqual([['gained', 90], ['lost', 80], ['gained', 70]]);
-    expect(ev[1].by).toContain('B');
+    expect(ev.map((e) => [e.type, e.value[0]])).toEqual([['gained', 90], ['improved', 85], ['lost', 80], ['gained', 70]]);
+    expect(ev[2].by).toContain('B');
   });
   it('không có sự kiện nếu không liên quan tới mình', () => {
     expect(computeEvents([row(1, 100, 'A'), row(2, 90, 'B')], isMine)).toEqual([]);

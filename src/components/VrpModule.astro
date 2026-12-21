@@ -2,7 +2,7 @@
 import ModuleShell from './ModuleShell.astro';
 import type { VrpConfig } from '../config/modules';
 import type { VrpModuleData } from '../lib/vrp-types';
-import { cellLabel, formatDateTimeFull, formatInstant, formatValue, renderDetailHtml, shorten } from '../lib/vrp-format';
+import { cellLabel, formatEventTime, formatInstant, formatValue, renderDetailHtml, shorten } from '../lib/vrp-format';
 
 interface Props { data: VrpModuleData; config: VrpConfig }
 const { data, config } = Astro.props;
@@ -88,12 +88,12 @@ const showRecent = config.showRecent && data.recent.length > 0;
         <ul>
           {data.recent.map((e) => (
             <li>
-              <i class:list={['mark', e.type === 'gained' ? 'mark-held' : 'mark-lost']} aria-hidden="true"></i>
-              <span>{e.type === 'gained' ? 'Gained BKS' : 'Beaten'}</span>
+              <i class:list={['mark', e.type === 'lost' ? 'mark-lost' : 'mark-held']} aria-hidden="true"></i>
+              <span>{{ gained: 'Gained BKS', improved: 'Improved BKS', lost: 'Beaten' }[e.type]}</span>
               <a class="inst" href={`#${e.problem}/${e.set}/${e.instance}`}>{e.instance}</a>
               <span>{formatValue(e.value, kindOf(e.problem))}</span>
               {e.by && <span class="muted" title={e.by}>by {shorten(e.by, 40)}</span>}
-              <span class="when">{formatDateTimeFull(e.timestamp)}</span>
+              <span class="when">{formatEventTime(e.timestamp)}</span>
             </li>
           ))}
         </ul>

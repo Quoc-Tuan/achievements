@@ -46,7 +46,7 @@ export interface VrpProblem {
 }
 
 export interface RecentEvent {
-  type: 'gained' | 'lost';
+  type: 'gained' | 'improved' | 'lost';
   instance: string;
   problem: string;
   set: string;

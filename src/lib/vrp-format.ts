@@ -22,21 +22,29 @@ export function formatDateTime(ts: string): string {
   return m ? `${m[1]}-${m[2]}-${m[3]} ${m[4]}:${m[5]}` : ts;
 }
 
-/** "2026-12-17T07:10:02" -> "2026-12-17 07:10:02" (full time incl. seconds, CVRPLIB time zone kept). */
-export function formatDateTimeFull(ts: string): string {
-  const m = ts.match(/^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2}):?(\d{2})?/);
-  return m ? `${m[1]}-${m[2]}-${m[3]} ${m[4]}:${m[5]}:${m[6] ?? '00'}` : ts;
+const VN_TIME = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'Asia/Ho_Chi_Minh', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23',
+});
+
+function vnParts(d: Date): (t: string) => string {
+  const parts = VN_TIME.formatToParts(d);
+  return (t) => parts.find((p) => p.type === t)?.value ?? '';
 }
 
 /** Update instant (ISO UTC) -> Vietnam time "2026-12-17 14:10 UTC+7". */
 export function formatInstant(iso: string): string {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return iso;
-  const parts = new Intl.DateTimeFormat('en-US', {
-    timeZone: 'Asia/Ho_Chi_Minh', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false,
-  }).formatToParts(d);
-  const g = (t: string) => parts.find((p) => p.type === t)?.value ?? '';
+  const g = vnParts(d);
   return `${g('year')}-${g('month')}-${g('day')} ${g('hour')}:${g('minute')} UTC+7`;
+}
+
+/** CVRPLIB naive timestamp (UTC) "2026-12-17T07:10:02" -> "2026-12-17 14:10:02 UTC+7". */
+export function formatEventTime(ts: string): string {
+  const d = new Date(/(Z|[+-]\d{2}:?\d{2})$/.test(ts) ? ts : `${ts.replace(' ', 'T')}Z`);
+  if (Number.isNaN(d.getTime())) return ts;
+  const g = vnParts(d);
+  return `${g('year')}-${g('month')}-${g('day')} ${g('hour')}:${g('minute')}:${g('second')} UTC+7`;
 }
 
 export const STATUS_LABEL: Record<Status, string> = { held: 'Holding BKS', lost: 'Was BKS', none: 'None yet' };
