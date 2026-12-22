@@ -1,17 +1,30 @@
 {
   "instance": "Leuven1",
   "boundsId": 266,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-22T05:32:42.457Z",
   "rows": [
     {
-      "boundId": 263,
+      "boundId": 4500,
       "value": [
-        192848
+        192844
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Buruto (Independent Researcher) Large Neighborhood Search",
+      "reporterKind": "user",
+      "reporterName": "Buruto (Independent Researcher)",
+      "comment": "Large Neighborhood Search",
+      "timestamp": "2026-12-22T05:30:18"
+    },
+    {
+      "boundId": 263,
+      "value": [
+        192848
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "From literature until 2025.",
       "reporterKind": null,
       "reporterName": null,
