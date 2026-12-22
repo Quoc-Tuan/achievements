@@ -1,17 +1,30 @@
 {
   "instance": "Ghent1",
   "boundsId": 264,
-  "fetchedAt": "2026-12-20T20:01:42.323Z",
+  "fetchedAt": "2026-12-22T17:30:42.326Z",
   "rows": [
     {
-      "boundId": 4413,
+      "boundId": 4523,
       "value": [
-        469279
+        469237
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Buruto (Independent Researcher) Difference-Based Crossover",
+      "reporterKind": "user",
+      "reporterName": "Buruto (Independent Researcher)",
+      "comment": "Difference-Based Crossover",
+      "timestamp": "2026-12-22T17:29:48"
+    },
+    {
+      "boundId": 4413,
+      "value": [
+        469279
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Buruto (Independent Researcher) Difference-Based Crossover",
       "reporterKind": "user",
       "reporterName": "Buruto (Independent Researcher)",
