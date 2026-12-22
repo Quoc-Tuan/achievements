@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n1001",
   "boundsId": 835,
-  "fetchedAt": "2026-12-22T06:01:42.471Z",
+  "fetchedAt": "2026-12-22T07:40:19.042Z",
   "rows": [
+    {
+      "boundId": 4503,
+      "value": [
+        35,
+        80151
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "reporterKind": "user",
+      "reporterName": "Tuan Le (Optima Lab)",
+      "comment": "Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
+      "timestamp": "2026-12-22T07:39:06"
+    },
     {
       "boundId": 4501,
       "value": [
         35,
         80152
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Inyoung Kim (RealtimeVisual) Reported by Inyoung Kim (Realtimevisual) by our own solver.",
       "reporterKind": "user",
       "reporterName": "Inyoung Kim (RealtimeVisual)",
