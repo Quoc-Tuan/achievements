@@ -1,17 +1,30 @@
 {
   "instance": "XL-n1421-k232",
   "boundsId": 288,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-22T16:12:42.482Z",
   "rows": [
     {
-      "boundId": 3106,
+      "boundId": 4522,
       "value": [
-        384636
+        384626
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-22T16:03:21"
+    },
+    {
+      "boundId": 3106,
+      "value": [
+        384636
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "Reported by Shiyao Bian (Independent Researcher), using an intelligent decompose-and-intensify matheuristic built around HGS-CVRP.",
       "reporterKind": null,
       "reporterName": null,
