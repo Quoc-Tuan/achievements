@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n195",
   "boundsId": 756,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-22T12:30:43.107Z",
   "rows": [
+    {
+      "boundId": 4508,
+      "value": [
+        21,
+        32926
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Inyoung Kim (RealtimeVisual) Reported by Inyoung Kim (Realtimevisual) by our own solver.",
+      "reporterKind": "user",
+      "reporterName": "Inyoung Kim (RealtimeVisual)",
+      "comment": "Reported by Inyoung Kim (Realtimevisual) by our own solver.",
+      "timestamp": "2026-12-22T12:22:56"
+    },
     {
       "boundId": 4080,
       "value": [
         21,
         32931
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization.",
       "reporterKind": "user",
       "reporterName": "Francesco Saccomanno (UNICAL)",
