@@ -12,7 +12,8 @@
     "whoami-check": "tsx scripts/whoami-check.ts",
     "report": "tsx scripts/report-changes.ts",
     "notify:telegram": "tsx scripts/notify-telegram.ts",
-    "telegram:setup": "tsx scripts/telegram-setup.ts"
+    "telegram:setup": "tsx scripts/telegram-setup.ts",
+    "candidates": "tsx scripts/check-candidates.ts"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.2",

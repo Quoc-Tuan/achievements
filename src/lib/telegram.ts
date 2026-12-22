@@ -33,3 +33,20 @@ export async function callApi<T = unknown>(token: string, method: string, body?:
 
 export const sendMessage = (token: string, chatId: string, html: string) =>
   callApi(token, 'sendMessage', { chat_id: chatId, text: html, parse_mode: 'HTML', disable_web_page_preview: true });
+
+/** Gửi file kèm chú thích (HTML, tối đa 1024 ký tự). */
+export async function sendDocument(token: string, chatId: string, filePath: string, filename: string, caption: string): Promise<void> {
+  const form = new FormData();
+  form.set('chat_id', chatId);
+  form.set('caption', caption);
+  form.set('parse_mode', 'HTML');
+  form.set('document', new Blob([readFileSync(filePath)]), filename);
+  let res: Response;
+  try {
+    res = await fetch(`${apiBase()}/bot${token}/sendDocument`, { method: 'POST', body: form, signal: AbortSignal.timeout(30_000) });
+  } catch {
+    throw new Error('không kết nối được tới Telegram');
+  }
+  const data = (await res.json().catch(() => null)) as { ok?: boolean; description?: string } | null;
+  if (!res.ok || !data?.ok) throw new Error(`Telegram trả lỗi ${res.status}${data?.description ? `: ${data.description}` : ''}`);
+}

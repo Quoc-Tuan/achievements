@@ -1,0 +1,9 @@
+[Unit]
+Description=Check candidate BKS solution files and notify via Telegram
+
+[Service]
+Type=oneshot
+WorkingDirectory=@REPO@
+ExecStart=@REPO@/scripts/check-candidates.sh
+TimeoutStartSec=5min
+Nice=10
