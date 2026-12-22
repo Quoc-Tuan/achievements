@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install (or remove) the systemd *user* timer that runs scripts/local-update.sh every 30 minutes.
+# Install (or remove) the systemd *user* timer that runs scripts/local-update.sh every 10 minutes.
 #
 #   scripts/install-local-timer.sh            # install + enable + start
 #   scripts/install-local-timer.sh uninstall  # stop, disable, remove
