@@ -10,7 +10,9 @@
     "test": "vitest run",
     "crawl": "tsx scripts/crawl-cvrplib.ts",
     "whoami-check": "tsx scripts/whoami-check.ts",
-    "report": "tsx scripts/report-changes.ts"
+    "report": "tsx scripts/report-changes.ts",
+    "notify:telegram": "tsx scripts/notify-telegram.ts",
+    "telegram:setup": "tsx scripts/telegram-setup.ts"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.2",

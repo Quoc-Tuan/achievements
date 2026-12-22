@@ -45,6 +45,10 @@ fi
 
 [ -d node_modules ] || { log "installing dependencies"; npm ci --no-audit --no-fund >/dev/null; }
 
+# Snapshot before crawling, so we can tell which BKS were beaten (Telegram notification).
+SNAP="$(mktemp -d)"; trap 'rm -rf "$SNAP"' EXIT
+cp -r data/cvrplib "$SNAP/before"
+
 log "crawling CVRPLIB"
 if ! npm run --silent crawl; then
   log "crawl failed; restoring data/"
@@ -71,6 +75,12 @@ git add data
 git commit -q -m "Update CVRPLIB data (local)"
 if git pull -q --rebase origin main && git push -q origin main; then
   log "pushed to main; the deploy workflow will rebuild the site"
+  # Telegram: only when someone beat one of my BKS. A failure here must not fail the update.
+  if npm run --silent report -- --before "$SNAP/before" --out "$SNAP/report.md" --json "$SNAP/report.json" >/dev/null 2>&1; then
+    npm run --silent notify:telegram -- --json "$SNAP/report.json" || log "telegram notification failed"
+  else
+    log "report step failed; no telegram notification"
+  fi
 else
   log "push failed; the local commit is dropped on the next run"
   exit 1
