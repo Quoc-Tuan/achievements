@@ -1,17 +1,30 @@
 {
   "instance": "XL-n9784-k2774",
   "boundsId": 378,
-  "fetchedAt": "2026-12-23T02:10:42.472Z",
+  "fetchedAt": "2026-12-23T07:10:42.268Z",
   "rows": [
     {
-      "boundId": 4534,
+      "boundId": 4539,
       "value": [
-        4076711
+        4076706
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-23T07:04:28"
+    },
+    {
+      "boundId": 4534,
+      "value": [
+        4076711
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Theo Coleman (BespokeWorks AI) Reported By Theo Coleman (BespokeWorks AI)",
       "reporterKind": "user",
       "reporterName": "Theo Coleman (BespokeWorks AI)",
