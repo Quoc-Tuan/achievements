@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n641",
   "boundsId": 815,
-  "fetchedAt": "2026-12-18T14:30:42.314Z",
+  "fetchedAt": "2026-12-23T13:51:43.233Z",
   "rows": [
+    {
+      "boundId": 4543,
+      "value": [
+        10,
+        36419
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checker.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, verified with an independent feasibility checker.",
+      "timestamp": "2026-12-23T13:50:22"
+    },
     {
       "boundId": 4253,
       "value": [
         10,
         36456
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checker",
       "reporterKind": "user",
       "reporterName": "Meena Ragheb (Akribia Team)",
