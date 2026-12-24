@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n856",
   "boundsId": 828,
-  "fetchedAt": "2026-12-24T07:21:42.228Z",
+  "fetchedAt": "2026-12-24T11:11:42.469Z",
   "rows": [
+    {
+      "boundId": 4568,
+      "value": [
+        48,
+        63344
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by KU Leuven, using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by KU Leuven, using local search.",
+      "timestamp": "2026-12-24T11:06:54"
+    },
     {
       "boundId": 4559,
       "value": [
         48,
         63345
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by KU Leuven, using local search.",
       "reporterKind": "user",
       "reporterName": "Reinout Annaert (KU Leuven)",
