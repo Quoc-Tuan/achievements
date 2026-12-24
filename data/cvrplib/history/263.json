@@ -1,17 +1,30 @@
 {
   "instance": "Flanders2",
   "boundsId": 263,
-  "fetchedAt": "2026-12-24T04:10:42.266Z",
+  "fetchedAt": "2026-12-24T21:10:42.298Z",
   "rows": [
     {
-      "boundId": 4553,
+      "boundId": 4584,
       "value": [
-        4362636
+        4361601
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Buruto (Independent Researcher) Difference-Based Crossover",
+      "reporterKind": "user",
+      "reporterName": "Buruto (Independent Researcher)",
+      "comment": "Difference-Based Crossover",
+      "timestamp": "2026-12-24T21:03:10"
+    },
+    {
+      "boundId": 4553,
+      "value": [
+        4362636
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: martin (Vepathos) Reported by Martín Vizzolini (Vepathos), using a local solver",
       "reporterKind": "user",
       "reporterName": "martin (Vepathos)",
