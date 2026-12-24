@@ -1,17 +1,30 @@
 {
   "instance": "Flanders2",
   "boundsId": 263,
-  "fetchedAt": "2026-12-24T01:42:42.360Z",
+  "fetchedAt": "2026-12-24T04:10:42.266Z",
   "rows": [
     {
-      "boundId": 4551,
+      "boundId": 4553,
       "value": [
-        4362639
+        4362636
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: martin (Vepathos) Reported by Martín Vizzolini (Vepathos), using a local solver",
+      "reporterKind": "user",
+      "reporterName": "martin (Vepathos)",
+      "comment": "Reported by Martín Vizzolini (Vepathos), using a local solver",
+      "timestamp": "2026-12-24T04:05:39"
+    },
+    {
+      "boundId": 4551,
+      "value": [
+        4362639
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: martin (Vepathos) Reported by Martín Vizzolini (Vepathos), using a local solver",
       "reporterKind": "user",
       "reporterName": "martin (Vepathos)",
