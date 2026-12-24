@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n916",
   "boundsId": 831,
-  "fetchedAt": "2026-12-23T21:22:42.352Z",
+  "fetchedAt": "2026-12-24T10:52:42.310Z",
   "rows": [
+    {
+      "boundId": 4566,
+      "value": [
+        19,
+        46999
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by KU Leuven, using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by KU Leuven, using local search.",
+      "timestamp": "2026-12-24T10:41:29"
+    },
     {
       "boundId": 4547,
       "value": [
         19,
         47035
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checker",
       "reporterKind": "user",
       "reporterName": "Meena Ragheb (Akribia Team)",
