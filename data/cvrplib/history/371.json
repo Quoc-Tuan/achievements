@@ -1,17 +1,30 @@
 {
   "instance": "XL-n8389-k2028",
   "boundsId": 371,
-  "fetchedAt": "2026-12-23T16:31:42.342Z",
+  "fetchedAt": "2026-12-24T08:11:42.771Z",
   "rows": [
     {
-      "boundId": 4544,
+      "boundId": 4561,
       "value": [
-        3352359
+        3352358
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-24T08:07:55"
+    },
+    {
+      "boundId": 4544,
+      "value": [
+        3352359
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: martin (Vepathos) Reported by Martín Vizzolini (Vepathos), using a local search heuristic",
       "reporterKind": "user",
       "reporterName": "martin (Vepathos)",
