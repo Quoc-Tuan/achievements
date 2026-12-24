@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n766",
   "boundsId": 823,
-  "fetchedAt": "2026-12-21T06:01:42.373Z",
+  "fetchedAt": "2026-12-24T07:21:42.228Z",
   "rows": [
+    {
+      "boundId": 4557,
+      "value": [
+        54,
+        123863
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by KU Leuven, using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by KU Leuven, using local search.",
+      "timestamp": "2026-12-24T07:17:35"
+    },
     {
       "boundId": 4422,
       "value": [
         54,
         123864
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
       "reporterKind": "user",
       "reporterName": "Tuan Le (Optima Lab)",
