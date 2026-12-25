@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n561",
   "boundsId": 809,
-  "fetchedAt": "2026-12-25T16:21:42.335Z",
+  "fetchedAt": "2026-12-25T22:31:42.326Z",
   "rows": [
+    {
+      "boundId": 4609,
+      "value": [
+        23,
+        32270
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2026-12-25T22:30:18"
+    },
     {
       "boundId": 4601,
       "value": [
         23,
         32379
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
       "reporterKind": "user",
       "reporterName": "Wen Wang (HoHai University)",
