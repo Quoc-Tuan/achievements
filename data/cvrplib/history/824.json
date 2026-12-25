@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n783",
   "boundsId": 824,
-  "fetchedAt": "2026-12-21T08:31:42.382Z",
+  "fetchedAt": "2026-12-25T21:21:42.737Z",
   "rows": [
+    {
+      "boundId": 4608,
+      "value": [
+        5,
+        44893
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Miroslaw (Hitachi Energy) Reported by Miroslaw Blocho, using memetic algorithm for the VRPTW",
+      "reporterKind": "user",
+      "reporterName": "Miroslaw (Hitachi Energy)",
+      "comment": "Reported by Miroslaw Blocho, using memetic algorithm for the VRPTW",
+      "timestamp": "2026-12-25T21:11:11"
+    },
     {
       "boundId": 4470,
       "value": [
         5,
         45028
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Leon Lan (Applied Routing) Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
       "reporterKind": "user",
       "reporterName": "Leon Lan (Applied Routing)",
