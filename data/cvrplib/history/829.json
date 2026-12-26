@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n876",
   "boundsId": 829,
-  "fetchedAt": "2026-12-25T17:11:42.685Z",
+  "fetchedAt": "2026-12-26T02:42:42.534Z",
   "rows": [
+    {
+      "boundId": 4613,
+      "value": [
+        44,
+        82260
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
+      "reporterKind": "user",
+      "reporterName": "Wen Wang (HoHai University)",
+      "comment": "Reported by Wen Wang (Hohai university)",
+      "timestamp": "2026-12-26T02:40:41"
+    },
     {
       "boundId": 4607,
       "value": [
         44,
         82262
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
       "reporterKind": "user",
       "reporterName": "Meena Ragheb (Akribia Team)",
