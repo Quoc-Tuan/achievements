@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n819",
   "boundsId": 826,
-  "fetchedAt": "2026-12-21T08:31:42.382Z",
+  "fetchedAt": "2026-12-26T09:10:42.219Z",
   "rows": [
+    {
+      "boundId": 4618,
+      "value": [
+        46,
+        61137
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2026-12-26T09:03:37"
+    },
     {
       "boundId": 4472,
       "value": [
         46,
         61182
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Leon Lan (Applied Routing) Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
       "reporterKind": "user",
       "reporterName": "Leon Lan (Applied Routing)",
