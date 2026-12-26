@@ -1,17 +1,30 @@
 {
   "instance": "Leuven2",
   "boundsId": 267,
-  "fetchedAt": "2026-12-19T10:02:42.280Z",
+  "fetchedAt": "2026-12-26T11:20:42.738Z",
   "rows": [
     {
-      "boundId": 4309,
+      "boundId": 4625,
       "value": [
-        111329
+        111319
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Buruto (Independent Researcher) Difference-Based Crossover",
+      "reporterKind": "user",
+      "reporterName": "Buruto (Independent Researcher)",
+      "comment": "Difference-Based Crossover",
+      "timestamp": "2026-12-26T11:19:55"
+    },
+    {
+      "boundId": 4309,
+      "value": [
+        111329
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
       "reporterKind": "user",
       "reporterName": "Branko (Malardalen University)",

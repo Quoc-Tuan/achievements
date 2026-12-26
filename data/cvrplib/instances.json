@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T10:21:42.341Z",
+  "fetchedAt": "2026-12-26T11:20:42.738Z",
   "problems": [
     {
       "id": "cvrp",
@@ -716,21 +716,21 @@
               "name": "Antwerp1",
               "boundsId": 258,
               "listBks": [
-                477172
+                477116
               ]
             },
             {
               "name": "Antwerp2",
               "boundsId": 259,
               "listBks": [
-                291159
+                291100
               ]
             },
             {
               "name": "Brussels1",
               "boundsId": 260,
               "listBks": [
-                501301
+                501184
               ]
             },
             {
@@ -765,7 +765,7 @@
               "name": "Ghent2",
               "boundsId": 265,
               "listBks": [
-                257527
+                257433
               ]
             },
             {
@@ -779,7 +779,7 @@
               "name": "Leuven2",
               "boundsId": 267,
               "listBks": [
-                111329
+                111319
               ]
             }
           ]
