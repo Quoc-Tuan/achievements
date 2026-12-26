@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n536",
   "boundsId": 807,
-  "fetchedAt": "2026-12-21T08:31:42.382Z",
+  "fetchedAt": "2026-12-26T06:11:42.318Z",
   "rows": [
+    {
+      "boundId": 4615,
+      "value": [
+        55,
+        64993
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Patrick Klein (None) Reported by Patrick Klein using a forked version of PyVRP",
+      "reporterKind": "user",
+      "reporterName": "Patrick Klein (None)",
+      "comment": "Reported by Patrick Klein using a forked version of PyVRP",
+      "timestamp": "2026-12-26T06:01:39"
+    },
     {
       "boundId": 4461,
       "value": [
         55,
         65013
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Leon Lan (Applied Routing) Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
       "reporterKind": "user",
       "reporterName": "Leon Lan (Applied Routing)",
