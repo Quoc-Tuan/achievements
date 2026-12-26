@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n536",
   "boundsId": 807,
-  "fetchedAt": "2026-12-26T06:11:42.318Z",
+  "fetchedAt": "2026-12-26T10:21:42.341Z",
   "rows": [
+    {
+      "boundId": 4619,
+      "value": [
+        55,
+        64985
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Patrick Klein (None) Reported by Patrick Klein using a custom PyVRP fork.",
+      "reporterKind": "user",
+      "reporterName": "Patrick Klein (None)",
+      "comment": "Reported by Patrick Klein using a custom PyVRP fork.",
+      "timestamp": "2026-12-26T10:19:53"
+    },
     {
       "boundId": 4615,
       "value": [
         55,
         64993
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Patrick Klein (None) Reported by Patrick Klein using a forked version of PyVRP",
       "reporterKind": "user",
       "reporterName": "Patrick Klein (None)",
