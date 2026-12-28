@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n876",
   "boundsId": 829,
-  "fetchedAt": "2026-12-28T01:56:05.987Z",
+  "fetchedAt": "2026-12-28T14:40:42.666Z",
   "rows": [
+    {
+      "boundId": 4702,
+      "value": [
+        44,
+        82242
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver. Email: branko.miloradovic@mdu.se",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver. Email: branko.miloradovic@mdu.se",
+      "timestamp": "2026-12-28T14:37:58"
+    },
     {
       "boundId": 4685,
       "value": [
         44,
         82258
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver. Email: branko.miloradovic@mdu.se",
       "reporterKind": "user",
       "reporterName": "Branko (Malardalen University)",
