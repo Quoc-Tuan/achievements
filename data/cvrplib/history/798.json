@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n439",
   "boundsId": 798,
-  "fetchedAt": "2026-12-25T00:01:42.315Z",
+  "fetchedAt": "2026-12-28T01:56:05.987Z",
   "rows": [
+    {
+      "boundId": 4642,
+      "value": [
+        18,
+        32598
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Will Mitchell (House of Vibe) Improved from the previous best known solution by re-optimizing groups of nearby routes.",
+      "reporterKind": "user",
+      "reporterName": "Will Mitchell (House of Vibe)",
+      "comment": "Improved from the previous best known solution by re-optimizing groups of nearby routes.",
+      "timestamp": "2026-12-26T20:54:13"
+    },
     {
       "boundId": 4586,
       "value": [
         18,
         32605
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by KU Leuven, using local search.",
       "reporterKind": "user",
       "reporterName": "Reinout Annaert (KU Leuven)",

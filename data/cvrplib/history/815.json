@@ -1,18 +1,46 @@
 {
   "instance": "XTW-n641",
   "boundsId": 815,
-  "fetchedAt": "2026-12-26T10:21:42.341Z",
+  "fetchedAt": "2026-12-28T01:56:05.987Z",
   "rows": [
+    {
+      "boundId": 4638,
+      "value": [
+        10,
+        36195
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
+      "timestamp": "2026-12-26T19:01:32"
+    },
+    {
+      "boundId": 4630,
+      "value": [
+        10,
+        36318
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
+      "timestamp": "2026-12-26T17:15:14"
+    },
     {
       "boundId": 4620,
       "value": [
         10,
         36323
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Patrick Klein (None) Reported by Patrick Klein using a custom PyVRP fork.",
       "reporterKind": "user",
       "reporterName": "Patrick Klein (None)",

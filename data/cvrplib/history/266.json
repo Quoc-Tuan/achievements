@@ -1,17 +1,95 @@
 {
   "instance": "Leuven1",
   "boundsId": 266,
-  "fetchedAt": "2026-12-22T05:32:42.457Z",
+  "fetchedAt": "2026-12-28T01:56:05.987Z",
   "rows": [
     {
-      "boundId": 4500,
+      "boundId": 4692,
       "value": [
-        192844
+        192828
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver. Email: branko.miloradovic@mdu.se",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver. Email: branko.miloradovic@mdu.se",
+      "timestamp": "2026-12-28T01:02:35"
+    },
+    {
+      "boundId": 4683,
+      "value": [
+        192830
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-27T21:35:01"
+    },
+    {
+      "boundId": 4671,
+      "value": [
+        192831
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-27T20:05:57"
+    },
+    {
+      "boundId": 4662,
+      "value": [
+        192832
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-27T18:32:07"
+    },
+    {
+      "boundId": 4641,
+      "value": [
+        192833
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Buruto (Independent Researcher) Difference-Based Crossover",
+      "reporterKind": "user",
+      "reporterName": "Buruto (Independent Researcher)",
+      "comment": "Difference-Based Crossover",
+      "timestamp": "2026-12-26T20:14:50"
+    },
+    {
+      "boundId": 4629,
+      "value": [
+        192842
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Aleksandr Chernikov (Alrevion) Reported by Aleksandr Chernikov (Alrevion - A Generator, Uzbekistan)",
+      "reporterKind": "user",
+      "reporterName": "Aleksandr Chernikov (Alrevion)",
+      "comment": "Reported by Aleksandr Chernikov (Alrevion - A Generator, Uzbekistan)",
+      "timestamp": "2026-12-26T15:44:15"
+    },
+    {
+      "boundId": 4500,
+      "value": [
+        192844
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Buruto (Independent Researcher) Large Neighborhood Search",
       "reporterKind": "user",
       "reporterName": "Buruto (Independent Researcher)",

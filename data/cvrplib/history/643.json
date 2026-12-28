@@ -1,17 +1,30 @@
 {
   "instance": "R1_8_8",
   "boundsId": 643,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-28T01:56:05.987Z",
   "rows": [
     {
-      "boundId": 3935,
+      "boundId": 4673,
       "value": [
-        27605.6
+        27603.5
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Miroslaw (Hitachi Energy) Reported by Miroslaw Blocho. \"SPAREX: Soft-Capacity Population Annealing with Recombination and Exact Regions for the VRPTW\", in preparation, 2027",
+      "reporterKind": "user",
+      "reporterName": "Miroslaw (Hitachi Energy)",
+      "comment": "Reported by Miroslaw Blocho. \"SPAREX: Soft-Capacity Population Annealing with Recombination and Exact Regions for the VRPTW\", in preparation, 2027",
+      "timestamp": "2026-12-27T20:11:39"
+    },
+    {
+      "boundId": 3935,
+      "value": [
+        27605.6
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
       "reporterKind": "user",
       "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",

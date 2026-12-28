@@ -1,17 +1,56 @@
 {
   "instance": "Antwerp1",
   "boundsId": 258,
-  "fetchedAt": "2026-12-26T11:20:42.738Z",
+  "fetchedAt": "2026-12-28T01:56:05.987Z",
   "rows": [
     {
-      "boundId": 4621,
+      "boundId": 4675,
       "value": [
-        477116
+        477103
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-27T21:35:00"
+    },
+    {
+      "boundId": 4663,
+      "value": [
+        477105
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-27T20:05:56"
+    },
+    {
+      "boundId": 4658,
+      "value": [
+        477113
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "reporterKind": "user",
+      "reporterName": "Branko (Malardalen University)",
+      "comment": "Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver.",
+      "timestamp": "2026-12-27T14:06:13"
+    },
+    {
+      "boundId": 4621,
+      "value": [
+        477116
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Buruto (Independent Researcher) Difference-Based Crossover",
       "reporterKind": "user",
       "reporterName": "Buruto (Independent Researcher)",

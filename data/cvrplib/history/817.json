@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n670",
   "boundsId": 817,
-  "fetchedAt": "2026-12-25T16:21:42.335Z",
+  "fetchedAt": "2026-12-28T01:56:05.987Z",
   "rows": [
+    {
+      "boundId": 4645,
+      "value": [
+        11,
+        36242
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Will Mitchell (House of Vibe) Improved from a published best known solution by re-optimizing groups of nearby routes.",
+      "reporterKind": "user",
+      "reporterName": "Will Mitchell (House of Vibe)",
+      "comment": "Improved from a published best known solution by re-optimizing groups of nearby routes.",
+      "timestamp": "2026-12-26T23:14:56"
+    },
     {
       "boundId": 4602,
       "value": [
         11,
         36243
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Wen Wang (HoHai University) Reported by Wen Wang (Hohai university)",
       "reporterKind": "user",
       "reporterName": "Wen Wang (HoHai University)",

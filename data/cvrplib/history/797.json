@@ -1,18 +1,46 @@
 {
   "instance": "XTW-n429",
   "boundsId": 797,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-28T01:56:05.987Z",
   "rows": [
+    {
+      "boundId": 4637,
+      "value": [
+        15,
+        34354
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
+      "reporterKind": "user",
+      "reporterName": "Meena Ragheb (Akribia Team)",
+      "comment": "Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
+      "timestamp": "2026-12-26T19:01:32"
+    },
+    {
+      "boundId": 4636,
+      "value": [
+        15,
+        34360
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Miroslaw (Hitachi Energy) Reported by Miroslaw Blocho, \"SPAREX: Soft-Capacity Population Annealing with Recombination and Exact Regions for the VRPTW\", in preparation, 2027",
+      "reporterKind": "user",
+      "reporterName": "Miroslaw (Hitachi Energy)",
+      "comment": "Reported by Miroslaw Blocho, \"SPAREX: Soft-Capacity Population Annealing with Recombination and Exact Regions for the VRPTW\", in preparation, 2027",
+      "timestamp": "2026-12-26T18:13:18"
+    },
     {
       "boundId": 3786,
       "value": [
         15,
         34422
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS.",
       "reporterKind": "user",
       "reporterName": "Meena Ragheb (Akribia Team)",
