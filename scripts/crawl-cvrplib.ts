@@ -93,6 +93,9 @@ async function main() {
       warnings.push(msg);
       console.warn('⚠', msg);
     }
+    const empty = sets.filter((s) => s.instances.length === 0).map((s) => s.id);
+    // Bộ đã chọn mà rỗng = parser hỏng; dừng để không ghi đè dữ liệu đang có.
+    if (empty.length) throw new Error(`${l.id}: bộ ${empty.join(', ')} không có instance nào`);
     problems.push({ id: l.id, sets });
   }
   const instancesFile: InstancesFile = { fetchedAt, problems };

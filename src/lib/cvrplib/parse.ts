@@ -35,7 +35,7 @@ export interface ParsedList {
   sets: InstanceSet[];
 }
 
-/** Trang danh sách: các dòng "Set X" (tr.table-row-group) theo sau là các dòng instance thuộc set đó (tr#set-N). */
+/** Trang danh sách: các dòng "Set X" (tr.table-row-group) theo sau là các dòng instance thuộc set đó (tr.set-N; layout cũ: tr#set-N). */
 export function parseInstanceList(html: string): ParsedList {
   const $ = cheerio.load(html);
   const sets: InstanceSet[] = [];
@@ -45,15 +45,16 @@ export function parseInstanceList(html: string): ParsedList {
     const tr = $(el);
     if (tr.hasClass('table-row-group')) {
       const id = squash(tr.find('strong').first().text());
-      const target = tr.find('[data-bs-target]').first().attr('data-bs-target')?.replace('#', '');
+      const target = tr.find('[data-bs-target]').first().attr('data-bs-target')?.replace(/^[#.]/, '');
       if (!id || !target) throw new ParseError('Dòng set thiếu tên hoặc data-bs-target');
       const set: InstanceSet = { id, instances: [] };
       sets.push(set);
       byTarget.set(target, set);
       return;
     }
-    const rowId = tr.attr('id');
-    if (!rowId || !byTarget.has(rowId)) return;
+    const classes = (tr.attr('class') ?? '').split(/\s+/);
+    const key = [tr.attr('id') ?? '', ...classes].find((k) => byTarget.has(k));
+    if (!key) return;
     const tds = tr.children('td');
     const name = squash(tds.eq(0).text());
     if (tds.length === 1 || /^No instances/i.test(name)) return; // set rỗng: dòng placeholder
@@ -64,10 +65,13 @@ export function parseInstanceList(html: string): ParsedList {
     }
     const bksText = tds.eq(4).find('span').first().text() || tds.eq(4).text();
     const inst: InstanceRef = { name, boundsId, listBks: parseValue(bksText) };
-    byTarget.get(rowId)!.instances.push(inst);
+    byTarget.get(key)!.instances.push(inst);
   });
 
   if (sets.length === 0) throw new ParseError('Không tìm thấy set nào');
+  if (sets.every((s) => s.instances.length === 0)) {
+    throw new ParseError('Không đọc được instance nào (CVRPLIB đổi cấu trúc trang?)');
+  }
   return { sets };
 }
 
