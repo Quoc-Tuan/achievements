@@ -1,17 +1,30 @@
 {
   "instance": "R2_10_9",
   "boundsId": 714,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-29T09:02:42.657Z",
   "rows": [
     {
-      "boundId": 711,
+      "boundId": 4715,
       "value": [
-        31990.6
+        31978.6
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Qian Ge (Southwest Jiaotong University) Report by Guiqian Xu of Southwest Jiaotong University (SWJTU), using branch-cut-and-price method. Contributors include Qian Ge (SWJTU), Junyi Li (SWJTU), Yiyan Zhang (SWJTU), and Jiangshan Ma (Trip.com Group).",
+      "reporterKind": "user",
+      "reporterName": "Qian Ge (Southwest Jiaotong University)",
+      "comment": "Report by Guiqian Xu of Southwest Jiaotong University (SWJTU), using branch-cut-and-price method. Contributors include Qian Ge (SWJTU), Junyi Li (SWJTU), Yiyan Zhang (SWJTU), and Jiangshan Ma (Trip.com Group).",
+      "timestamp": "2026-12-29T08:56:35"
+    },
+    {
+      "boundId": 711,
+      "value": [
+        31990.6
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "From literature until 2025.",
       "reporterKind": null,
       "reporterName": null,
