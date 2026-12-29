@@ -42,7 +42,7 @@ Không bao giờ đưa token vào mã, URL remote hay log.
 Lịch `schedule` của GitHub hay bị trễ hoặc bỏ lỡ nhiều mốc giờ. Có thể chạy crawl ngay trên máy bằng `systemd` timer:
 
 - `scripts/local-update.sh`: kéo `main` mới nhất, crawl, và chỉ khi dữ liệu thật sự đổi thì commit + push lên `main`. Push này kích hoạt `deploy.yml` để dựng lại trang. Script không đọc hay in token; `git push` dùng credential helper đã cấu hình cho repo. Chạy thử không đụng vào repo: `DRY_RUN=1 scripts/local-update.sh`.
-- `scripts/install-local-timer.sh`: cài timer ở mức người dùng (`~/.config/systemd/user/`, không cần sudo), chạy mỗi 10 phút, `Persistent=true` nên máy bật lại sẽ chạy bù ngay. Gỡ: `scripts/install-local-timer.sh uninstall`.
+- `scripts/install-local-timer.sh`: cài timer ở mức người dùng (`~/.config/systemd/user/`, không cần sudo), chạy mỗi 5 phút, `Persistent=true` nên máy bật lại sẽ chạy bù ngay. Gỡ: `scripts/install-local-timer.sh uninstall`.
 - Xem log: `journalctl --user -u achievements-update -n 50 --no-pager`. Chạy ngay: `systemctl --user start achievements-update.service`.
 - Giữ lịch của GitHub làm dự phòng khi máy tắt. Hai bên cùng chạy không hại vì crawl chỉ ghi file khi nội dung đổi.
 
@@ -53,6 +53,6 @@ Form nộp của CVRPLIB có reCAPTCHA nên bước nộp phải do người là
 1. Tiến trình tìm lời giải của bạn ghi file `.sol` vào một thư mục cố định (mặc định `~/bks-candidates/`; đổi bằng biến `CANDIDATES_DIR` hoặc ghi đường dẫn vào file `~/.config/achievements/candidates-dir`, file này nằm ngoài repo). Đọc được nhiều thư mục: mỗi dòng trong file một đường dẫn (biến môi trường thì cách nhau bằng `:`); với mỗi instance chỉ lấy file tốt nhất trong tất cả thư mục. Không quét thư mục con. Tên file phải chứa tên instance, ví dụ `XTW-n1001_v3.sol`. Định dạng: các dòng `Route #k: ...` rồi dòng `Cost N`.
 2. Timer `achievements-candidates` (mỗi 2 phút, `scripts/check-candidates.sh`) so từng file với BKS hiện tại trong `data/cvrplib/`, kiểm tra cấu trúc (mọi khách hàng đúng một lần), rồi nhắn Telegram kèm file khi tốt hơn BKS.
 3. Bạn mở trang nộp, chọn instance, tải file lên, tick reCAPTCHA, Submit.
-4. Khi CVRPLIB ghi nhận (timer cập nhật dữ liệu mỗi 10 phút), bot nhắn xác nhận; nếu chưa nộp sau 60 phút thì nhắc một lần; nếu người khác đã vượt thì báo không còn cần.
+4. Khi CVRPLIB ghi nhận (timer cập nhật dữ liệu mỗi 5 phút), bot nhắn xác nhận; nếu chưa nộp sau 60 phút thì nhắc một lần; nếu người khác đã vượt thì báo không còn cần.
 
 Chạy thử không gửi: `npm run candidates -- --dry`. Trạng thái nằm ở `~/.local/state/achievements/candidates.json`.

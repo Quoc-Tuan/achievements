@@ -4,7 +4,7 @@
  *   tsx scripts/check-candidates.ts [--dry]
  *
  * Thư mục: xem bên dưới (đường dẫn thật không đưa vào repo). Tên file phải chứa tên instance, ví dụ "XTW-n1001_v3.sol".
- * Trạng thái: ~/.local/state/achievements/candidates.json. So với dữ liệu trong data/cvrplib (timer 10 phút cập nhật).
+ * Trạng thái: ~/.local/state/achievements/candidates.json. So với dữ liệu trong data/cvrplib (timer 5 phút cập nhật).
  * Không tự nộp: form của CVRPLIB có reCAPTCHA, bước nộp do bạn làm.
  */
 import { createHash } from 'node:crypto';

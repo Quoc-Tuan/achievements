@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Install (or remove) the systemd *user* timers:
-#   achievements-update      runs scripts/local-update.sh every 10 minutes (crawl, commit, push, Telegram alert)
+#   achievements-update      runs scripts/local-update.sh every 5 minutes (crawl, commit, push, Telegram alert)
 #   achievements-candidates  runs scripts/check-candidates.sh every 2 minutes (new .sol candidates -> Telegram)
 #
 #   scripts/install-local-timer.sh            # install + enable + start

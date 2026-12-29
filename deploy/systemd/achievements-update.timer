@@ -1,10 +1,10 @@
 [Unit]
-Description=Run the achievements data update every 10 minutes
+Description=Run the achievements data update every 5 minutes
 
 [Timer]
-# Every 10 minutes (at :00, :10, :20 ...), with a small random delay so runs are not exactly on the minute.
-OnCalendar=*:0/10
-RandomizedDelaySec=120
+# every 5 minutes (at :00, :05, :10 ...), with a small random delay so runs are not exactly on the minute.
+OnCalendar=*:0/5
+RandomizedDelaySec=30
 # If the machine was off or asleep at a scheduled time, run once as soon as it is back.
 Persistent=true
 
