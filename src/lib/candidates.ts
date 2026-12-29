@@ -75,3 +75,13 @@ export const supersededMessage = (instance: string, mine: BoundValue, best: Boun
 export const remindMessage = (instance: string, value: BoundValue, minutes: number) =>
   `⏰ <b>${esc(instance)}</b> · candidate ${esc(fmtValue(value))} still not submitted after ${minutes} min · <a href="${SUBMIT_URL}">submit page</a>`;
 export const invalidMessage = (file: string, errors: string[]) => `⚠️ <b>${esc(file)}</b> · not sent, invalid solution file:\n${errors.map((e) => `• ${esc(e)}`).join('\n')}`;
+
+/** Danh sách thư mục từ cấu hình: bỏ dòng trống, dòng '#' và trùng lặp; '~/' là thư mục home. */
+export function parseDirs(raw: string, separator: string, home: string): string[] {
+  const dirs = raw
+    .split(separator)
+    .map((d) => d.trim())
+    .filter((d) => d && !d.startsWith('#'))
+    .map((d) => (d.startsWith('~/') ? `${home}/${d.slice(2)}` : d).replace(/(?<=.)\/+$/, ''));
+  return [...new Set(dirs)];
+}

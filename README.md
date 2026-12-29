@@ -50,7 +50,7 @@ Lịch `schedule` của GitHub hay bị trễ hoặc bỏ lỡ nhiều mốc gi�
 
 Form nộp của CVRPLIB có reCAPTCHA nên bước nộp phải do người làm. Phần còn lại tự động:
 
-1. Tiến trình tìm lời giải của bạn ghi file `.sol` vào một thư mục cố định (mặc định `~/bks-candidates/`; đổi bằng biến `CANDIDATES_DIR` hoặc ghi đường dẫn vào file `~/.config/achievements/candidates-dir`, file này nằm ngoài repo). Tên file phải chứa tên instance, ví dụ `XTW-n1001_v3.sol`. Định dạng: các dòng `Route #k: ...` rồi dòng `Cost N`.
+1. Tiến trình tìm lời giải của bạn ghi file `.sol` vào một thư mục cố định (mặc định `~/bks-candidates/`; đổi bằng biến `CANDIDATES_DIR` hoặc ghi đường dẫn vào file `~/.config/achievements/candidates-dir`, file này nằm ngoài repo). Đọc được nhiều thư mục: mỗi dòng trong file một đường dẫn (biến môi trường thì cách nhau bằng `:`); với mỗi instance chỉ lấy file tốt nhất trong tất cả thư mục. Không quét thư mục con. Tên file phải chứa tên instance, ví dụ `XTW-n1001_v3.sol`. Định dạng: các dòng `Route #k: ...` rồi dòng `Cost N`.
 2. Timer `achievements-candidates` (mỗi 2 phút, `scripts/check-candidates.sh`) so từng file với BKS hiện tại trong `data/cvrplib/`, kiểm tra cấu trúc (mọi khách hàng đúng một lần), rồi nhắn Telegram kèm file khi tốt hơn BKS.
 3. Bạn mở trang nộp, chọn instance, tải file lên, tick reCAPTCHA, Submit.
 4. Khi CVRPLIB ghi nhận (timer cập nhật dữ liệu mỗi 10 phút), bot nhắn xác nhận; nếu chưa nộp sau 60 phút thì nhắc một lần; nếu người khác đã vượt thì báo không còn cần.

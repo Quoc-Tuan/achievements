@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { candidateMessage, currentBks, resolvePending, shouldNotify, type Entry } from '../src/lib/candidates';
+import { candidateMessage, currentBks, resolvePending, shouldNotify, type Entry, parseDirs } from '../src/lib/candidates';
 import type { BoundRow } from '../src/lib/cvrplib/types';
 
 const row = (boundId: number, value: number[], who: string, ts = '2026-12-22T00:00:00'): BoundRow => ({
@@ -55,5 +55,14 @@ describe('candidateMessage', () => {
       'Select: VRPTW → XTW → XTW-n1001',
       '<a href="https://galgos.inf.puc-rio.br/cvrplib/en/check/single">Open submit page</a> · file attached',
     ]);
+  });
+});
+
+describe('parseDirs', () => {
+  it('reads one folder per line, skipping blanks, comments and duplicates', () => {
+    expect(parseDirs('/a/\n\n# note\n~/b\n/a\n', '\n', '/h')).toEqual(['/a', '/h/b']);
+  });
+  it('splits the env value on ":"', () => {
+    expect(parseDirs('/a:/b', ':', '/h')).toEqual(['/a', '/b']);
   });
 });

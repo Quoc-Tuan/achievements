@@ -14,7 +14,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { identity, makeIsMine } from '../src/config/identity';
 import {
-  candidateMessage, confirmedMessage, currentBks, emptyState, invalidMessage, remindMessage, resolvePending, shouldNotify, supersededMessage,
+  candidateMessage, confirmedMessage, currentBks, emptyState, invalidMessage, parseDirs, remindMessage, resolvePending, shouldNotify, supersededMessage,
   type Entry, type State,
 } from '../src/lib/candidates';
 import { loadStore } from '../src/lib/cvrplib/store';
@@ -25,15 +25,21 @@ import { loadChatId, loadToken, sendDocument, sendMessage } from '../src/lib/tel
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dry = process.argv.includes('--dry');
-// Thư mục: $CANDIDATES_DIR, hoặc file ~/.config/achievements/candidates-dir (ngoài repo, 1 dòng), hoặc ~/bks-candidates.
+// Thư mục: $CANDIDATES_DIR (nhiều thư mục cách nhau bằng ':'), hoặc file ~/.config/achievements/candidates-dir (ngoài repo, mỗi dòng 1 thư mục), hoặc ~/bks-candidates.
 const dirFile = join(homedir(), '.config/achievements/candidates-dir');
-const dir = process.env.CANDIDATES_DIR || (existsSync(dirFile) ? readFileSync(dirFile, 'utf8').trim() : '') || join(homedir(), 'bks-candidates');
+const configured = parseDirs(
+  process.env.CANDIDATES_DIR || (existsSync(dirFile) ? readFileSync(dirFile, 'utf8') : ''),
+  process.env.CANDIDATES_DIR ? ':' : '\n',
+  homedir(),
+);
+const fallback = join(homedir(), 'bks-candidates');
+const dirs = configured.length ? configured : [fallback];
 const stateFile = process.env.CANDIDATES_STATE || join(homedir(), '.local/state/achievements/candidates.json');
 const settleMs = Number(process.env.CANDIDATE_SETTLE_SECONDS ?? 60) * 1000;
 const remindMin = Number(process.env.CANDIDATE_REMIND_MINUTES ?? 60);
 const log = (m: string) => console.log(`${new Date().toISOString()}  ${m}`);
 
-mkdirSync(dir, { recursive: true });
+if (!configured.length) mkdirSync(fallback, { recursive: true });
 const token = loadToken();
 const chat = loadChatId();
 if (!dry && (!token || !chat)) {
@@ -96,9 +102,16 @@ for (const [instance, e] of Object.entries(state.entries)) {
 }
 
 // 2) File mới.
-const best = new Map<string, { value: BoundValue; file: string }>();
-for (const f of readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.sol')).sort()) {
-  const path = join(dir, f);
+const best = new Map<string, { value: BoundValue; file: string; path: string }>();
+const files = dirs.flatMap((dir, i) => {
+  try {
+    return readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.sol')).sort().map((f) => ({ f, path: join(dir, f) }));
+  } catch {
+    log(`không đọc được thư mục thứ ${i + 1}, bỏ qua`); // không ghi đường dẫn ra log
+    return [];
+  }
+});
+for (const { f, path } of files) {
   const st = statSync(path);
   if (now.getTime() - st.mtimeMs < settleMs) continue; // chờ file ghi xong
   const instance = matchInstance(f, names);
@@ -120,7 +133,7 @@ for (const f of readdirSync(dir).filter((f) => f.toLowerCase().endsWith('.sol'))
   }
   const value = solValue(sol, info.get(instance)!.valueLength);
   const cur = best.get(instance);
-  if (!cur || compareValues(value, cur.value) < 0) best.set(instance, { value, file: f });
+  if (!cur || compareValues(value, cur.value) < 0) best.set(instance, { value, file: f, path });
 }
 
 for (const [instance, c] of best) {
@@ -129,8 +142,8 @@ for (const [instance, c] of best) {
   const meta = info.get(instance)!;
   const caption = candidateMessage({ instance, problem: meta.problem, set: meta.set, value: c.value, bks, bksMine: !!bks && isMine(bks), file: c.file });
   try {
-    if (dry) console.log('[dry] ' + caption + `\n[dry] file: ${c.file} (${createHash('sha1').update(readFileSync(join(dir, c.file))).digest('hex').slice(0, 8)})\n`);
-    else await sendDocument(token, chat, join(dir, c.file), c.file, caption);
+    if (dry) console.log('[dry] ' + caption + `\n[dry] file: ${c.file} (${createHash('sha1').update(readFileSync(c.path)).digest('hex').slice(0, 8)})\n`);
+    else await sendDocument(token, chat, c.path, c.file, caption);
     state.entries[instance] = { value: c.value, file: c.file, sentAt: now.toISOString(), status: 'pending', reminded: false } satisfies Entry;
     save();
     log(`${dry ? '(dry) sẽ báo' : 'đã báo'} ${instance}`);
