@@ -1,17 +1,30 @@
 {
   "instance": "R2_10_5",
   "boundsId": 710,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-29T06:20:42.277Z",
   "rows": [
     {
-      "boundId": 3926,
+      "boundId": 4712,
       "value": [
-        34131.6
+        34126.1
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Qian Ge (Southwest Jiaotong University) Report by Guiqian Xu of Southwest Jiaotong University (SWJTU), using branch-cut-and-pricing method. Contributors include Qian Ge (SWJTU), Junyi Li (SWJTU), Yiyan Zhang (SWJTU), and Jiangshan Ma (ctrip.com).",
+      "reporterKind": "user",
+      "reporterName": "Qian Ge (Southwest Jiaotong University)",
+      "comment": "Report by Guiqian Xu of Southwest Jiaotong University (SWJTU), using branch-cut-and-pricing method. Contributors include Qian Ge (SWJTU), Junyi Li (SWJTU), Yiyan Zhang (SWJTU), and Jiangshan Ma (ctrip.com).",
+      "timestamp": "2026-12-29T06:16:01"
+    },
+    {
+      "boundId": 3926,
+      "value": [
+        34131.6
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
       "reporterKind": "user",
       "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",
