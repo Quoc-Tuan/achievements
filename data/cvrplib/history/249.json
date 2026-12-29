@@ -1,17 +1,30 @@
 {
   "instance": "X-n837-k142",
   "boundsId": 249,
-  "fetchedAt": "2026-12-17T10:51:46.171Z",
+  "fetchedAt": "2026-12-29T00:11:42.514Z",
   "rows": [
     {
-      "boundId": 4167,
+      "boundId": 4703,
       "value": [
-        193718
+        193715
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Yuchen Shi (Tongji University) Reported by Yuchen Shi (Tongji University).",
+      "reporterKind": "user",
+      "reporterName": "Yuchen Shi (Tongji University)",
+      "comment": "Reported by Yuchen Shi (Tongji University).",
+      "timestamp": "2026-12-29T00:07:41"
+    },
+    {
+      "boundId": 4167,
+      "value": [
+        193718
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Tuan Le (Optima Lab) Reported by Nam Dũng Hoang, Tuan Le (Optima Lab, Vietnam)",
       "reporterKind": "user",
       "reporterName": "Tuan Le (Optima Lab)",

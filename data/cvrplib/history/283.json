@@ -1,17 +1,30 @@
 {
   "instance": "XL-n1188-k96",
   "boundsId": 283,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-29T00:11:42.514Z",
   "rows": [
     {
-      "boundId": 1037,
+      "boundId": 4704,
       "value": [
-        104402
+        104398
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Yuchen Shi (Tongji University) Reported by Yuchen Shi (Tongji University).",
+      "reporterKind": "user",
+      "reporterName": "Yuchen Shi (Tongji University)",
+      "comment": "Reported by Yuchen Shi (Tongji University).",
+      "timestamp": "2026-12-29T00:07:52"
+    },
+    {
+      "boundId": 1037,
+      "value": [
+        104402
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "Team: OptVerse-CityU From CVRP BKS Challenge.",
       "reporterKind": "team",
       "reporterName": "OptVerse-CityU",
