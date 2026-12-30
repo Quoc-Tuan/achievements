@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n957",
   "boundsId": 833,
-  "fetchedAt": "2026-12-30T09:00:42.351Z",
+  "fetchedAt": "2026-12-30T17:50:42.315Z",
   "rows": [
+    {
+      "boundId": 4801,
+      "value": [
+        74,
+        88367
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Patrick Klein (None) Reported by Patrick Klein using a custom PyVRP fork",
+      "reporterKind": "user",
+      "reporterName": "Patrick Klein (None)",
+      "comment": "Reported by Patrick Klein using a custom PyVRP fork",
+      "timestamp": "2026-12-30T17:46:37"
+    },
     {
       "boundId": 4745,
       "value": [
         74,
         88390
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
       "reporterKind": "user",
       "reporterName": "Reinout Annaert (KU Leuven)",
