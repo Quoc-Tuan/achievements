@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n655",
   "boundsId": 816,
-  "fetchedAt": "2026-12-22T23:11:42.331Z",
+  "fetchedAt": "2026-12-30T08:55:23.131Z",
   "rows": [
+    {
+      "boundId": 4743,
+      "value": [
+        29,
+        37570
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Patrick Klein (None) Reported by Patrick Klein using a custom PyVRP fork.",
+      "reporterKind": "user",
+      "reporterName": "Patrick Klein (None)",
+      "comment": "Reported by Patrick Klein using a custom PyVRP fork.",
+      "timestamp": "2026-12-30T08:53:55"
+    },
     {
       "boundId": 4526,
       "value": [
         29,
         37578
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, starting from the published BKS, verified with an independent feasibility checker.",
       "reporterKind": "user",
       "reporterName": "Meena Ragheb (Akribia Team)",
