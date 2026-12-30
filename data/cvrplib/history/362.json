@@ -1,17 +1,30 @@
 {
   "instance": "XL-n6884-k148",
   "boundsId": 362,
-  "fetchedAt": "2026-12-30T17:00:42.271Z",
+  "fetchedAt": "2026-12-30T17:30:42.307Z",
   "rows": [
     {
-      "boundId": 4776,
+      "boundId": 4789,
       "value": [
-        181578
+        181576
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2026-12-30T17:27:11"
+    },
+    {
+      "boundId": 4776,
+      "value": [
+        181578
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
       "reporterKind": "user",
       "reporterName": "Reinout Annaert (KU Leuven)",
