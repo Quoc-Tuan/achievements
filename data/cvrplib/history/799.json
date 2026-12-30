@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n449",
   "boundsId": 799,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-30T17:35:42.367Z",
   "rows": [
+    {
+      "boundId": 4792,
+      "value": [
+        23,
+        55152
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2026-12-30T17:30:42"
+    },
     {
       "boundId": 3995,
       "value": [
         23,
         55172
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Francesco Saccomanno (UNICAL) Reported by F.P.Saccomanno (University of Calabria): SISR with time-window segments and region re-optimization",
       "reporterKind": "user",
       "reporterName": "Francesco Saccomanno (UNICAL)",
