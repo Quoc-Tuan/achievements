@@ -1,17 +1,30 @@
 {
   "instance": "Antwerp2",
   "boundsId": 259,
-  "fetchedAt": "2026-12-30T09:50:16.827Z",
+  "fetchedAt": "2026-12-31T04:25:42.779Z",
   "rows": [
     {
-      "boundId": 4746,
+      "boundId": 4828,
       "value": [
-        291030
+        291029
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Yihao WANG (School of Economics and Management, Tsinghua University) Reported by Yihao WANG, using cyclic exchanges between routes and local route reordering, starting from Branko Miloradovic's STRIDE-CVRP solution (CVRPLib #4736).",
+      "reporterKind": "user",
+      "reporterName": "Yihao WANG (School of Economics and Management, Tsinghua University)",
+      "comment": "Reported by Yihao WANG, using cyclic exchanges between routes and local route reordering, starting from Branko Miloradovic's STRIDE-CVRP solution (CVRPLib #4736).",
+      "timestamp": "2026-12-31T04:24:07"
+    },
+    {
+      "boundId": 4746,
+      "value": [
+        291030
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
       "reporterKind": "user",
       "reporterName": "Reinout Annaert (KU Leuven)",
