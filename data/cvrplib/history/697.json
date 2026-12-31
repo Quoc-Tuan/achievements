@@ -1,17 +1,30 @@
 {
   "instance": "R1_10_2",
   "boundsId": 697,
-  "fetchedAt": "2026-12-21T08:31:42.382Z",
+  "fetchedAt": "2026-12-31T12:00:42.369Z",
   "rows": [
     {
-      "boundId": 4432,
+      "boundId": 4835,
       "value": [
-        48148.4
+        48130.3
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2026-12-31T11:59:15"
+    },
+    {
+      "boundId": 4432,
+      "value": [
+        48148.4
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Leon Lan (Applied Routing) Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
       "reporterKind": "user",
       "reporterName": "Leon Lan (Applied Routing)",
