@@ -1,17 +1,30 @@
 {
   "instance": "XL-n2121-k186",
   "boundsId": 303,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-31T16:50:42.335Z",
   "rows": [
     {
-      "boundId": 3207,
+      "boundId": 4907,
       "value": [
-        283092
+        283090
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2026-12-31T16:48:31"
+    },
+    {
+      "boundId": 3207,
+      "value": [
+        283092
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Chris Pawlowski (Dayjob) Reported by Chris Pawlowski (dayjob.ai) using SISR and AILS system.",
       "reporterKind": "user",
       "reporterName": "Chris Pawlowski (Dayjob)",
