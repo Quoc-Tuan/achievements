@@ -1,17 +1,30 @@
 {
   "instance": "XL-n1841-k126",
   "boundsId": 297,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-31T12:10:42.310Z",
   "rows": [
     {
-      "boundId": 3108,
+      "boundId": 4874,
       "value": [
-        213941
+        213940
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2026-12-31T12:10:24"
+    },
+    {
+      "boundId": 3108,
+      "value": [
+        213941
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "Reported by Shiyao Bian (Independent Researcher), using an intelligent decompose-and-intensify matheuristic built around HGS-CVRP.",
       "reporterKind": null,
       "reporterName": null,

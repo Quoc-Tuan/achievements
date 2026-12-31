@@ -1,17 +1,30 @@
 {
   "instance": "XL-n5061-k184",
   "boundsId": 348,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-31T12:10:42.310Z",
   "rows": [
     {
-      "boundId": 3012,
+      "boundId": 4858,
       "value": [
-        161455
+        161454
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2026-12-31T12:07:25"
+    },
+    {
+      "boundId": 3012,
+      "value": [
+        161455
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "Improved solution reported by Qianlong Wang, Wenhui Bai, Zengle Ge, Huaiming Li and Annan Li (Famou Agent Team, Baidu AI Cloud), using a decomposition-based improvement heuristic.",
       "reporterKind": null,
       "reporterName": null,
