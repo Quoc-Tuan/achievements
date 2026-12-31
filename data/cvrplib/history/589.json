@@ -1,17 +1,30 @@
 {
   "instance": "R2_6_4",
   "boundsId": 589,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2026-12-31T16:25:42.333Z",
   "rows": [
     {
-      "boundId": 3928,
+      "boundId": 4895,
       "value": [
-        7912
+        7910.9
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Tobias Linke (Enpal Fulfillment B.V.) Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
+      "reporterKind": "user",
+      "reporterName": "Tobias Linke (Enpal Fulfillment B.V.)",
+      "comment": "Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
+      "timestamp": "2026-12-31T16:24:16"
+    },
+    {
+      "boundId": 3928,
+      "value": [
+        7912
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Yi Chu (Institute of Software, Chinese Academy of Sciences) Reported by Yi Chu, Yiwen Sun, Chuan Luo, and Shaowei Cai. Yi Chu, Yiwen Sun, and Shaowei Cai are with the Key Laboratory of System Software, Institute of Software, Chinese Academy of Sciences. Chuan Luo is with the School of Software, Beihang University.",
       "reporterKind": "user",
       "reporterName": "Yi Chu (Institute of Software, Chinese Academy of Sciences)",

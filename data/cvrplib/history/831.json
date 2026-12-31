@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n916",
   "boundsId": 831,
-  "fetchedAt": "2026-12-28T01:56:05.987Z",
+  "fetchedAt": "2026-12-31T16:25:42.333Z",
   "rows": [
+    {
+      "boundId": 4898,
+      "value": [
+        19,
+        46913
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Tobias Linke (Enpal Fulfillment B.V.) Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
+      "reporterKind": "user",
+      "reporterName": "Tobias Linke (Enpal Fulfillment B.V.)",
+      "comment": "Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
+      "timestamp": "2026-12-31T16:24:16"
+    },
     {
       "boundId": 4646,
       "value": [
         19,
         46923
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Will Mitchell (House of Vibe) Improved from a published best known solution by re-optimizing groups of nearby routes.",
       "reporterKind": "user",
       "reporterName": "Will Mitchell (House of Vibe)",

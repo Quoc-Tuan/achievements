@@ -1,17 +1,30 @@
 {
   "instance": "R1_8_6",
   "boundsId": 641,
-  "fetchedAt": "2026-12-28T10:30:42.334Z",
+  "fetchedAt": "2026-12-31T16:25:42.333Z",
   "rows": [
     {
-      "boundId": 4695,
+      "boundId": 4894,
       "value": [
-        30856.4
+        30853.5
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Tobias Linke (Enpal Fulfillment B.V.) Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
+      "reporterKind": "user",
+      "reporterName": "Tobias Linke (Enpal Fulfillment B.V.)",
+      "comment": "Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
+      "timestamp": "2026-12-31T16:24:16"
+    },
+    {
+      "boundId": 4695,
+      "value": [
+        30856.4
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Miroslaw (Hitachi Energy) Reported by Miroslaw Blocho, \"SPAREX: Soft-Capacity Population Annealing with Recombination and Exact Regions for the VRPTW\", in preparation, 2027.",
       "reporterKind": "user",
       "reporterName": "Miroslaw (Hitachi Energy)",

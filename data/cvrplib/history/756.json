@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n195",
   "boundsId": 756,
-  "fetchedAt": "2026-12-24T14:32:42.253Z",
+  "fetchedAt": "2026-12-31T16:25:42.333Z",
   "rows": [
+    {
+      "boundId": 4896,
+      "value": [
+        21,
+        32796
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Tobias Linke (Enpal Fulfillment B.V.) Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
+      "reporterKind": "user",
+      "reporterName": "Tobias Linke (Enpal Fulfillment B.V.)",
+      "comment": "Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
+      "timestamp": "2026-12-31T16:24:16"
+    },
     {
       "boundId": 4571,
       "value": [
         21,
         32836
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Meena Ragheb (Akribia Team) Reported by Akribia Team, using its own solver, verified with an independent feasibility checker.",
       "reporterKind": "user",
       "reporterName": "Meena Ragheb (Akribia Team)",

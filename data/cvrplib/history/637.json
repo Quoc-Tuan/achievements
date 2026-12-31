@@ -1,17 +1,30 @@
 {
   "instance": "R1_8_2",
   "boundsId": 637,
-  "fetchedAt": "2026-12-21T08:31:42.382Z",
+  "fetchedAt": "2026-12-31T16:25:42.333Z",
   "rows": [
     {
-      "boundId": 4440,
+      "boundId": 4893,
       "value": [
-        32263.5
+        32261.4
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Tobias Linke (Enpal Fulfillment B.V.) Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
+      "reporterKind": "user",
+      "reporterName": "Tobias Linke (Enpal Fulfillment B.V.)",
+      "comment": "Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
+      "timestamp": "2026-12-31T16:24:16"
+    },
+    {
+      "boundId": 4440,
+      "value": [
+        32263.5
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Leon Lan (Applied Routing) Reported by Leon Lan and Niels Wouda (Applied Routing) using PyVRP Enterprise.",
       "reporterKind": "user",
       "reporterName": "Leon Lan (Applied Routing)",
