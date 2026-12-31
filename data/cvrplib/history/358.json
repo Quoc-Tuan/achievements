@@ -1,17 +1,30 @@
 {
   "instance": "XL-n6305-k1042",
   "boundsId": 358,
-  "fetchedAt": "2026-12-31T12:10:42.310Z",
+  "fetchedAt": "2026-12-31T19:30:42.735Z",
   "rows": [
     {
-      "boundId": 4862,
+      "boundId": 4915,
       "value": [
-        1175592
+        1175585
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Amit Dutta (University Of Nevada Reno) Reported by Amit Dutta (PhD student, University of Nevada, Reno), using Agentic Vehicle Routing, an LLM-agent harness, given the instance and a fixed time limit. Project: https://amitdutta121.github.io/agentic-vehicle-routing/",
+      "reporterKind": "user",
+      "reporterName": "Amit Dutta (University Of Nevada Reno)",
+      "comment": "Reported by Amit Dutta (PhD student, University of Nevada, Reno), using Agentic Vehicle Routing, an LLM-agent harness, given the instance and a fixed time limit. Project: https://amitdutta121.github.io/agentic-vehicle-routing/",
+      "timestamp": "2026-12-31T19:26:49"
+    },
+    {
+      "boundId": 4862,
+      "value": [
+        1175592
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
       "reporterKind": "user",
       "reporterName": "Reinout Annaert (KU Leuven)",
