@@ -1,17 +1,30 @@
 {
   "instance": "XL-n2587-k66",
   "boundsId": 313,
-  "fetchedAt": "2026-12-29T00:11:42.514Z",
+  "fetchedAt": "2026-12-31T12:05:42.289Z",
   "rows": [
     {
-      "boundId": 4705,
+      "boundId": 4848,
       "value": [
-        73247
+        73241
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2026-12-31T12:04:49"
+    },
+    {
+      "boundId": 4705,
+      "value": [
+        73247
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Yuchen Shi (Tongji University) Reported by Yuchen Shi (Tongji University).",
       "reporterKind": "user",
       "reporterName": "Yuchen Shi (Tongji University)",
