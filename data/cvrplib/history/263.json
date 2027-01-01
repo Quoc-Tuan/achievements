@@ -1,17 +1,30 @@
 {
   "instance": "Flanders2",
   "boundsId": 263,
-  "fetchedAt": "2027-01-01T03:50:42.717Z",
+  "fetchedAt": "2027-01-01T06:45:42.556Z",
   "rows": [
     {
-      "boundId": 4931,
+      "boundId": 4936,
       "value": [
-        4361233
+        4361226
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Richard Hall (https://basilbot.com/) Flanders2 by Arnold, Gendreau and Sörensen. Based on Yihao Wang’s 4931, derived from Branko Miloradovic’s STRIDE-CVRP 4891, and our plan from Miloradovic’s 4732 and 4740. AI-assisted search and checks. No human check recorded. Richard Hall",
+      "reporterKind": "user",
+      "reporterName": "Richard Hall (https://basilbot.com/)",
+      "comment": "Flanders2 by Arnold, Gendreau and Sörensen. Based on Yihao Wang’s 4931, derived from Branko Miloradovic’s STRIDE-CVRP 4891, and our plan from Miloradovic’s 4732 and 4740. AI-assisted search and checks. No human check recorded. Richard Hall",
+      "timestamp": "2027-01-01T06:42:20"
+    },
+    {
+      "boundId": 4931,
+      "value": [
+        4361233
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Yihao WANG (School of Economics and Management, Tsinghua University) Reported by Yihao WANG. Starting from Branko Miloradovic's STRIDE-CVRP solution (CVRPLib #4891), we reoptimized neighboring routes using customer and chain exchanges, load balancing and dynamic programming.",
       "reporterKind": "user",
       "reporterName": "Yihao WANG (School of Economics and Management, Tsinghua University)",
