@@ -1,17 +1,43 @@
 {
   "instance": "XL-n6734-k330",
   "boundsId": 361,
-  "fetchedAt": "2027-01-01T05:10:42.308Z",
+  "fetchedAt": "2027-01-01T11:35:42.253Z",
   "rows": [
     {
-      "boundId": 4933,
+      "boundId": 4957,
       "value": [
-        447441
+        447439
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2027-01-01T11:34:54"
+    },
+    {
+      "boundId": 4945,
+      "value": [
+        447440
+      ],
+      "statuses": [],
+      "isBks": false,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2027-01-01T11:32:58"
+    },
+    {
+      "boundId": 4933,
+      "value": [
+        447441
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.) QC001-FILO6 / QC001-SwapCycle (Beijing Langkong Quantum Technology Co., Ltd.) — core-anchored penalized-capacity SISR + generalized SWAP* & Raney-pruned multi-route SWAP*-cycles, warm-started from published BKS.",
       "reporterKind": "user",
       "reporterName": "LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.)",

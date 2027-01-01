@@ -1,17 +1,30 @@
 {
   "instance": "R1_8_2",
   "boundsId": 637,
-  "fetchedAt": "2026-12-31T16:25:42.333Z",
+  "fetchedAt": "2027-01-01T11:35:42.253Z",
   "rows": [
     {
-      "boundId": 4893,
+      "boundId": 4953,
       "value": [
-        32261.4
+        32258.6
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2027-01-01T11:34:27"
+    },
+    {
+      "boundId": 4893,
+      "value": [
+        32261.4
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Tobias Linke (Enpal Fulfillment B.V.) Reported by Tobias Linke (Enpal Fulfillment B.V.), using our own solver, started from the published best known solutions.",
       "reporterKind": "user",
       "reporterName": "Tobias Linke (Enpal Fulfillment B.V.)",

@@ -1,17 +1,30 @@
 {
   "instance": "XL-n8766-k1032",
   "boundsId": 373,
-  "fetchedAt": "2027-01-01T05:10:42.308Z",
+  "fetchedAt": "2027-01-01T11:35:42.253Z",
   "rows": [
     {
-      "boundId": 4934,
+      "boundId": 4946,
       "value": [
-        904911
+        904901
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2027-01-01T11:33:04"
+    },
+    {
+      "boundId": 4934,
+      "value": [
+        904911
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.) QC001-FILO6 / QC001-SwapCycle (Beijing Langkong Quantum Technology Co., Ltd.) — core-anchored penalized-capacity SISR + generalized SWAP* & Raney-pruned multi-route SWAP*-cycles, warm-started from published BKS.",
       "reporterKind": "user",
       "reporterName": "LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.)",
