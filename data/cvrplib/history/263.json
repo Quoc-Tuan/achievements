@@ -1,17 +1,30 @@
 {
   "instance": "Flanders2",
   "boundsId": 263,
-  "fetchedAt": "2027-01-01T06:45:42.556Z",
+  "fetchedAt": "2027-01-01T09:20:42.276Z",
   "rows": [
     {
-      "boundId": 4936,
+      "boundId": 4938,
       "value": [
-        4361226
+        4361069
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Richard Hall (https://basilbot.com/) Flanders2 by Arnold, Gendreau and Sörensen. Based on my entry 4936. Prior work by Yihao Wang, Branko Miloradovic (STRIDE-CVRP), Buruto, Nam Dũng Hoang and Tuan Le. AI-assisted search and checks. No human validation recorded. Richard Hall",
+      "reporterKind": "user",
+      "reporterName": "Richard Hall (https://basilbot.com/)",
+      "comment": "Flanders2 by Arnold, Gendreau and Sörensen. Based on my entry 4936. Prior work by Yihao Wang, Branko Miloradovic (STRIDE-CVRP), Buruto, Nam Dũng Hoang and Tuan Le. AI-assisted search and checks. No human validation recorded. Richard Hall",
+      "timestamp": "2027-01-01T09:20:17"
+    },
+    {
+      "boundId": 4936,
+      "value": [
+        4361226
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Richard Hall (https://basilbot.com/) Flanders2 by Arnold, Gendreau and Sörensen. Based on Yihao Wang’s 4931, derived from Branko Miloradovic’s STRIDE-CVRP 4891, and our plan from Miloradovic’s 4732 and 4740. AI-assisted search and checks. No human check recorded. Richard Hall",
       "reporterKind": "user",
       "reporterName": "Richard Hall (https://basilbot.com/)",
