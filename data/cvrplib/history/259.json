@@ -1,17 +1,30 @@
 {
   "instance": "Antwerp2",
   "boundsId": 259,
-  "fetchedAt": "2026-12-31T15:55:42.338Z",
+  "fetchedAt": "2027-01-01T03:50:42.717Z",
   "rows": [
     {
-      "boundId": 4888,
+      "boundId": 4929,
       "value": [
-        291025
+        291013
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Yihao WANG (School of Economics and Management, Tsinghua University) Reported by Yihao WANG. Starting from Branko Miloradovic's STRIDE-CVRP solution (CVRPLib #4888), we reoptimized neighboring routes using customer and chain exchanges, load balancing and dynamic programming.",
+      "reporterKind": "user",
+      "reporterName": "Yihao WANG (School of Economics and Management, Tsinghua University)",
+      "comment": "Reported by Yihao WANG. Starting from Branko Miloradovic's STRIDE-CVRP solution (CVRPLib #4888), we reoptimized neighboring routes using customer and chain exchanges, load balancing and dynamic programming.",
+      "timestamp": "2027-01-01T03:46:17"
+    },
+    {
+      "boundId": 4888,
+      "value": [
+        291025
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Branko (Malardalen University) Reported by Branko Miloradovic (Malardalen University, Sweden), using STRIDE-CVRP solver. Email: branko.miloradovic@mdu.se",
       "reporterKind": "user",
       "reporterName": "Branko (Malardalen University)",
