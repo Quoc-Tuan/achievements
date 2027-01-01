@@ -1,17 +1,30 @@
 {
   "instance": "Flanders2",
   "boundsId": 263,
-  "fetchedAt": "2027-01-01T09:20:42.276Z",
+  "fetchedAt": "2027-01-01T09:45:42.270Z",
   "rows": [
     {
-      "boundId": 4938,
+      "boundId": 4941,
       "value": [
-        4361069
+        4361061
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.) QC001-SegDP (Beijing Langkong Quantum Technology Co., Ltd.) - exact multi-route segment subset dynamic programming (2-route and 3-route subset DP with 2-opt* boundary pairings and single-route 14-opt), warm-started from published BKS.",
+      "reporterKind": "user",
+      "reporterName": "LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.)",
+      "comment": "QC001-SegDP (Beijing Langkong Quantum Technology Co., Ltd.) - exact multi-route segment subset dynamic programming (2-route and 3-route subset DP with 2-opt* boundary pairings and single-route 14-opt), warm-started from published BKS.",
+      "timestamp": "2027-01-01T09:42:22"
+    },
+    {
+      "boundId": 4938,
+      "value": [
+        4361069
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Richard Hall (https://basilbot.com/) Flanders2 by Arnold, Gendreau and Sörensen. Based on my entry 4936. Prior work by Yihao Wang, Branko Miloradovic (STRIDE-CVRP), Buruto, Nam Dũng Hoang and Tuan Le. AI-assisted search and checks. No human validation recorded. Richard Hall",
       "reporterKind": "user",
       "reporterName": "Richard Hall (https://basilbot.com/)",
