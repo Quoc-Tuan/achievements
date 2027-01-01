@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n685",
   "boundsId": 818,
-  "fetchedAt": "2027-01-01T00:15:42.686Z",
+  "fetchedAt": "2027-01-01T09:40:42.335Z",
   "rows": [
+    {
+      "boundId": 4940,
+      "value": [
+        70,
+        76671
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: Patrick Klein (None) Reported by Patrick Klein using a custom PyVRP fork.",
+      "reporterKind": "user",
+      "reporterName": "Patrick Klein (None)",
+      "comment": "Reported by Patrick Klein using a custom PyVRP fork.",
+      "timestamp": "2027-01-01T09:37:33"
+    },
     {
       "boundId": 4928,
       "value": [
         70,
         76673
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Shogo Matsumoto (PrayRoar) Reported by Shogo Matsumoto (PrayRoar), using route generation and set partitioning started from the published BKS. Search code written and run by an AI agent (Claude Opus 5.6).",
       "reporterKind": "user",
       "reporterName": "Shogo Matsumoto (PrayRoar)",
