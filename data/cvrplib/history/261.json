@@ -1,17 +1,30 @@
 {
   "instance": "Brussels2",
   "boundsId": 261,
-  "fetchedAt": "2027-01-01T03:50:42.717Z",
+  "fetchedAt": "2027-01-01T05:10:42.308Z",
   "rows": [
     {
-      "boundId": 4930,
+      "boundId": 4932,
       "value": [
-        344478
+        344477
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.) QC001-FILO6 / QC001-SwapCycle (Beijing Langkong Quantum Technology Co., Ltd.) — core-anchored penalized-capacity SISR + generalized SWAP* & Raney-pruned multi-route SWAP*-cycles, warm-started from published BKS.",
+      "reporterKind": "user",
+      "reporterName": "LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.)",
+      "comment": "QC001-FILO6 / QC001-SwapCycle (Beijing Langkong Quantum Technology Co., Ltd.) — core-anchored penalized-capacity SISR + generalized SWAP* & Raney-pruned multi-route SWAP*-cycles, warm-started from published BKS.",
+      "timestamp": "2027-01-01T05:10:06"
+    },
+    {
+      "boundId": 4930,
+      "value": [
+        344478
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Yihao WANG (School of Economics and Management, Tsinghua University) Reported by Yihao WANG. Starting from Branko Miloradovic's STRIDE-CVRP solution (CVRPLib #4890), we reoptimized neighboring routes using customer and chain exchanges, load balancing and dynamic programming.",
       "reporterKind": "user",
       "reporterName": "Yihao WANG (School of Economics and Management, Tsinghua University)",
