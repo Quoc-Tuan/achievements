@@ -1,18 +1,32 @@
 {
   "instance": "XTW-n783",
   "boundsId": 824,
-  "fetchedAt": "2026-12-25T21:21:42.737Z",
+  "fetchedAt": "2027-01-01T06:30:42.267Z",
   "rows": [
+    {
+      "boundId": 4935,
+      "value": [
+        5,
+        44880
+      ],
+      "statuses": [
+        "BKS"
+      ],
+      "isBks": true,
+      "reportedBy": "User: JUNCHEN LIN (University College London) Reported by Junchen Lin (University College London). Obtained using an experimental AI research system exploring recursive self-improvement, starting from the previously published best-known solution. Independently verified for feasibility and cost.",
+      "reporterKind": "user",
+      "reporterName": "JUNCHEN LIN (University College London)",
+      "comment": "Reported by Junchen Lin (University College London). Obtained using an experimental AI research system exploring recursive self-improvement, starting from the previously published best-known solution. Independently verified for feasibility and cost.",
+      "timestamp": "2027-01-01T06:28:59"
+    },
     {
       "boundId": 4608,
       "value": [
         5,
         44893
       ],
-      "statuses": [
-        "BKS"
-      ],
-      "isBks": true,
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Miroslaw (Hitachi Energy) Reported by Miroslaw Blocho, using memetic algorithm for the VRPTW",
       "reporterKind": "user",
       "reporterName": "Miroslaw (Hitachi Energy)",
