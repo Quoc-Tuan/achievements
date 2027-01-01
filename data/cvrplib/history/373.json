@@ -1,17 +1,30 @@
 {
   "instance": "XL-n8766-k1032",
   "boundsId": 373,
-  "fetchedAt": "2027-01-01T11:35:42.253Z",
+  "fetchedAt": "2027-01-01T12:55:42.470Z",
   "rows": [
     {
-      "boundId": 4946,
+      "boundId": 4962,
       "value": [
-        904901
+        904885
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.) QC001-FILO7-DP + QC001-EjectPath (Beijing Langkong Quantum Technology Co., Ltd.) - core-anchored penalized-capacity SISR with embedded 2-route subset DP followed by Johnson-reweighted multi-route 1+2-node open and cyclic ejection chains, warm-started from published BKS.",
+      "reporterKind": "user",
+      "reporterName": "LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.)",
+      "comment": "QC001-FILO7-DP + QC001-EjectPath (Beijing Langkong Quantum Technology Co., Ltd.) - core-anchored penalized-capacity SISR with embedded 2-route subset DP followed by Johnson-reweighted multi-route 1+2-node open and cyclic ejection chains, warm-started from published BKS.",
+      "timestamp": "2027-01-01T12:53:05"
+    },
+    {
+      "boundId": 4946,
+      "value": [
+        904901
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
       "reporterKind": "user",
       "reporterName": "Reinout Annaert (KU Leuven)",
