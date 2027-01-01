@@ -1,17 +1,30 @@
 {
   "instance": "XL-n7854-k365",
   "boundsId": 368,
-  "fetchedAt": "2027-01-01T15:50:42.305Z",
+  "fetchedAt": "2027-01-01T21:00:42.380Z",
   "rows": [
     {
-      "boundId": 4964,
+      "boundId": 4979,
       "value": [
-        659059
+        659051
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2027-01-01T20:59:48"
+    },
+    {
+      "boundId": 4964,
+      "value": [
+        659059
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.) QC001-SubHGS (Beijing Langkong Quantum Technology Co., Ltd.) - 20-thread spatial sub-cluster hybrid genetic search with penalized-capacity tunneling and exact Prins Split DP, warm-started from published BKS.",
       "reporterKind": "user",
       "reporterName": "LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.)",

@@ -1,17 +1,30 @@
 {
   "instance": "XL-n9363-k209",
   "boundsId": 376,
-  "fetchedAt": "2027-01-01T09:30:42.333Z",
+  "fetchedAt": "2027-01-01T21:00:42.380Z",
   "rows": [
     {
-      "boundId": 4939,
+      "boundId": 4969,
       "value": [
-        205315
+        205314
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2027-01-01T20:57:33"
+    },
+    {
+      "boundId": 4939,
+      "value": [
+        205315
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.) QC001-FILO7-DP (Beijing Langkong Quantum Technology Co., Ltd.) - 20-thread cooperative core-anchored penalized-capacity SISR with embedded exact 2-route segment subset DP on near-miss basins, warm-started from published BKS.",
       "reporterKind": "user",
       "reporterName": "LIU RUI (Beijing Langkong Quantum Technology Co., Ltd.)",
