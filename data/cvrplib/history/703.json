@@ -1,17 +1,30 @@
 {
   "instance": "R1_10_8",
   "boundsId": 703,
-  "fetchedAt": "2026-12-28T01:56:05.987Z",
+  "fetchedAt": "2027-01-02T12:05:42.305Z",
   "rows": [
     {
-      "boundId": 4674,
+      "boundId": 4986,
       "value": [
-        42244.3
+        42244.1
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2027-01-02T12:05:00"
+    },
+    {
+      "boundId": 4674,
+      "value": [
+        42244.3
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Miroslaw (Hitachi Energy) Reported by Miroslaw Blocho. \"SPAREX: Soft-Capacity Population Annealing with Recombination and Exact Regions for the VRPTW\", in preparation, 2027",
       "reporterKind": "user",
       "reporterName": "Miroslaw (Hitachi Energy)",

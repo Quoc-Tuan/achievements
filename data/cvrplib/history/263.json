@@ -1,17 +1,30 @@
 {
   "instance": "Flanders2",
   "boundsId": 263,
-  "fetchedAt": "2027-01-02T03:00:42.327Z",
+  "fetchedAt": "2027-01-02T12:05:42.305Z",
   "rows": [
     {
-      "boundId": 4982,
+      "boundId": 4984,
       "value": [
-        4360704
+        4360691
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2027-01-02T12:04:40"
+    },
+    {
+      "boundId": 4982,
+      "value": [
+        4360704
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "User: Richard Hall (https://basilbot.com/) Flanders2 by Arnold, Gendreau and Sörensen. Built on my entry 4938. Prior work by Yihao Wang, Branko Miloradovic (STRIDE-CVRP), Buruto, Nam Dũng Hoang and Tuan Le. Thanks to Luca Accorsi and Daniele Vigo for FILO2. AI-assisted search and checks. No human validation recorded. Richard Hall",
       "reporterKind": "user",
       "reporterName": "Richard Hall (https://basilbot.com/)",

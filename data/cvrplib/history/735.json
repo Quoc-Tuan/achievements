@@ -1,17 +1,30 @@
 {
   "instance": "RC2_10_10",
   "boundsId": 735,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2027-01-02T12:05:42.305Z",
   "rows": [
     {
-      "boundId": 732,
+      "boundId": 4989,
       "value": [
-        21731.2
+        21727.1
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2027-01-02T12:05:19"
+    },
+    {
+      "boundId": 732,
+      "value": [
+        21731.2
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "From literature until 2025.",
       "reporterKind": null,
       "reporterName": null,
