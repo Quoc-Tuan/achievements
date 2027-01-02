@@ -1,17 +1,30 @@
 {
   "instance": "RC2_10_8",
   "boundsId": 733,
-  "fetchedAt": "2026-12-17T08:56:27.459Z",
+  "fetchedAt": "2027-01-02T12:10:42.290Z",
   "rows": [
     {
-      "boundId": 3058,
+      "boundId": 5000,
       "value": [
-        23279.6
+        23278.5
       ],
       "statuses": [
         "BKS"
       ],
       "isBks": true,
+      "reportedBy": "User: Reinout Annaert (KU Leuven) Reported by Reinout Annaert (KU Leuven), using local search.",
+      "reporterKind": "user",
+      "reporterName": "Reinout Annaert (KU Leuven)",
+      "comment": "Reported by Reinout Annaert (KU Leuven), using local search.",
+      "timestamp": "2027-01-02T12:08:13"
+    },
+    {
+      "boundId": 3058,
+      "value": [
+        23279.6
+      ],
+      "statuses": [],
+      "isBks": false,
       "reportedBy": "Obtained by Tobias Linke (Enpal Fulfillment B.V.)",
       "reporterKind": null,
       "reporterName": null,
